@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-28T02:17:03.998Z",
+  "time": "2026-11-29T00:50:41.633Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
         "posterPath": "/iog65w1sTbRNtv3K2nuUjlRpuAR.jpg",
-        "rating": 7.891,
+        "rating": 7.896,
         "mediaType": "movie",
         "genreTitle": "剧情, 战争"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.548,
+        "rating": 8.56,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -37,7 +37,7 @@
         "releaseDate": "2026-09-23",
         "backdropPath": "/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
         "posterPath": "/7hEGIiIRdtFYA11fKPY1Kz8CpyI.jpg",
-        "rating": 7.175,
+        "rating": 7.2,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -50,7 +50,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.238,
+        "rating": 7.2,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-11-20",
         "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "posterPath": "/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-        "rating": 7.068,
+        "rating": 7.083,
         "mediaType": "movie",
         "genreTitle": "动画, 家庭"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/zrgjYP1YEZUJshVzsIhT63GAoMJ.jpg",
         "posterPath": "/hzNLSUQmk1zPtdK3ooQ9WD4iHu7.jpg",
-        "rating": 7.4,
+        "rating": 7.481,
         "mediaType": "movie",
         "genreTitle": "剧情, 爱情"
       },
@@ -100,9 +100,9 @@
         "originalTitle": "Wicker",
         "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。",
         "releaseDate": "2026-10-21",
-        "backdropPath": "/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+        "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.613,
+        "rating": 7.534,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -115,7 +115,7 @@
         "releaseDate": "2026-10-29",
         "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
         "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-        "rating": 7.688,
+        "rating": 7.518,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
@@ -247,7 +247,7 @@
         "releaseDate": "2026-09-24",
         "backdropPath": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
         "posterPath": "/sGxyz6BCOpbn9rKxqCfrW2yBOkX.jpg",
-        "rating": 6.3,
+        "rating": 6.5,
         "mediaType": "tv",
         "genreTitle": "剧情, 悬疑"
       },
@@ -275,7 +275,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
         "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
-        "rating": 8.879,
+        "rating": 8.863,
         "mediaType": "tv",
         "genreTitle": "喜剧, 剧情"
       },
@@ -288,7 +288,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.215,
+        "rating": 8.214,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -327,7 +327,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
         "posterPath": "/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
-        "rating": 8.518,
+        "rating": 8.506,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       },
@@ -366,7 +366,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
         "posterPath": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
-        "rating": 6.4,
+        "rating": 6.5,
         "mediaType": "tv",
         "genreTitle": "动作冒险, Sci-Fi & Fantasy"
       },
