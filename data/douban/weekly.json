@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-01T09:06:41.826Z",
+  "time": "2026-12-02T15:49:00.607Z",
   "data": {
     "电影": [
       {
@@ -9,7 +9,7 @@
         "originalTitle": "La bola negra",
         "description": "三个同性恋男子在西班牙历史上1932 年、1937 年和 2017 年三个不同时期的故事。",
         "releaseDate": "2026-09-25",
-        "backdropPath": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+        "backdropPath": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
         "posterPath": "/iog65w1sTbRNtv3K2nuUjlRpuAR.jpg",
         "rating": 7.9,
         "mediaType": "movie",
@@ -24,7 +24,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.425,
+        "rating": 8.423,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -37,7 +37,7 @@
         "releaseDate": "2026-09-23",
         "backdropPath": "/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
         "posterPath": "/7hEGIiIRdtFYA11fKPY1Kz8CpyI.jpg",
-        "rating": 7.195,
+        "rating": 7.2,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -50,7 +50,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.23,
+        "rating": 7.3,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-11-20",
         "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "posterPath": "/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-        "rating": 7.166,
+        "rating": 7.182,
         "mediaType": "movie",
         "genreTitle": "动画, 家庭"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/zrgjYP1YEZUJshVzsIhT63GAoMJ.jpg",
         "posterPath": "/hzNLSUQmk1zPtdK3ooQ9WD4iHu7.jpg",
-        "rating": 7.4,
+        "rating": 7.547,
         "mediaType": "movie",
         "genreTitle": "剧情, 爱情"
       },
@@ -102,7 +102,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.598,
+        "rating": 7.5,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -115,7 +115,7 @@
         "releaseDate": "2026-10-29",
         "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
         "posterPath": "/kfZDwTHtUkJ4J7nlGZkXl2HZejA.jpg",
-        "rating": 7.496,
+        "rating": 7.48,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
@@ -134,19 +134,6 @@
       }
     ],
     "剧集·国内": [
-      {
-        "id": 297253,
-        "type": "tmdb",
-        "title": "伟大的长征",
-        "originalTitle": "伟大的长征",
-        "description": "该剧以全景式展现红军长征这一波澜壮阔的历史画卷，呈现一个个有血有肉有温度的革命故事，弘扬伟大的长征精神。\n\n1934年，日本帝国主义加紧了对中国的侵略，而蒋介石不顾民族危亡，坚持“攘外必先安内”的政策，发动了规模最大的第五次“围剿”。生死存亡之际，中国工农红军主力被迫实行战略性转移，撤离长江南北各苏区。平均年龄不到30岁的红军队伍犹如一条条红色铁流，经过11个省，翻越18座大 山，跨过24条大河，走过荒草地，翻过雪山，行程二万五千里。直到1936年10月红军三大主力会师，红军长征胜利结束。",
-        "releaseDate": "2026-10-09",
-        "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
-        "posterPath": "/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
-        "rating": 7.6,
-        "mediaType": "tv",
-        "genreTitle": "War & Politics"
-      },
       {
         "id": 307853,
         "type": "tmdb",
@@ -195,35 +182,9 @@
         "releaseDate": "2026-09-29",
         "backdropPath": "/6RKO6EX15uF0locEPHzvm4Za43n.jpg",
         "posterPath": "/gQuFRZI5AhEpyuX93SvfY5sgGfP.jpg",
-        "rating": 7.667,
+        "rating": 7.7,
         "mediaType": "tv",
         "genreTitle": "犯罪"
-      },
-      {
-        "id": 282326,
-        "type": "tmdb",
-        "title": "兰香如故",
-        "originalTitle": "兰香如故",
-        "description": "大学士府长孙女沈嘉兰（谭松韵饰）与吏部尚书林昭祥（侯长荣饰）的长孙林锦岐（刘学义饰）订下婚约，然而朝堂风云突变，祖父沈大学士沈其翰（章申饰）被判谋逆之罪，沈家惨遭灭门。林家为自保与沈家退婚，另与御前新贵赵家结亲。沈嘉兰母亲崔氏（柯蓝饰）曾接济过的林家家奴许万全（陈创饰）、薛桂花（郭柯宇饰）夫妇用刚病亡的女儿许兰香替下嘉兰。嘉兰从此顶着许兰香的身份，成为林府的一名三等丫鬟。在艰难的境遇中，兰香没有向命运低头，始终为自己和家人的幸福生活努力着，反抗一切不公与压迫。最终，兰香凭借自己的善良与聪慧，突破阶级身份的束缚，赢得林锦岐倾心的同时也获得了林家上下的信服与尊重，成为林家的当家人，将命运牢牢掌控在自己的手中，为沈家洗刷冤屈、讨回公道。",
-        "releaseDate": "2026-09-11",
-        "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
-        "posterPath": "/kfurXRMH1ZkUoyT5HN72zLTQxzZ.jpg",
-        "rating": 7.594,
-        "mediaType": "tv",
-        "genreTitle": "剧情, 家庭"
-      },
-      {
-        "id": 299276,
-        "type": "tmdb",
-        "title": "玫瑰战争",
-        "originalTitle": "玫瑰戰爭",
-        "description": "影后关子盈（陈自瑶 饰）「自杀」七年后，其挚友夏无双（杨茜尧 饰）意外获得子盈的日记，惊悉她当年疑遭「好姊妹」黎绮云（林夏薇 饰）、蓝凤仪（姚子羚 饰）、梁菲雅（傅嘉莉 饰）、林安安（邝洁楹 饰）背叛与加害。为追查背后真相及复仇，无双以合拍电影《玫瑰》作诱饵，博取娱乐公司老板陈云生（陈豪 饰）的信任，拉拢四女参演。无双连手子盈的秘密情人李德龙（马国明 饰），并藉复制子盈曾遭遇的连串「意外」，挑起四女互撕……随着子盈被资本势力胁迫致死的真相逐渐浮现，众人光鲜亮丽的伪装瞬间粉碎，暴露出最不堪的人性阴暗面。",
-        "releaseDate": "2026-11-06",
-        "backdropPath": "/idx5Alvalsje6j85BueoQc3OwHj.jpg",
-        "posterPath": "/jXn1BymqkQhc4cAQ79diSJmo0KD.jpg",
-        "rating": 8,
-        "mediaType": "tv",
-        "genreTitle": "剧情"
       },
       {
         "id": 279923,
@@ -239,28 +200,28 @@
         "genreTitle": "悬疑, 犯罪"
       },
       {
-        "id": 289078,
+        "id": 343898,
         "type": "tmdb",
-        "title": "我不是大师",
-        "originalTitle": "我不是大师",
-        "description": "上官诚明全家惨遭天相派设局灭门，他化名潜伏，以牙还牙，以眼还眼，联手身陷泥淖却势要逆天改命的江飞燕，用连环骗局反噬仇敌，一路揭露骗术黑幕，最终瓦解天相派，解救受控者，惩恶扬善终彰善念。\n\n改编自易之小说《我是个算命先生》。",
-        "releaseDate": "2026-09-24",
-        "backdropPath": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
-        "posterPath": "/eZmV0ziikof0upIm8s6Vz2pC9pp.jpg",
-        "rating": 6.5,
+        "title": "一昭成名",
+        "originalTitle": "一昭成名",
+        "description": "故事开篇从影后许昭站在演艺圈巅峰时遭遇危机展开，一个神秘的匿名账号开始逐条翻出并曝光她成名前的各种旧事与黑料。剧情围绕着她如何应对舆论风暴、揭开内娱背后的潜规则与爱恨情仇，从而走向“涅槃重生”的逆袭之路。",
+        "releaseDate": "2026-11-01",
+        "backdropPath": "/eKA7TcNCu2yH2PazGvNvkyIEWKq.jpg",
+        "posterPath": "/cA13EcMF25VwpB2FUCyqRmQoLVE.jpg",
+        "rating": 0,
         "mediaType": "tv",
-        "genreTitle": "剧情, 悬疑"
+        "genreTitle": ""
       },
       {
-        "id": 300146,
+        "id": 299276,
         "type": "tmdb",
-        "title": "嫁金钗",
-        "originalTitle": "嫁金钗",
-        "description": "阿丑原是街上倒夜香的低贱少女，人人皆可践踏欺凌，只因一张酷似侯府千金魏娆的面容，意外成为国公府世子陆濯的冲喜新娘。阿丑野心勃勃，一心借机上位，然而濒死的新婚丈夫忽然苏醒，鸠占鹊巢引来连绵灾祸。魏娆（君黛）恨她鸠占鹊巢，急欲除之后快；陆濯以她为蛇蝎妇人，百般提防谋算。国公府明面一团和气，实则陷阱重重、步步杀机。阿丑稳扎稳打精心谋划，手段百出获得丈夫痴爱，更查出了自己身世的秘密，与至亲最终团圆，从底层夜香妇一路逆袭上位，过出光芒万丈的锦绣人生。\n\n本片改编自笑佳人的同名小说。",
-        "releaseDate": "2026-10-16",
-        "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
-        "posterPath": "/nKhiK99WZohc3fJsTXJLf4SrSEY.jpg",
-        "rating": 7.6,
+        "title": "玫瑰战争",
+        "originalTitle": "玫瑰戰爭",
+        "description": "影后关子盈（陈自瑶 饰）「自杀」七年后，其挚友夏无双（杨茜尧 饰）意外获得子盈的日记，惊悉她当年疑遭「好姊妹」黎绮云（林夏薇 饰）、蓝凤仪（姚子羚 饰）、梁菲雅（傅嘉莉 饰）、林安安（邝洁楹 饰）背叛与加害。为追查背后真相及复仇，无双以合拍电影《玫瑰》作诱饵，博取娱乐公司老板陈云生（陈豪 饰）的信任，拉拢四女参演。无双连手子盈的秘密情人李德龙（马国明 饰），并藉复制子盈曾遭遇的连串「意外」，挑起四女互撕……随着子盈被资本势力胁迫致死的真相逐渐浮现，众人光鲜亮丽的伪装瞬间粉碎，暴露出最不堪的人性阴暗面。",
+        "releaseDate": "2026-11-06",
+        "backdropPath": "/idx5Alvalsje6j85BueoQc3OwHj.jpg",
+        "posterPath": "/jXn1BymqkQhc4cAQ79diSJmo0KD.jpg",
+        "rating": 8,
         "mediaType": "tv",
         "genreTitle": "剧情"
       }
@@ -275,9 +236,22 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
         "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
-        "rating": 8.811,
+        "rating": 8.8,
         "mediaType": "tv",
         "genreTitle": "喜剧, 剧情"
+      },
+      {
+        "id": 335981,
+        "type": "tmdb",
+        "title": "扯淡电影史",
+        "originalTitle": "Cunk on Cinema",
+        "description": "戴安·摩根将再次饰演菲洛梅娜·孔克，出演查理·布鲁克打造的全新系列。这将是孔克迄今为止最“光鲜亮丽”的一次亮相。她将追溯电影的发展史，从摄影机的发明、20 世纪 60 年代的新潮电影人，到 CGI 技术的出现，以及 AI 的未来发展。孔克将坐在凹凸不平的座椅上，吃着不新鲜的爆米花，试图揭开这一切的神秘面纱，并自问：电影究竟从何而来？为什么会出现？它想要什么？又为什么不能告诉我们？",
+        "releaseDate": "2026-11-12",
+        "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
+        "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
+        "rating": 7.5,
+        "mediaType": "tv",
+        "genreTitle": "喜剧, 纪录"
       },
       {
         "id": 213375,
@@ -288,7 +262,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.2,
+        "rating": 8.199,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -306,17 +280,17 @@
         "genreTitle": "纪录"
       },
       {
-        "id": 108255,
+        "id": 293607,
         "type": "tmdb",
-        "title": "万物生灵",
-        "originalTitle": "All Creatures Great & Small",
-        "description": "1946年，战争结束后的达罗比迎来新的时代。詹姆斯、海伦和孩子们回到这里，斯凯代尔庄园也迎来新的变化；一位新兽医的出现，让詹姆斯和法农兄弟面对新的挑战。",
-        "releaseDate": "2026-09-17",
-        "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
-        "posterPath": "/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
-        "rating": 10,
+        "title": "百日谎言",
+        "originalTitle": "100일의 거짓말",
+        "description": "天才扒手佳景在朝鲜总督府伪装就业100天，作为假密探活跃在朝鲜，最后成为真正的密探的过程以及与朝鲜翻译官泰雄展开浪漫爱情故事的谍报罗曼史电视剧。",
+        "releaseDate": "2026-10-10",
+        "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+        "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
+        "rating": 9.109,
         "mediaType": "tv",
-        "genreTitle": "剧情, 喜剧"
+        "genreTitle": "动作冒险, 剧情"
       },
       {
         "id": 293610,
@@ -327,7 +301,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
         "posterPath": "/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
-        "rating": 8.5,
+        "rating": 8.489,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       },
@@ -345,17 +319,17 @@
         "genreTitle": "喜剧, 剧情"
       },
       {
-        "id": 283319,
+        "id": 291507,
         "type": "tmdb",
-        "title": "翠鸟谋杀案",
-        "originalTitle": "Marble Hall Murders",
-        "description": "改编自安东尼·霍洛维茨的同名小说，也是苏珊·莱兰系列的第三部、最终篇。编辑苏珊·莱兰受邀参与阿提克斯·潘德系列续作的创作，却意外卷入另一宗真实谋杀案，并成为嫌疑人。与此同时，小说中的侦探阿提克斯·潘德前往科孚岛，调查玛格丽特·查尔方特夫人的谋杀案。",
-        "releaseDate": "2026-09-06",
-        "backdropPath": "/woa9xtYfw1dib4JLnvQdLSZK0D2.jpg",
-        "posterPath": "/4uKAIiQ9VXvnq7UkvJkk7pwntGU.jpg",
-        "rating": 8.5,
+        "title": "青春共体",
+        "originalTitle": "The Body",
+        "description": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
+        "releaseDate": "2026-11-11",
+        "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+        "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
+        "rating": 8.075,
         "mediaType": "tv",
-        "genreTitle": "悬疑, 犯罪"
+        "genreTitle": "悬疑, 剧情"
       },
       {
         "id": 84773,
@@ -366,20 +340,20 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
         "posterPath": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
-        "rating": 6.7,
+        "rating": 6.8,
         "mediaType": "tv",
         "genreTitle": "动作冒险, Sci-Fi & Fantasy"
       },
       {
-        "id": 307106,
+        "id": 243761,
         "type": "tmdb",
-        "title": "恋爱博士",
-        "originalTitle": "연애박사",
-        "description": "高中时期曾是游泳运动员、因疾病失去一条腿的博士研究生朴敏宰和失去职业道路方向、在彷徨中踏上新道路的硕士研究生林宥真，在冰冷的机器人实验室里，两名年轻人开启了一段酸甜苦辣交织的浪漫恋曲。",
-        "releaseDate": "2026-10-05",
-        "backdropPath": "/wwSoLQrLyiXXUbRnZq1eWBbHaRR.jpg",
-        "posterPath": "/mi6MY0MHWSGulv9mjn5kTn0Kocf.jpg",
-        "rating": 8.6,
+        "title": "好搭档",
+        "originalTitle": "굿파트너",
+        "description": "讲述明星律师车恩京和新人律师之间冰冷而炽热的法庭办公室电视剧。描述了面对人生计划中没有的意外离别的人们、在解散家庭的瞬间发生的两难境地。在冷酷的人生平衡游戏中，想要选最好的离婚律师们的故事。",
+        "releaseDate": "2026-11-20",
+        "backdropPath": "/tNHTruWAXAEaoqgCnD3Jv5xUmzx.jpg",
+        "posterPath": "/1buOeSPDofPXbcohhcbyB6IRge1.jpg",
+        "rating": 0,
         "mediaType": "tv",
         "genreTitle": "剧情, 喜剧"
       }
