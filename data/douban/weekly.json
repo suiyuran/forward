@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-02T15:49:00.607Z",
+  "time": "2026-12-03T20:19:21.380Z",
   "data": {
     "电影": [
       {
@@ -9,7 +9,7 @@
         "originalTitle": "La bola negra",
         "description": "三个同性恋男子在西班牙历史上1932 年、1937 年和 2017 年三个不同时期的故事。",
         "releaseDate": "2026-09-25",
-        "backdropPath": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+        "backdropPath": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
         "posterPath": "/iog65w1sTbRNtv3K2nuUjlRpuAR.jpg",
         "rating": 7.9,
         "mediaType": "movie",
@@ -37,7 +37,7 @@
         "releaseDate": "2026-09-23",
         "backdropPath": "/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
         "posterPath": "/7hEGIiIRdtFYA11fKPY1Kz8CpyI.jpg",
-        "rating": 7.2,
+        "rating": 7.175,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -50,7 +50,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.3,
+        "rating": 7.291,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-11-20",
         "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "posterPath": "/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-        "rating": 7.182,
+        "rating": 7.2,
         "mediaType": "movie",
         "genreTitle": "动画, 家庭"
       },
@@ -74,9 +74,9 @@
         "originalTitle": "Les Braves",
         "description": "故事发生在第一次世界大战期间的1916年，皮埃尔与战友在比利时前线服役。在堑壕战战场的背后，士兵们想方设法鼓舞士气。一天，皮埃尔遇到了性格张扬的同性恋者弗朗西斯。为了对抗战争的喧嚣和无处不在的苦难，两人决定和他们的战友们一起上演一场戏剧表演。",
         "releaseDate": "2026-10-21",
-        "backdropPath": "/zrgjYP1YEZUJshVzsIhT63GAoMJ.jpg",
+        "backdropPath": "/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
         "posterPath": "/hzNLSUQmk1zPtdK3ooQ9WD4iHu7.jpg",
-        "rating": 7.547,
+        "rating": 7.6,
         "mediaType": "movie",
         "genreTitle": "剧情, 爱情"
       },
@@ -91,7 +91,7 @@
         "posterPath": "/gLdyzvD8umqIEngD9vd5H6d6RUj.jpg",
         "rating": 8.1,
         "mediaType": "movie",
-        "genreTitle": "犯罪, 剧情"
+        "genreTitle": "剧情, 爱情"
       },
       {
         "id": 1195803,
@@ -102,7 +102,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.5,
+        "rating": 7.551,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -114,8 +114,8 @@
         "description": "根据巴兹·贝辛格的同名非虚构作品改编。珍珠港事件后，四位大学生橄榄球明星加入了海军陆战队，体会到了兄弟情谊的力量和战争的代价。",
         "releaseDate": "2026-10-29",
         "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-        "posterPath": "/kfZDwTHtUkJ4J7nlGZkXl2HZejA.jpg",
-        "rating": 7.48,
+        "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
+        "rating": 7.497,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
@@ -134,6 +134,19 @@
       }
     ],
     "剧集·国内": [
+      {
+        "id": 297253,
+        "type": "tmdb",
+        "title": "伟大的长征",
+        "originalTitle": "伟大的长征",
+        "description": "该剧以全景式展现红军长征这一波澜壮阔的历史画卷，呈现一个个有血有肉有温度的革命故事，弘扬伟大的长征精神。\n\n1934年，日本帝国主义加紧了对中国的侵略，而蒋介石不顾民族危亡，坚持“攘外必先安内”的政策，发动了规模最大的第五次“围剿”。生死存亡之际，中国工农红军主力被迫实行战略性转移，撤离长江南北各苏区。平均年龄不到30岁的红军队伍犹如一条条红色铁流，经过11个省，翻越18座大 山，跨过24条大河，走过荒草地，翻过雪山，行程二万五千里。直到1936年10月红军三大主力会师，红军长征胜利结束。",
+        "releaseDate": "2026-10-09",
+        "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
+        "posterPath": "/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
+        "rating": 7.6,
+        "mediaType": "tv",
+        "genreTitle": "War & Politics"
+      },
       {
         "id": 307853,
         "type": "tmdb",
@@ -156,7 +169,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
         "posterPath": "/fONYOXlKcphO290BSGxSCjnMPZg.jpg",
-        "rating": 7.833,
+        "rating": 7.8,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -207,7 +220,7 @@
         "description": "故事开篇从影后许昭站在演艺圈巅峰时遭遇危机展开，一个神秘的匿名账号开始逐条翻出并曝光她成名前的各种旧事与黑料。剧情围绕着她如何应对舆论风暴、揭开内娱背后的潜规则与爱恨情仇，从而走向“涅槃重生”的逆袭之路。",
         "releaseDate": "2026-11-01",
         "backdropPath": "/eKA7TcNCu2yH2PazGvNvkyIEWKq.jpg",
-        "posterPath": "/cA13EcMF25VwpB2FUCyqRmQoLVE.jpg",
+        "posterPath": "/6cnJoJgmh0dOhJog11i0MI9RjsN.jpg",
         "rating": 0,
         "mediaType": "tv",
         "genreTitle": ""
@@ -236,7 +249,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
         "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
-        "rating": 8.8,
+        "rating": 8.821,
         "mediaType": "tv",
         "genreTitle": "喜剧, 剧情"
       },
@@ -262,7 +275,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.199,
+        "rating": 8.193,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -288,7 +301,7 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 9.109,
+        "rating": 9.1,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
       },
@@ -301,7 +314,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
         "posterPath": "/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
-        "rating": 8.489,
+        "rating": 8.506,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       },
@@ -314,7 +327,7 @@
         "releaseDate": "2026-10-22",
         "backdropPath": "/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
         "posterPath": "/l0YkFVmSt1LgsiraDXBgp3OFJ2k.jpg",
-        "rating": 7.846,
+        "rating": 8,
         "mediaType": "tv",
         "genreTitle": "喜剧, 剧情"
       },
@@ -327,7 +340,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.075,
+        "rating": 8.057,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       },
