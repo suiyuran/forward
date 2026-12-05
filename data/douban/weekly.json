@@ -1,20 +1,7 @@
 {
-  "time": "2026-12-03T20:19:21.380Z",
+  "time": "2026-12-05T02:06:54.159Z",
   "data": {
     "电影": [
-      {
-        "id": 1422041,
-        "type": "tmdb",
-        "title": "黑球",
-        "originalTitle": "La bola negra",
-        "description": "三个同性恋男子在西班牙历史上1932 年、1937 年和 2017 年三个不同时期的故事。",
-        "releaseDate": "2026-09-25",
-        "backdropPath": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
-        "posterPath": "/iog65w1sTbRNtv3K2nuUjlRpuAR.jpg",
-        "rating": 7.9,
-        "mediaType": "movie",
-        "genreTitle": "剧情, 战争"
-      },
       {
         "id": 1765072,
         "type": "tmdb",
@@ -24,22 +11,9 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.423,
+        "rating": 8.417,
         "mediaType": "movie",
         "genreTitle": "纪录"
-      },
-      {
-        "id": 1483525,
-        "type": "tmdb",
-        "title": "可能的爱",
-        "originalTitle": "가능한 사랑",
-        "description": "一对失业夫妻遇上一对纪录片导演夫妇，并直面他们内心深处的渴望。",
-        "releaseDate": "2026-09-23",
-        "backdropPath": "/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-        "posterPath": "/7hEGIiIRdtFYA11fKPY1Kz8CpyI.jpg",
-        "rating": 7.175,
-        "mediaType": "movie",
-        "genreTitle": "剧情"
       },
       {
         "id": 1401459,
@@ -50,9 +24,22 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.291,
+        "rating": 7.303,
         "mediaType": "movie",
         "genreTitle": "剧情"
+      },
+      {
+        "id": 1437696,
+        "type": "tmdb",
+        "title": "故土",
+        "originalTitle": "Fatherland",
+        "description": "改编灵感涉及托马斯·曼的真实经历及其传记素材。1949年，诺贝尔文学奖得主托马斯·曼结束16年的美国流亡，首次重返战后的德国。他与女儿埃丽卡·曼驱车穿越满目疮痍的德国，从美军控制的法兰克福前往苏联控制的魏玛。旅途中，父女二人也重新面对彼此复杂的情感与家庭裂痕。",
+        "releaseDate": "2026-06-19",
+        "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+        "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
+        "rating": 7.038,
+        "mediaType": "movie",
+        "genreTitle": "剧情, 历史"
       },
       {
         "id": 1595124,
@@ -63,22 +50,9 @@
         "releaseDate": "2026-11-20",
         "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "posterPath": "/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-        "rating": 7.2,
+        "rating": 7.178,
         "mediaType": "movie",
         "genreTitle": "动画, 家庭"
-      },
-      {
-        "id": 1437981,
-        "type": "tmdb",
-        "title": "懦夫",
-        "originalTitle": "Les Braves",
-        "description": "故事发生在第一次世界大战期间的1916年，皮埃尔与战友在比利时前线服役。在堑壕战战场的背后，士兵们想方设法鼓舞士气。一天，皮埃尔遇到了性格张扬的同性恋者弗朗西斯。为了对抗战争的喧嚣和无处不在的苦难，两人决定和他们的战友们一起上演一场戏剧表演。",
-        "releaseDate": "2026-10-21",
-        "backdropPath": "/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
-        "posterPath": "/hzNLSUQmk1zPtdK3ooQ9WD4iHu7.jpg",
-        "rating": 7.6,
-        "mediaType": "movie",
-        "genreTitle": "剧情, 爱情"
       },
       {
         "id": 1578079,
@@ -102,7 +76,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.551,
+        "rating": 7.568,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -115,22 +89,48 @@
         "releaseDate": "2026-10-29",
         "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
         "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-        "rating": 7.497,
+        "rating": 7.494,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
       {
-        "id": 1013822,
+        "id": 1096228,
         "type": "tmdb",
-        "title": "向往的冒险",
-        "originalTitle": "Das geträumte Abenteuer",
-        "description": "一个生活在保加利亚、希腊和土耳其边境地区的女子，为了帮助朋友，同意参与一项特殊交易。然而，这将使她陷入危险境地，她也将不得不面对自己的欲望。",
-        "releaseDate": "2026-07-15",
-        "backdropPath": "/pyyLuwfGtpO3Ki0KOBx44nK538n.jpg",
-        "posterPath": "/3ezfv1FFZngD9PYJTewsrW4kYXc.jpg",
-        "rating": 6.1,
+        "title": "马斯克",
+        "originalTitle": "Musk",
+        "description": "奥斯卡奖得主亚历克斯·吉布尼执导的《马斯克》，是对埃隆·马斯克这位全球最受赞誉的“发明家兼企业家”传奇背后的犀利审视，他的一举一动都深刻影响着我们所处的这个世界。",
+        "releaseDate": "2026-10-09",
+        "backdropPath": "/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
+        "posterPath": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+        "rating": 6.7,
         "mediaType": "movie",
-        "genreTitle": "剧情, 犯罪"
+        "genreTitle": "纪录"
+      },
+      {
+        "id": 1152312,
+        "type": "tmdb",
+        "title": "我的妻子哭了",
+        "originalTitle": "Meine Frau weint",
+        "description": "建筑工地寻常的一天。40 岁的起重机操作员托马斯接到妻子的电话，让他去医院接她。赶到后，他发现妻子正在哭泣。",
+        "releaseDate": "2026-06-11",
+        "backdropPath": "/qMnrNOUr7NeBKqRAwKrheKcBY8A.jpg",
+        "posterPath": "/tAdDuoV8XTCuIWRa3G7cBQHVwYy.jpg",
+        "rating": 5.2,
+        "mediaType": "movie",
+        "genreTitle": "剧情"
+      },
+      {
+        "id": 1570488,
+        "type": "tmdb",
+        "title": "狗狗的完美圣诞节",
+        "originalTitle": "A Dog's Perfect Christmas",
+        "description": "影片改编自《一条狗的使命》系列作者W·布鲁斯·卡梅伦的同名小说。一次医疗紧急状况导致戈斯一家四分五裂，意志坚定的狗狗温斯特决定竭尽全力，赶在平安夜前让家人重聚。",
+        "releaseDate": "2026-11-04",
+        "backdropPath": "/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+        "posterPath": "/8cC6qQaUNucpUCX1xcGtXvkBcOY.jpg",
+        "rating": 6.926,
+        "mediaType": "movie",
+        "genreTitle": "喜剧, 剧情"
       }
     ],
     "剧集·国内": [
@@ -156,7 +156,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "posterPath": "/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
-        "rating": 8.6,
+        "rating": 8.615,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -262,7 +262,7 @@
         "releaseDate": "2026-11-12",
         "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
         "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
-        "rating": 7.5,
+        "rating": 7.513,
         "mediaType": "tv",
         "genreTitle": "喜剧, 纪录"
       },
@@ -275,7 +275,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.193,
+        "rating": 8.2,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -301,7 +301,7 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 9.1,
+        "rating": 9.015,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
       },
@@ -340,7 +340,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.057,
+        "rating": 8.1,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       },
