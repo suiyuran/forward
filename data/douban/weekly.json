@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-05T02:06:54.159Z",
+  "time": "2026-12-06T01:17:47.889Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.417,
+        "rating": 8.4,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.303,
+        "rating": 7.3,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -37,7 +37,7 @@
         "releaseDate": "2026-06-19",
         "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
         "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
-        "rating": 7.038,
+        "rating": 7,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -50,7 +50,7 @@
         "releaseDate": "2026-11-20",
         "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "posterPath": "/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-        "rating": 7.178,
+        "rating": 7.243,
         "mediaType": "movie",
         "genreTitle": "动画, 家庭"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.568,
+        "rating": 7.567,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -89,7 +89,7 @@
         "releaseDate": "2026-10-29",
         "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
         "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-        "rating": 7.494,
+        "rating": 7.505,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
@@ -98,11 +98,11 @@
         "type": "tmdb",
         "title": "马斯克",
         "originalTitle": "Musk",
-        "description": "奥斯卡奖得主亚历克斯·吉布尼执导的《马斯克》，是对埃隆·马斯克这位全球最受赞誉的“发明家兼企业家”传奇背后的犀利审视，他的一举一动都深刻影响着我们所处的这个世界。",
+        "description": "一部深入探寻埃隆·马斯克公众形象背后的纪录片，揭示这位科技企业家如何凭借财富与影响力塑造世界，以及权力扩张背后的争议与真相。",
         "releaseDate": "2026-10-09",
         "backdropPath": "/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
-        "posterPath": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-        "rating": 6.7,
+        "posterPath": "/1LvirdqbdZ0SFWY77taFCG2IHuE.jpg",
+        "rating": 6.765,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -114,7 +114,7 @@
         "description": "建筑工地寻常的一天。40 岁的起重机操作员托马斯接到妻子的电话，让他去医院接她。赶到后，他发现妻子正在哭泣。",
         "releaseDate": "2026-06-11",
         "backdropPath": "/qMnrNOUr7NeBKqRAwKrheKcBY8A.jpg",
-        "posterPath": "/tAdDuoV8XTCuIWRa3G7cBQHVwYy.jpg",
+        "posterPath": "/hiWZonUpeRvaVNGeF3ZWeCAML9P.jpg",
         "rating": 5.2,
         "mediaType": "movie",
         "genreTitle": "剧情"
@@ -128,7 +128,7 @@
         "releaseDate": "2026-11-04",
         "backdropPath": "/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
         "posterPath": "/8cC6qQaUNucpUCX1xcGtXvkBcOY.jpg",
-        "rating": 6.926,
+        "rating": 6.951,
         "mediaType": "movie",
         "genreTitle": "喜剧, 剧情"
       }
@@ -156,7 +156,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "posterPath": "/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
-        "rating": 8.615,
+        "rating": 8.6,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -262,7 +262,7 @@
         "releaseDate": "2026-11-12",
         "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
         "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
-        "rating": 7.513,
+        "rating": 7.524,
         "mediaType": "tv",
         "genreTitle": "喜剧, 纪录"
       },
@@ -275,7 +275,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.2,
+        "rating": 8.174,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -301,7 +301,7 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 9.015,
+        "rating": 9,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
       },
@@ -314,7 +314,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
         "posterPath": "/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
-        "rating": 8.506,
+        "rating": 8.5,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       },
@@ -340,7 +340,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.1,
+        "rating": 8.054,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       },
