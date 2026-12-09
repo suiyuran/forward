@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-08T06:34:02.754Z",
+  "time": "2026-12-09T04:22:04.499Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.3,
+        "rating": 8.321,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.333,
+        "rating": 7.3,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -50,7 +50,7 @@
         "releaseDate": "2026-11-20",
         "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "posterPath": "/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-        "rating": 7.228,
+        "rating": 7.319,
         "mediaType": "movie",
         "genreTitle": "动画, 家庭"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
         "posterPath": "/gLdyzvD8umqIEngD9vd5H6d6RUj.jpg",
-        "rating": 8.1,
+        "rating": 8.237,
         "mediaType": "movie",
         "genreTitle": "剧情, 爱情"
       },
@@ -73,10 +73,10 @@
         "title": "编个丈夫",
         "originalTitle": "Wicker",
         "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。",
-        "releaseDate": "2026-10-21",
+        "releaseDate": "2026-01-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.582,
+        "rating": 7.6,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -89,7 +89,7 @@
         "releaseDate": "2026-10-29",
         "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
         "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-        "rating": 7.441,
+        "rating": 7.421,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
@@ -102,7 +102,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
         "posterPath": "/1LvirdqbdZ0SFWY77taFCG2IHuE.jpg",
-        "rating": 6.673,
+        "rating": 6.769,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -115,7 +115,7 @@
         "releaseDate": "2026-06-11",
         "backdropPath": "/qMnrNOUr7NeBKqRAwKrheKcBY8A.jpg",
         "posterPath": "/hiWZonUpeRvaVNGeF3ZWeCAML9P.jpg",
-        "rating": 5.25,
+        "rating": 5.2,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -128,7 +128,7 @@
         "releaseDate": "2026-11-04",
         "backdropPath": "/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
         "posterPath": "/8cC6qQaUNucpUCX1xcGtXvkBcOY.jpg",
-        "rating": 6.95,
+        "rating": 6.996,
         "mediaType": "movie",
         "genreTitle": "喜剧, 剧情"
       }
@@ -301,7 +301,7 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 8.69,
+        "rating": 8.727,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
       },
@@ -340,7 +340,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.075,
+        "rating": 8.078,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       },
@@ -353,7 +353,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
         "posterPath": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
-        "rating": 6.9,
+        "rating": 7,
         "mediaType": "tv",
         "genreTitle": "动作冒险, Sci-Fi & Fantasy"
       },
