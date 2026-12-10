@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-09T01:36:59.453Z",
+  "time": "2026-12-10T06:03:15.603Z",
   "data": {
     "星期日": [
       {
@@ -24,7 +24,7 @@
         "releaseDate": "2024-10-03",
         "backdropPath": "/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
         "posterPath": "/fTt9CEgDgxP8tNiQisNBTnRRpEk.jpg",
-        "rating": 7.905,
+        "rating": 7.915,
         "mediaType": "tv",
         "genreTitle": "动画, 剧情"
       },
@@ -258,7 +258,7 @@
         "releaseDate": "2013-10-06",
         "backdropPath": "/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg",
         "posterPath": "/7hAXDDZ0U34DXGVZY3yVpun1ZYs.jpg",
-        "rating": 7.835,
+        "rating": 7.825,
         "mediaType": "tv",
         "genreTitle": "动画"
       },
@@ -403,7 +403,7 @@
         "releaseDate": "2026-10-05",
         "backdropPath": "/i5XAKlLzmbGsBtr8T3vyGZHkanT.jpg",
         "posterPath": "/4IuQIUgqyLpbD7R7zmPp9A08rsQ.jpg",
-        "rating": 7.2,
+        "rating": 7.147,
         "mediaType": "movie",
         "genreTitle": "动画, 喜剧"
       },
@@ -695,7 +695,7 @@
         "releaseDate": "2026-10-01",
         "backdropPath": "/rJT7ARv4G2sr1uTZnBEUSigg1hf.jpg",
         "posterPath": "/cpgLuRAT8SW7YiZaBYUGZ43GiLL.jpg",
-        "rating": 7.594,
+        "rating": 7.633,
         "mediaType": "movie",
         "genreTitle": "动画, 动作"
       },
@@ -827,7 +827,7 @@
         "releaseDate": "2023-10-22",
         "backdropPath": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
         "posterPath": "/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
-        "rating": 8.669,
+        "rating": 8.7,
         "mediaType": "tv",
         "genreTitle": "动画, 悬疑"
       },
@@ -866,7 +866,7 @@
         "releaseDate": "2026-10-02",
         "backdropPath": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
         "posterPath": "/brqnKFqqKoG4i3nRYhmnvqGib1W.jpg",
-        "rating": 8.059,
+        "rating": 8.1,
         "mediaType": "tv",
         "genreTitle": "动画, Sci-Fi & Fantasy"
       },
@@ -1167,7 +1167,7 @@
         "releaseDate": "2026-10-04",
         "backdropPath": "/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
         "posterPath": "/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
-        "rating": 8.3,
+        "rating": 8.19,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
