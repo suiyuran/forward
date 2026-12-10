@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-09T04:22:04.499Z",
+  "time": "2026-12-10T08:37:07.663Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.321,
+        "rating": 8.318,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.3,
+        "rating": 7.322,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -37,7 +37,7 @@
         "releaseDate": "2026-06-19",
         "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
         "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
-        "rating": 7,
+        "rating": 7.028,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -50,7 +50,7 @@
         "releaseDate": "2026-11-20",
         "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "posterPath": "/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-        "rating": 7.319,
+        "rating": 7.362,
         "mediaType": "movie",
         "genreTitle": "动画, 家庭"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
         "posterPath": "/gLdyzvD8umqIEngD9vd5H6d6RUj.jpg",
-        "rating": 8.237,
+        "rating": 8.2,
         "mediaType": "movie",
         "genreTitle": "剧情, 爱情"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-01-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.6,
+        "rating": 7.616,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -89,7 +89,7 @@
         "releaseDate": "2026-10-29",
         "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
         "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-        "rating": 7.421,
+        "rating": 7.404,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
@@ -128,7 +128,7 @@
         "releaseDate": "2026-11-04",
         "backdropPath": "/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
         "posterPath": "/8cC6qQaUNucpUCX1xcGtXvkBcOY.jpg",
-        "rating": 6.996,
+        "rating": 6.981,
         "mediaType": "movie",
         "genreTitle": "喜剧, 剧情"
       }
@@ -148,6 +148,19 @@
         "genreTitle": "War & Politics"
       },
       {
+        "id": 285625,
+        "type": "tmdb",
+        "title": "小城良方",
+        "originalTitle": "小城良方",
+        "description": "该剧讲述了当天才医生刘铮亮（肖战饰）遭遇人生滑铁卢，被迫返回家乡从零开始的故事。他就地集结一群“不靠谱”的人，热血操刀着“最靠谱”的事，在烟火气中以人情暖意编织市井日常，开出一剂剂疗愈心灵的人生处方。\n\n该剧改编自刘三叔所著小说《飞刀》。",
+        "releaseDate": "2026-10-21",
+        "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
+        "posterPath": "/fONYOXlKcphO290BSGxSCjnMPZg.jpg",
+        "rating": 6.857,
+        "mediaType": "tv",
+        "genreTitle": "剧情"
+      },
+      {
         "id": 307853,
         "type": "tmdb",
         "title": "今天是太阳雨",
@@ -161,15 +174,28 @@
         "genreTitle": "剧情"
       },
       {
-        "id": 285625,
+        "id": 343898,
         "type": "tmdb",
-        "title": "小城良方",
-        "originalTitle": "小城良方",
-        "description": "该剧讲述了当天才医生刘铮亮（肖战饰）遭遇人生滑铁卢，被迫返回家乡从零开始的故事。他就地集结一群“不靠谱”的人，热血操刀着“最靠谱”的事，在烟火气中以人情暖意编织市井日常，开出一剂剂疗愈心灵的人生处方。\n\n该剧改编自刘三叔所著小说《飞刀》。",
-        "releaseDate": "2026-10-21",
-        "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
-        "posterPath": "/fONYOXlKcphO290BSGxSCjnMPZg.jpg",
-        "rating": 7.8,
+        "title": "一昭成名",
+        "originalTitle": "一昭成名",
+        "description": "故事开篇从影后许昭站在演艺圈巅峰时遭遇危机展开，一个神秘的匿名账号开始逐条翻出并曝光她成名前的各种旧事与黑料。剧情围绕着她如何应对舆论风暴、揭开内娱背后的潜规则与爱恨情仇，从而走向“涅槃重生”的逆袭之路。",
+        "releaseDate": "2026-11-06",
+        "backdropPath": "/eKA7TcNCu2yH2PazGvNvkyIEWKq.jpg",
+        "posterPath": "/cA13EcMF25VwpB2FUCyqRmQoLVE.jpg",
+        "rating": 6,
+        "mediaType": "tv",
+        "genreTitle": "剧情"
+      },
+      {
+        "id": 335339,
+        "type": "tmdb",
+        "title": "我们的蓝调时光",
+        "originalTitle": "我們的藍調時光",
+        "description": "改编自2022年同名韩剧，故事舞台从济州岛搬到澎湖。一群阔别25年的高中同学在岛上重逢，各自带着岁月留下的伤痕——返乡面对人生困境的落魄男子、经营海产店的老板娘、走不出过往创伤的杂货郎……在澎湖的海风与浪潮中，他们重新面对爱情、亲情、友情与难以放下的遗憾，在跌宕的人生浪潮里重新找到前行的力量。",
+        "releaseDate": "2026-12-03",
+        "backdropPath": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
+        "posterPath": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
+        "rating": 9,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -198,32 +224,6 @@
         "rating": 7.7,
         "mediaType": "tv",
         "genreTitle": "犯罪"
-      },
-      {
-        "id": 279923,
-        "type": "tmdb",
-        "title": "醉梦",
-        "originalTitle": "醉梦",
-        "description": "以千禧年企业改革为背景，记者沈乐水重返拉城，通过镜头串联起啤酒厂十余年的兴衰变迁，揭开女工刘雪梅等一系列死亡事件背后交织的权欲阴谋。",
-        "releaseDate": "2026-10-16",
-        "backdropPath": "/sQi1ZDSvFEslAEKn5QHfx5zKbIt.jpg",
-        "posterPath": "/3GNpPFZM6cuLMJCpuOFY0sgxHwf.jpg",
-        "rating": 7.4,
-        "mediaType": "tv",
-        "genreTitle": "悬疑, 犯罪"
-      },
-      {
-        "id": 343898,
-        "type": "tmdb",
-        "title": "一昭成名",
-        "originalTitle": "一昭成名",
-        "description": "故事开篇从影后许昭站在演艺圈巅峰时遭遇危机展开，一个神秘的匿名账号开始逐条翻出并曝光她成名前的各种旧事与黑料。剧情围绕着她如何应对舆论风暴、揭开内娱背后的潜规则与爱恨情仇，从而走向“涅槃重生”的逆袭之路。",
-        "releaseDate": "2026-11-01",
-        "backdropPath": "/eKA7TcNCu2yH2PazGvNvkyIEWKq.jpg",
-        "posterPath": "/6cnJoJgmh0dOhJog11i0MI9RjsN.jpg",
-        "rating": 0,
-        "mediaType": "tv",
-        "genreTitle": ""
       },
       {
         "id": 299276,
@@ -273,7 +273,7 @@
         "originalTitle": "VisionQuest",
         "description": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
         "releaseDate": "2026-10-13",
-        "backdropPath": "/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+        "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
         "rating": 8.1,
         "mediaType": "tv",
@@ -306,6 +306,19 @@
         "genreTitle": "动作冒险, 剧情"
       },
       {
+        "id": 244447,
+        "type": "tmdb",
+        "title": "狩猎之妻",
+        "originalTitle": "The Hunting Wives",
+        "description": "苏菲与玛歌关系破裂，但随着旧日秘密浮出水面、新的敌人接连出现，两人再次被迫联手。在充满算计与危险的游戏中，她们必须面对一个问题：究竟谁才是猎人，谁又是猎物？",
+        "releaseDate": "2026-11-26",
+        "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+        "posterPath": "/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
+        "rating": 6.6,
+        "mediaType": "tv",
+        "genreTitle": "剧情, 悬疑"
+      },
+      {
         "id": 293610,
         "type": "tmdb",
         "title": "Doctor X：白色黑手党时代",
@@ -332,6 +345,19 @@
         "genreTitle": "喜剧, 剧情"
       },
       {
+        "id": 303630,
+        "type": "tmdb",
+        "title": "库比蒂诺",
+        "originalTitle": "Cupertino",
+        "description": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
+        "releaseDate": "2026-10-08",
+        "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+        "posterPath": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
+        "rating": 6.013,
+        "mediaType": "tv",
+        "genreTitle": "剧情"
+      },
+      {
         "id": 291507,
         "type": "tmdb",
         "title": "青春共体",
@@ -340,35 +366,9 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.078,
+        "rating": 8,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
-      },
-      {
-        "id": 84773,
-        "type": "tmdb",
-        "title": "指环王：力量之戒",
-        "originalTitle": "The Lord of the Rings: The Rings of Power",
-        "description": "精灵与索伦之间的战争进入白热化阶段，黑暗魔君则暗中打造一种终极力量，以实现自己的胜利：至尊魔戒。",
-        "releaseDate": "2026-11-11",
-        "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-        "posterPath": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
-        "rating": 7,
-        "mediaType": "tv",
-        "genreTitle": "动作冒险, Sci-Fi & Fantasy"
-      },
-      {
-        "id": 243761,
-        "type": "tmdb",
-        "title": "好搭档",
-        "originalTitle": "굿파트너",
-        "description": "讲述明星律师车恩京和新人律师之间冰冷而炽热的法庭办公室电视剧。描述了面对人生计划中没有的意外离别的人们、在解散家庭的瞬间发生的两难境地。在冷酷的人生平衡游戏中，想要选最好的离婚律师们的故事。",
-        "releaseDate": "2026-11-20",
-        "backdropPath": "/tNHTruWAXAEaoqgCnD3Jv5xUmzx.jpg",
-        "posterPath": "/1buOeSPDofPXbcohhcbyB6IRge1.jpg",
-        "rating": 0,
-        "mediaType": "tv",
-        "genreTitle": "剧情, 喜剧"
       }
     ]
   }
