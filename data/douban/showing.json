@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-10T06:35:51.959Z",
+  "time": "2026-12-11T08:22:04.051Z",
   "data": [
     {
       "id": 1241803,
@@ -19,13 +19,26 @@
       "type": "tmdb",
       "title": "泥面人",
       "originalTitle": "Clayface",
-      "description": "马特·哈根曾是哥谭街头一个出身平凡的少年，一路飞升为好莱坞当红巨星，却因当地黑帮头目的残暴行径惨遭毁容，星途戛然而止。马特被团队抛弃，一无所有之时，一种前沿疗法竟奇迹般帮他恢复了容貌……",
+      "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。",
       "releaseDate": "2026-10-19",
       "backdropPath": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "posterPath": "/lyCEs8sX2dB5vX02Vab5UJq22ix.jpg",
+      "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "rating": 7.7,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
+    },
+    {
+      "id": 1165366,
+      "type": "tmdb",
+      "title": "戴高乐之战：淬炼时代",
+      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
+      "description": "传记片《戴高乐之战》两部曲第一部。1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。",
+      "releaseDate": "2026-06-03",
+      "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+      "posterPath": "/m5ZHHxx6g4AhSD30MIvibwhrPZ5.jpg",
+      "rating": 7.83,
+      "mediaType": "movie",
+      "genreTitle": "历史, 剧情"
     },
     {
       "id": 1299329,
@@ -36,7 +49,7 @@
       "releaseDate": "2026-11-19",
       "backdropPath": "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
       "posterPath": "/alBLQvssdxxhdQaghXVG6EhWRi5.jpg",
-      "rating": 8.692,
+      "rating": 8.5,
       "mediaType": "movie",
       "genreTitle": "剧情, 犯罪"
     },
@@ -49,7 +62,7 @@
       "releaseDate": "2026-01-21",
       "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "rating": 7.616,
+      "rating": 7.539,
       "mediaType": "movie",
       "genreTitle": "爱情, 奇幻"
     },
@@ -88,7 +101,7 @@
       "releaseDate": "2026-11-18",
       "backdropPath": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "posterPath": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-      "rating": 7.6,
+      "rating": 7.623,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
     },
@@ -101,7 +114,7 @@
       "releaseDate": "2026-09-24",
       "backdropPath": "/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "posterPath": "/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
-      "rating": 6.128,
+      "rating": 6.14,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
@@ -162,11 +175,11 @@
       "type": "tmdb",
       "title": "奥德赛",
       "originalTitle": "The Odyssey",
-      "description": "特洛伊战争结束后，伊萨卡国王奥德修斯踏上归途，却因触怒神明而漂泊十年。与此同时，他的妻子珀涅罗珀与儿子忒勒玛科斯在家乡被一群狂妄的求婚者围困，苦苦支撑着一个摇摇欲坠的王国......",
+      "description": "特洛伊战争结束后，伊萨卡国王奥德修斯率领部下踏上漫长的归乡之旅。一路上，他们历经重重磨难与恐怖威胁，奥德修斯也因自己的抉择而陷入挣扎，开始怀疑自己是否还能、又是否应该回到妻子和儿子身边。改编自古希腊诗人荷马的同名史诗。",
       "releaseDate": "2026-07-15",
       "backdropPath": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
       "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
-      "rating": 8.047,
+      "rating": 8.045,
       "mediaType": "movie",
       "genreTitle": "冒险, 动作"
     },
@@ -192,9 +205,22 @@
       "releaseDate": "2024-10-10",
       "backdropPath": "/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
       "posterPath": "/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
-      "rating": 7.215,
+      "rating": 7.214,
       "mediaType": "movie",
       "genreTitle": "爱情, 剧情"
+    },
+    {
+      "id": 693134,
+      "type": "tmdb",
+      "title": "沙丘2",
+      "originalTitle": "Dune: Part Two",
+      "description": "保罗·厄崔迪与契妮及弗雷曼人结盟，踏上向摧毁其家族的阴谋者复仇之路。面对挚爱与已知宇宙命运之间的抉择，他必须努力阻止自己预见的可怕未来。改编自弗兰克·赫伯特的科幻小说《沙丘》。",
+      "releaseDate": "2024-02-27",
+      "backdropPath": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "posterPath": "/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
+      "rating": 8.145,
+      "mediaType": "movie",
+      "genreTitle": "科幻, 冒险"
     },
     {
       "id": 1828882,
@@ -210,30 +236,17 @@
       "genreTitle": "爱情, 科幻"
     },
     {
-      "id": 693134,
+      "id": 438631,
       "type": "tmdb",
-      "title": "沙丘2",
-      "originalTitle": "Dune: Part Two",
-      "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪与契妮及弗雷曼人结盟，踏上向摧毁其家族的阴谋者复仇之路。面对挚爱与已知宇宙命运之间的抉择，他必须努力阻止自己预见的可怕未来。",
-      "releaseDate": "2024-02-27",
-      "backdropPath": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
-      "posterPath": "/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
-      "rating": 8.147,
+      "title": "沙丘",
+      "originalTitle": "Dune",
+      "description": "保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。改编自弗兰克·赫伯特的科幻小说《沙丘》。",
+      "releaseDate": "2021-09-15",
+      "backdropPath": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+      "posterPath": "/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
+      "rating": 7.788,
       "mediaType": "movie",
       "genreTitle": "科幻, 冒险"
-    },
-    {
-      "id": 1502116,
-      "type": "tmdb",
-      "title": "二十四味",
-      "originalTitle": "二十四味",
-      "description": "出国多年后回到故土的四月（袁澧林 饰），发现早已离异的父母重拾旧好，年少时她以极端自虐的方式挽留出轨父亲（钟镇涛 饰）的记忆再度浮现。凉茶铺正面临拆迁，四月要带巧珍（张艾嘉 饰）出国生活，巧珍却希望继续经营凉茶铺。重回家庭的落魄永堂默默为巧珍筹措重开凉茶铺的资金，拼尽全力却误中骗局。一团乱麻时，四月又遇野蛮生长、同父异母的妹妹小景。她将过去逃避的生活、时间以及自省一点点拾起。",
-      "releaseDate": "2026-11-27",
-      "backdropPath": "/8MXsxnInZbTPaLqkXG9rguXxyw4.jpg",
-      "posterPath": "/3BDxKSy6UFx7DZf8HVzVlKR5Xah.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 家庭"
     },
     {
       "id": 1423191,
@@ -244,22 +257,9 @@
       "releaseDate": "2026-09-16",
       "backdropPath": "/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg",
       "posterPath": "/oLLEEUq7In4Ob731KpjrValqM4A.jpg",
-      "rating": 7.518,
+      "rating": 7.519,
       "mediaType": "movie",
       "genreTitle": "恐怖, 科幻"
-    },
-    {
-      "id": 438631,
-      "type": "tmdb",
-      "title": "沙丘",
-      "originalTitle": "Dune",
-      "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。",
-      "releaseDate": "2021-09-15",
-      "backdropPath": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
-      "posterPath": "/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
-      "rating": 7.789,
-      "mediaType": "movie",
-      "genreTitle": "科幻, 冒险"
     },
     {
       "id": 1853966,
@@ -275,6 +275,19 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
+      "id": 1502116,
+      "type": "tmdb",
+      "title": "二十四味",
+      "originalTitle": "二十四味",
+      "description": "出国多年后回到故土的四月（袁澧林 饰），发现早已离异的父母重拾旧好，年少时她以极端自虐的方式挽留出轨父亲（钟镇涛 饰）的记忆再度浮现。凉茶铺正面临拆迁，四月要带巧珍（张艾嘉 饰）出国生活，巧珍却希望继续经营凉茶铺。重回家庭的落魄永堂默默为巧珍筹措重开凉茶铺的资金，拼尽全力却误中骗局。一团乱麻时，四月又遇野蛮生长、同父异母的妹妹小景。她将过去逃避的生活、时间以及自省一点点拾起。",
+      "releaseDate": "2026-11-27",
+      "backdropPath": "/8MXsxnInZbTPaLqkXG9rguXxyw4.jpg",
+      "posterPath": "/3BDxKSy6UFx7DZf8HVzVlKR5Xah.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 家庭"
+    },
+    {
       "id": 1339713,
       "type": "tmdb",
       "title": "痴迷",
@@ -283,7 +296,7 @@
       "releaseDate": "2026-05-13",
       "backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
       "posterPath": "/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
-      "rating": 8.144,
+      "rating": 8.143,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
@@ -299,6 +312,19 @@
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "剧情, 喜剧"
+    },
+    {
+      "id": 1239037,
+      "type": "tmdb",
+      "title": "深度安静",
+      "originalTitle": "深度安靜",
+      "description": "影片改编自林秀赫同名短篇小说。讲述谕明与依庭相遇于大学图书馆里的深度安静区，两人相爱并走入婚姻，正期待迎接第一个孩子。然而，依庭的意外自杀让谕明陷入混乱与痛苦。他想起依庭在怀孕后变得异常，甚至提出离婚。自责的谕明照顾起依庭的家人，透过深入了解她的家庭后，开始理解她的行径，以及她无法面对自己父亲的原因，真相却让人难以接受。",
+      "releaseDate": "2026-03-20",
+      "backdropPath": "/zmvZs90ocaYhp4MPBCKHK3peALQ.jpg",
+      "posterPath": "/rSi6JslKprYh6i0HSfwBMtXnyDd.jpg",
+      "rating": 6.2,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 悬疑"
     },
     {
       "id": 245891,
@@ -327,30 +353,17 @@
       "genreTitle": "犯罪, 剧情"
     },
     {
-      "id": 1839746,
+      "id": 1316427,
       "type": "tmdb",
-      "title": "乌龙镇",
-      "originalTitle": "乌龙镇",
-      "description": "影片讲述民国初，在一个乌龟壳当信用货币流通的乌龙镇，一个留洋回国的理想青年，一个有情怀的青楼女子，一个中饱私囊的腐败官员，一个欠债不还的赖子娃，一个裁缝王眼镜，一个金镶楼小脑壳，一个骑鸵鸟的豆花妹……演绎了一出啼笑皆非的荒诞轻喜剧。这是一个中国第一代“海龟”的故事，一部东方写意美学和电影本体结合的电影。",
-      "releaseDate": "2026-11-28",
-      "backdropPath": "/c6yku1QB9P2wMtWnOF0PIuwFqFW.jpg",
-      "posterPath": "/2jrCIlVMRtUVfCCMziMbM56DTnf.jpg",
-      "rating": 0,
+      "title": "七犬特攻：沙漠惊天",
+      "originalTitle": "7 كلاب",
+      "description": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
+      "releaseDate": "2026-05-27",
+      "backdropPath": "/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
+      "posterPath": "/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
+      "rating": 5.528,
       "mediaType": "movie",
-      "genreTitle": "剧情, 喜剧"
-    },
-    {
-      "id": 1239037,
-      "type": "tmdb",
-      "title": "深度安静",
-      "originalTitle": "深度安靜",
-      "description": "影片改编自林秀赫同名短篇小说。讲述谕明与依庭相遇于大学图书馆里的深度安静区，两人相爱并走入婚姻，正期待迎接第一个孩子。然而，依庭的意外自杀让谕明陷入混乱与痛苦。他想起依庭在怀孕后变得异常，甚至提出离婚。自责的谕明照顾起依庭的家人，透过深入了解她的家庭后，开始理解她的行径，以及她无法面对自己父亲的原因，真相却让人难以接受。",
-      "releaseDate": "2026-03-20",
-      "backdropPath": "/zmvZs90ocaYhp4MPBCKHK3peALQ.jpg",
-      "posterPath": "/rSi6JslKprYh6i0HSfwBMtXnyDd.jpg",
-      "rating": 6.2,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 悬疑"
+      "genreTitle": "动作, 喜剧"
     },
     {
       "id": 1810158,
@@ -366,30 +379,17 @@
       "genreTitle": "犯罪"
     },
     {
-      "id": 1316427,
+      "id": 1839746,
       "type": "tmdb",
-      "title": "七犬特攻：沙漠惊天",
-      "originalTitle": "7 كلاب",
-      "description": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
-      "releaseDate": "2026-05-27",
-      "backdropPath": "/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
-      "posterPath": "/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
-      "rating": 5.528,
-      "mediaType": "movie",
-      "genreTitle": "动作, 喜剧"
-    },
-    {
-      "id": 1325871,
-      "type": "tmdb",
-      "title": "爷爷奶奶那些事",
-      "originalTitle": "爷爷奶奶那些事",
-      "description": "奶奶邓桂英和爷爷杨乔元在80岁时选择了离婚，结束了六十年的包办婚姻。这一举动在当地引起了不小的轰动。杨乔元，一个人住在肮脏破旧的平房里，与周围的人格格不入。而在慢慢衰退的记忆中，邓桂英依旧清楚地记得年轻时爱慕的店员。孙女杨骊珠为了了解爷爷奶奶离婚背后的故事，拿起相机，走进了他们的生活。",
-      "releaseDate": "2026-11-10",
-      "backdropPath": "/82aWdi9FB11HbAvaYfG59vbVALg.jpg",
-      "posterPath": "/dMKb608XAUAo6xxej0Rf3ljEgTa.jpg",
+      "title": "乌龙镇",
+      "originalTitle": "乌龙镇",
+      "description": "影片讲述民国初，在一个乌龟壳当信用货币流通的乌龙镇，一个留洋回国的理想青年，一个有情怀的青楼女子，一个中饱私囊的腐败官员，一个欠债不还的赖子娃，一个裁缝王眼镜，一个金镶楼小脑壳，一个骑鸵鸟的豆花妹……演绎了一出啼笑皆非的荒诞轻喜剧。这是一个中国第一代“海龟”的故事，一部东方写意美学和电影本体结合的电影。",
+      "releaseDate": "2026-11-28",
+      "backdropPath": "/c6yku1QB9P2wMtWnOF0PIuwFqFW.jpg",
+      "posterPath": "/2jrCIlVMRtUVfCCMziMbM56DTnf.jpg",
       "rating": 0,
       "mediaType": "movie",
-      "genreTitle": "纪录"
+      "genreTitle": "剧情, 喜剧"
     },
     {
       "id": 1567259,
@@ -403,6 +403,19 @@
       "rating": 3,
       "mediaType": "movie",
       "genreTitle": "剧情, 悬疑"
+    },
+    {
+      "id": 1529692,
+      "type": "tmdb",
+      "title": "夫妻一场",
+      "originalTitle": "夫妻一场",
+      "description": "相识于原博的还俗派对时，李欣冉还是位身患抑郁症的女演员。处于人生低谷的俩人一见钟情，他们迅速走到一起，迎来第一个孩子。带着几百万积蓄，他们憧憬着理想生活，却因挥霍和缺乏理财经验，陷入了经济危机。为扭转困境，原博计划在安吉山中创办手碟乐器工厂。青山绿水似乎是他们梦想中的乌托邦。然而，随着第二个孩子的降生，事业夭折，合伙人离开，债务缠身。日常琐碎与经济压力逐渐蚕食了曾经炙热的感情。在深山中，他们爱到一无所有，只剩彼此。",
+      "releaseDate": "2026-11-13",
+      "backdropPath": "/xDNGfVnpeigQM91xERsclvGXoQ2.jpg",
+      "posterPath": "/lvyMA8zaj6jaFQHL1XzSUqQ2k2N.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
     },
     {
       "id": 1409470,
@@ -431,14 +444,14 @@
       "genreTitle": "动画, 奇幻"
     },
     {
-      "id": 1529692,
+      "id": 1325871,
       "type": "tmdb",
-      "title": "夫妻一场",
-      "originalTitle": "夫妻一场",
-      "description": "相识于原博的还俗派对时，李欣冉还是位身患抑郁症的女演员。处于人生低谷的俩人一见钟情，他们迅速走到一起，迎来第一个孩子。带着几百万积蓄，他们憧憬着理想生活，却因挥霍和缺乏理财经验，陷入了经济危机。为扭转困境，原博计划在安吉山中创办手碟乐器工厂。青山绿水似乎是他们梦想中的乌托邦。然而，随着第二个孩子的降生，事业夭折，合伙人离开，债务缠身。日常琐碎与经济压力逐渐蚕食了曾经炙热的感情。在深山中，他们爱到一无所有，只剩彼此。",
-      "releaseDate": "2026-11-13",
-      "backdropPath": "/xDNGfVnpeigQM91xERsclvGXoQ2.jpg",
-      "posterPath": "/lvyMA8zaj6jaFQHL1XzSUqQ2k2N.jpg",
+      "title": "爷爷奶奶那些事",
+      "originalTitle": "爷爷奶奶那些事",
+      "description": "奶奶邓桂英和爷爷杨乔元在80岁时选择了离婚，结束了六十年的包办婚姻。这一举动在当地引起了不小的轰动。杨乔元，一个人住在肮脏破旧的平房里，与周围的人格格不入。而在慢慢衰退的记忆中，邓桂英依旧清楚地记得年轻时爱慕的店员。孙女杨骊珠为了了解爷爷奶奶离婚背后的故事，拿起相机，走进了他们的生活。",
+      "releaseDate": "2026-11-10",
+      "backdropPath": "/82aWdi9FB11HbAvaYfG59vbVALg.jpg",
+      "posterPath": "/dMKb608XAUAo6xxej0Rf3ljEgTa.jpg",
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "纪录"
@@ -465,22 +478,9 @@
       "releaseDate": "2026-09-17",
       "backdropPath": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
       "posterPath": "/xJDyxCdAmzmkPt5rKrjRFvkZ88D.jpg",
-      "rating": 7.239,
+      "rating": 7.246,
       "mediaType": "movie",
       "genreTitle": "动画, 科幻"
-    },
-    {
-      "id": 18672,
-      "type": "tmdb",
-      "title": "笑傲江湖2：东方不败",
-      "originalTitle": "笑傲江湖II東方不敗",
-      "description": "华山派大弟子令狐冲（李连杰 饰）在经历江湖纷争后，本欲与师妹岳灵珊（李嘉欣 饰）及众师弟一同归隐，退出江湖。然而，此时的武林正被一场巨大阴谋笼罩。日月神教教主东方不败（林青霞 饰）凭借绝世武功《葵花宝典》篡权，囚禁了原教主任我行（任世官 饰），并勾结东瀛浪人，意图颠覆朝廷。\r 令狐冲在途中偶遇一位超凡脱俗的神秘女子，两人月下对饮，引为知己，令狐冲更对这位女子暗生情愫。他全然不知，眼前这位佳人，正是他受朋友任盈盈（关之琳 饰）和蓝凤凰（袁洁莹 饰）所托、计划要铲除的魔教枭雄东方不败。\r 与此同时，东方不败为巩固权势，开始铲除教内异己。当令狐冲得知自己的同门师兄弟惨遭东方不败毒手时，他义愤填膺，决心联手任盈盈、向问天（刘洵 饰）以及被救出的任我行，攻上黑木崖，为同门报仇。\r 在最终的决战中，令狐冲震惊地发现，那个与自己有过一段情缘、刻骨铭心的神秘女子，竟然就是他要手刃的仇敌东方不败。爱恨交织与江湖大义在前，两人展开了一场惊天动地的生死对决。东方不败虽武功盖世，但因对令狐冲手下留情，最终坠下悬崖。\r 风波平息后，重掌大权的任我行变得与昔日的东方不败一样专横，开始大肆清除异己。令狐冲看透江湖权力斗争的循环与虚妄，心灰意冷之下，选择携师妹岳灵珊浪迹天涯，真正远离这个纷扰的江湖。",
-      "releaseDate": "1992-06-26",
-      "backdropPath": "/4hCNxfO3mFYxsrjXKeUgoSOMRtv.jpg",
-      "posterPath": "/yZYzCiF0uGSg6kRkDE1UKzuesaF.jpg",
-      "rating": 6.543,
-      "mediaType": "movie",
-      "genreTitle": "动作, 奇幻"
     },
     {
       "id": 1811142,
@@ -496,6 +496,19 @@
       "genreTitle": "剧情"
     },
     {
+      "id": 18672,
+      "type": "tmdb",
+      "title": "笑傲江湖2：东方不败",
+      "originalTitle": "笑傲江湖II東方不敗",
+      "description": "华山派大弟子令狐冲（李连杰 饰）在经历江湖纷争后，本欲与师妹岳灵珊（李嘉欣 饰）及众师弟一同归隐，退出江湖。然而，此时的武林正被一场巨大阴谋笼罩。日月神教教主东方不败（林青霞 饰）凭借绝世武功《葵花宝典》篡权，囚禁了原教主任我行（任世官 饰），并勾结东瀛浪人，意图颠覆朝廷。\r 令狐冲在途中偶遇一位超凡脱俗的神秘女子，两人月下对饮，引为知己，令狐冲更对这位女子暗生情愫。他全然不知，眼前这位佳人，正是他受朋友任盈盈（关之琳 饰）和蓝凤凰（袁洁莹 饰）所托、计划要铲除的魔教枭雄东方不败。\r 与此同时，东方不败为巩固权势，开始铲除教内异己。当令狐冲得知自己的同门师兄弟惨遭东方不败毒手时，他义愤填膺，决心联手任盈盈、向问天（刘洵 饰）以及被救出的任我行，攻上黑木崖，为同门报仇。\r 在最终的决战中，令狐冲震惊地发现，那个与自己有过一段情缘、刻骨铭心的神秘女子，竟然就是他要手刃的仇敌东方不败。爱恨交织与江湖大义在前，两人展开了一场惊天动地的生死对决。东方不败虽武功盖世，但因对令狐冲手下留情，最终坠下悬崖。\r 风波平息后，重掌大权的任我行变得与昔日的东方不败一样专横，开始大肆清除异己。令狐冲看透江湖权力斗争的循环与虚妄，心灰意冷之下，选择携师妹岳灵珊浪迹天涯，真正远离这个纷扰的江湖。",
+      "releaseDate": "1992-06-26",
+      "backdropPath": "/4hCNxfO3mFYxsrjXKeUgoSOMRtv.jpg",
+      "posterPath": "/yZYzCiF0uGSg6kRkDE1UKzuesaF.jpg",
+      "rating": 6.543,
+      "mediaType": "movie",
+      "genreTitle": "动作, 奇幻"
+    },
+    {
       "id": 10376,
       "type": "tmdb",
       "title": "海上钢琴师",
@@ -504,22 +517,22 @@
       "releaseDate": "1998-10-28",
       "backdropPath": "/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
       "posterPath": "/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
-      "rating": 8.232,
+      "rating": 8.231,
       "mediaType": "movie",
       "genreTitle": "剧情, 音乐"
     },
     {
-      "id": 1260951,
+      "id": 1352423,
       "type": "tmdb",
-      "title": "好东西",
-      "originalTitle": "好东西",
-      "description": "单亲妈妈王铁梅带着女儿王茉莉搬到新家，结识了性格截然不同的邻居小叶。王铁梅坚强能干，习惯照顾身边的人；小叶看似柔软随性，却常常用谎言掩饰自己的真实感受。面对各自过去留下的伤痛和生活中的新问题，两人在相处中逐渐成为彼此的依靠。与此同时，王铁梅的前夫不时重新介入她和女儿的生活，而王茉莉的鼓手老师也为她带来一段新的关系可能。几个性格与观念各不相同的人由此不断碰撞，也开始重新思考爱情、家庭以及自己真正想要的生活……",
-      "releaseDate": "2024-11-09",
-      "backdropPath": "/eciyOCAyvkXEONZmwgwP2542v4K.jpg",
-      "posterPath": "/kuQO3bcg17t9wDSUXHF1oBOkZVl.jpg",
-      "rating": 7.571,
+      "title": "凤凰山下·词",
+      "originalTitle": "凤凰山下·词",
+      "description": "为了找回记忆中的故乡，祝新试图还原一首千年前的宋词的旋律，并由此开始了一场跨越时空的旅程。",
+      "releaseDate": "2026-11-28",
+      "backdropPath": "/hR9pFWMfdFDKUmpqeUHf000hUkj.jpg",
+      "posterPath": "/ogR5EcpHT7ckIAreQJG6JBDbDc7.jpg",
+      "rating": 0,
       "mediaType": "movie",
-      "genreTitle": "剧情, 爱情"
+      "genreTitle": "纪录"
     },
     {
       "id": 1563608,
@@ -528,11 +541,24 @@
       "originalTitle": "什么意思夫妇",
       "description": "沈默和天意是一对中年夫妻，正在经历婚姻的第三个七年之痒，锅碗瓢盆的碰撞，终于让积压许久的烦躁、嫌弃和失望彻底爆发，三十天的离婚冷静期，即将奏响他们婚姻的终曲。",
       "releaseDate": "2026-10-01",
-      "backdropPath": "/vPoEbGeBuAfag3TcFzwPt9EqVWT.jpg",
+      "backdropPath": "/yHmgFcHMxU7xSNKJ8QRf30BTIKL.jpg",
       "posterPath": "/uofN38bDaG3qYeLoerXynlVRHRt.jpg",
-      "rating": 6,
+      "rating": 6.667,
       "mediaType": "movie",
       "genreTitle": "剧情, 喜剧"
+    },
+    {
+      "id": 1314764,
+      "type": "tmdb",
+      "title": "世界日出时",
+      "originalTitle": "世界日出时",
+      "description": "露西 —— 目前已知最早的人类祖先之一，被称为“人类祖母”。\r 　　研究生马科在潜心写作关于“露西”的语言学论文，他坚信露西拥有人类最早的语言能力。教授李彤表面质疑马科，实则在他的论文里找到了解释她女儿失踪的线索。\r 　　马科焦虑于现实和写作，此时妈妈海燕突然频繁出没在他的生活里。妈妈带领马科来到了她所购买的古朽老宅，通过这个神秘的屋子，妈妈的心事与心愿都在慢慢揭开，而马科的生活逐渐与论文中的世界不分彼此…\r 　　露西的身影浮现，人类祖母的呢喃声里，闪烁着爱的呼唤。",
+      "releaseDate": "2026-11-28",
+      "backdropPath": "/k4B8lG3zUz7aPEkS5rwceD8fdvp.jpg",
+      "posterPath": "/wHwWSSO3zivt5Kztoh9sUiuOP9I.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
     },
     {
       "id": 925725,
@@ -561,19 +587,6 @@
       "genreTitle": "犯罪, 剧情"
     },
     {
-      "id": 1314764,
-      "type": "tmdb",
-      "title": "世界日出时",
-      "originalTitle": "世界日出时",
-      "description": "露西 —— 目前已知最早的人类祖先之一，被称为“人类祖母”。\r 　　研究生马科在潜心写作关于“露西”的语言学论文，他坚信露西拥有人类最早的语言能力。教授李彤表面质疑马科，实则在他的论文里找到了解释她女儿失踪的线索。\r 　　马科焦虑于现实和写作，此时妈妈海燕突然频繁出没在他的生活里。妈妈带领马科来到了她所购买的古朽老宅，通过这个神秘的屋子，妈妈的心事与心愿都在慢慢揭开，而马科的生活逐渐与论文中的世界不分彼此…\r 　　露西的身影浮现，人类祖母的呢喃声里，闪烁着爱的呼唤。",
-      "releaseDate": "2026-11-28",
-      "backdropPath": "/k4B8lG3zUz7aPEkS5rwceD8fdvp.jpg",
-      "posterPath": "/wHwWSSO3zivt5Kztoh9sUiuOP9I.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "剧情"
-    },
-    {
       "id": 1801350,
       "type": "tmdb",
       "title": "我的身后是祖国",
@@ -595,9 +608,22 @@
       "releaseDate": "1987-07-01",
       "backdropPath": "/ylBiGZhgBsly0frseG2PvqoYM4o.jpg",
       "posterPath": "/qULkpJ4fq9wbtautj4Jq4PFc0W5.jpg",
-      "rating": 7.9,
+      "rating": 7.926,
       "mediaType": "movie",
       "genreTitle": "剧情, 冒险"
+    },
+    {
+      "id": 1841905,
+      "type": "tmdb",
+      "title": "像风一样自由",
+      "originalTitle": "像风一样自由",
+      "description": "女主角伊娜(屈菁菁饰)和未婚夫古兵(范逸臣饰)历经7年的爱情长跑后，终于决定走入婚姻的殿堂。然而在婚礼前夕，伊娜却打包行装只身奔赴古老的村落……",
+      "releaseDate": "2026-11-27",
+      "backdropPath": "/lEyluO4WrXLnlhJt4E4vDU7C96F.jpg",
+      "posterPath": "/1cuvc6ovOqBrEm6Nxtvu9doY7tK.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "爱情"
     },
     {
       "id": 414419,
@@ -608,61 +634,9 @@
       "releaseDate": "2011-03-27",
       "backdropPath": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
       "posterPath": "/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
-      "rating": 8.1,
+      "rating": 8.112,
       "mediaType": "movie",
       "genreTitle": "动作, 犯罪"
-    },
-    {
-      "id": 1352423,
-      "type": "tmdb",
-      "title": "凤凰山下·词",
-      "originalTitle": "凤凰山下·词",
-      "description": "为了找回记忆中的故乡，祝新试图还原一首千年前的宋词的旋律，并由此开始了一场跨越时空的旅程。",
-      "releaseDate": "2026-11-28",
-      "backdropPath": "/hR9pFWMfdFDKUmpqeUHf000hUkj.jpg",
-      "posterPath": "/ogR5EcpHT7ckIAreQJG6JBDbDc7.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
-      "id": 451995,
-      "type": "tmdb",
-      "title": "脸庞，村庄",
-      "originalTitle": "Visages Villages",
-      "description": "作为阿涅斯·瓦尔达提名奥斯卡的晚年力作，这部充满手工温度的人文主义杰作，记录下八旬导演与三十余岁的街头摄影师JR的跨界合作。二人驾驶可即时输出巨幅肖像的摄影车，穿梭于法国乡间，将沿途相遇的农民、退役矿工、码头工人等普通人的肖像张贴于当地墙垣。这些故事拼贴出一幅传统在现代化浪潮中绵延的国度图景。这部布满岔路的公路电影、迷人的跨代际伙伴电影，以及献给各行匠人的颂歌，在瓦尔达追溯往昔与编织新忆的过程中，最终凝结成对艺术、人际关系与生命本身转瞬即逝的深刻沉思。[标准收藏]",
-      "releaseDate": "2017-06-28",
-      "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
-      "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
-      "rating": 7.63,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
-      "id": 11368,
-      "type": "tmdb",
-      "title": "血迷宫",
-      "originalTitle": "Blood Simple",
-      "description": "科恩兄弟贯穿创作生涯的、穿越边缘美国的暗黑喜剧之旅，正是从这部锐利冰冷的德州新黑色电影启程。片中一位卑劣的酒馆老板因一念杀机掀起了腥风血雨，演员麦·艾美特·华许以黄西装、牛仔帽和全然失序的道德准则化身游走于罪案中的滑头侦探，弗兰西斯·麦克多蒙德精妙的银幕首秀则预示了她通往巨星之路的起点。科恩兄弟数十年创作中标志性的严密剧本与独创风格，在此首部作品中已全然显现：摄影指导巴里·索南菲尔德摒弃黑白明暗对照法，转而运用霓虹灯与点唱机色彩的视觉交响，搭配卡特·伯威尔萦绕心头的配乐，营造出悚丽而震颤的视听效果。本片融汇廉价小说与低成本恐怖片的元素，为新一代观众重塑了黑色电影范式，标志着一个将改变美国独立电影格局的创作集体的登场。",
-      "releaseDate": "1985-01-18",
-      "backdropPath": "/rGPoNNk4fvgG2mvkNAxJJPlszOu.jpg",
-      "posterPath": "/AgZYRlHfZUdrcG70loMrI5kcP6N.jpg",
-      "rating": 7.249,
-      "mediaType": "movie",
-      "genreTitle": "犯罪, 剧情"
-    },
-    {
-      "id": 1823190,
-      "type": "tmdb",
-      "title": "无可替代的你",
-      "originalTitle": "无可替代的你",
-      "description": "城市白领代依曼困于平淡压抑的婚姻，在日复一日的消磨中终于直面情感裂痕；年轻的可可如飞蛾扑火，于炽热的邂逅里奔赴一场义无反顾的爱恋；无霜深陷绵长的情感执念，在等待与失落中反复打捞自己。三段人生彼此交织，映照出当代婚恋里最真实的迷茫、挣扎与选择。历经悲欢得失，三人逐渐释怀，并最终懂得：不必执着追寻长久相伴的结局，那些共处时光、相爱朝夕与细碎温热的情感记忆，才是生命里最为珍贵且无可替代的。",
-      "releaseDate": "2026-11-11",
-      "backdropPath": "/c6GkWYWR1dwiy40Gb0lqRgC3km9.jpg",
-      "posterPath": "/oy9nw6dWTryfaBguBWfRa16Zetb.jpg",
-      "rating": 3,
-      "mediaType": "movie",
-      "genreTitle": "喜剧, 爱情"
     },
     {
       "id": 24657,
@@ -691,30 +665,43 @@
       "genreTitle": "喜剧, 犯罪"
     },
     {
-      "id": 1841905,
+      "id": 451995,
       "type": "tmdb",
-      "title": "像风一样自由",
-      "originalTitle": "像风一样自由",
-      "description": "女主角伊娜(屈菁菁饰)和未婚夫古兵(范逸臣饰)历经7年的爱情长跑后，终于决定走入婚姻的殿堂。然而在婚礼前夕，伊娜却打包行装只身奔赴古老的村落……",
-      "releaseDate": "2026-11-27",
-      "backdropPath": "/lEyluO4WrXLnlhJt4E4vDU7C96F.jpg",
-      "posterPath": "/1cuvc6ovOqBrEm6Nxtvu9doY7tK.jpg",
-      "rating": 0,
+      "title": "脸庞，村庄",
+      "originalTitle": "Visages Villages",
+      "description": "作为阿涅斯·瓦尔达提名奥斯卡的晚年力作，这部充满手工温度的人文主义杰作，记录下八旬导演与三十余岁的街头摄影师JR的跨界合作。二人驾驶可即时输出巨幅肖像的摄影车，穿梭于法国乡间，将沿途相遇的农民、退役矿工、码头工人等普通人的肖像张贴于当地墙垣。这些故事拼贴出一幅传统在现代化浪潮中绵延的国度图景。这部布满岔路的公路电影、迷人的跨代际伙伴电影，以及献给各行匠人的颂歌，在瓦尔达追溯往昔与编织新忆的过程中，最终凝结成对艺术、人际关系与生命本身转瞬即逝的深刻沉思。[标准收藏]",
+      "releaseDate": "2017-06-28",
+      "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
+      "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
+      "rating": 7.63,
       "mediaType": "movie",
-      "genreTitle": "爱情"
+      "genreTitle": "纪录"
     },
     {
-      "id": 427,
+      "id": 1151272,
       "type": "tmdb",
-      "title": "我的舅舅",
-      "originalTitle": "Mon oncle",
-      "description": "于洛先生（雅克·塔蒂 饰）从乡下来，到了巴黎的姐姐（阿德里安娜·色万提 饰）家里小住，对姐姐家中各种现代化设备极其不适应，经常被搞得手忙脚乱。还好小侄子杰拉德喜欢这个舅舅，和他到处去玩，杰拉德同样不喜欢家里的现代化设备，因此于洛还带他去郊区老屋玩耍。于洛的姐夫阿尔贝勒先生（让·皮埃尔·佐拉 饰）帮于洛在自己工厂找了一份工作，可是于洛同样不适应现代化的操作机器，搞砸了许多事情，闹了许多笑话，姐夫对他忍无可忍，决定介绍另一份工作打发他离开，而于洛开心地同小侄子话别，只当结束了一个不同寻常的假期……",
-      "releaseDate": "1958-05-10",
-      "backdropPath": "/3yYNJeR6JynSE3Y1AfVIJQ6g3UX.jpg",
-      "posterPath": "/lCz7epnsQalrzmKqu6MPUDO9eUo.jpg",
-      "rating": 7.432,
+      "title": "接近终点",
+      "originalTitle": "Sirāt",
+      "description": "在地下狂欢派对的震耳低音中，路易斯（塞尔希·洛佩斯 饰）与儿子埃斯特班穿越沙漠，寻找几个月前在派对中失踪的女儿兼姐姐玛尔。随着他们深入这片炽热、混乱的边境地带，面对陌生的自由与逐渐崩塌的秩序，他们不仅在寻找亲人，也在寻找自我。影片以纪录片质感的长镜头与沉默的凝视，构建出一场关于极限、信仰与家庭的灵性旅程。",
+      "releaseDate": "2025-06-06",
+      "backdropPath": "/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
+      "posterPath": "/x2fvCwk1xEasxhdGwkvIV45SxWQ.jpg",
+      "rating": 6.776,
       "mediaType": "movie",
-      "genreTitle": "喜剧"
+      "genreTitle": "剧情, 惊悚"
+    },
+    {
+      "id": 11368,
+      "type": "tmdb",
+      "title": "血迷宫",
+      "originalTitle": "Blood Simple",
+      "description": "科恩兄弟贯穿创作生涯的、穿越边缘美国的暗黑喜剧之旅，正是从这部锐利冰冷的德州新黑色电影启程。片中一位卑劣的酒馆老板因一念杀机掀起了腥风血雨，演员麦·艾美特·华许以黄西装、牛仔帽和全然失序的道德准则化身游走于罪案中的滑头侦探，弗兰西斯·麦克多蒙德精妙的银幕首秀则预示了她通往巨星之路的起点。科恩兄弟数十年创作中标志性的严密剧本与独创风格，在此首部作品中已全然显现：摄影指导巴里·索南菲尔德摒弃黑白明暗对照法，转而运用霓虹灯与点唱机色彩的视觉交响，搭配卡特·伯威尔萦绕心头的配乐，营造出悚丽而震颤的视听效果。本片融汇廉价小说与低成本恐怖片的元素，为新一代观众重塑了黑色电影范式，标志着一个将改变美国独立电影格局的创作集体的登场。",
+      "releaseDate": "1985-01-18",
+      "backdropPath": "/rGPoNNk4fvgG2mvkNAxJJPlszOu.jpg",
+      "posterPath": "/AgZYRlHfZUdrcG70loMrI5kcP6N.jpg",
+      "rating": 7.251,
+      "mediaType": "movie",
+      "genreTitle": "犯罪, 剧情"
     },
     {
       "id": 1503023,
@@ -743,30 +730,17 @@
       "genreTitle": "喜剧, 剧情"
     },
     {
-      "id": 1811193,
+      "id": 427,
       "type": "tmdb",
-      "title": "清气满乾坤",
-      "originalTitle": "清气满乾坤",
-      "description": "影片讲述了靳宇轩作为老纪检人，业务出色政治过硬，带着岳泓光与林燕两个年轻纪检人接受任务，调查发现住建局局长项耀飞被身边的特定关系人薛冰玉和房地产商人黄小龙所“围猎”，围绕在项耀飞身上的贪腐问题严重，靳宇轩带着小组成员找到突破口，靳宇轩坚守初心，不惧困难阻力、直面各种威胁，最终将项耀飞及相关特定关系人全部绳之以法的故事。",
-      "releaseDate": "2026-11-08",
-      "backdropPath": "/lr9MwG2e8YEYW0aLeF8ImRKTPp3.jpg",
-      "posterPath": "/ui6KVXPZ45rA1fkr9DycU4khQi6.jpg",
-      "rating": 0,
+      "title": "我的舅舅",
+      "originalTitle": "Mon oncle",
+      "description": "于洛先生（雅克·塔蒂 饰）从乡下来，到了巴黎的姐姐（阿德里安娜·色万提 饰）家里小住，对姐姐家中各种现代化设备极其不适应，经常被搞得手忙脚乱。还好小侄子杰拉德喜欢这个舅舅，和他到处去玩，杰拉德同样不喜欢家里的现代化设备，因此于洛还带他去郊区老屋玩耍。于洛的姐夫阿尔贝勒先生（让·皮埃尔·佐拉 饰）帮于洛在自己工厂找了一份工作，可是于洛同样不适应现代化的操作机器，搞砸了许多事情，闹了许多笑话，姐夫对他忍无可忍，决定介绍另一份工作打发他离开，而于洛开心地同小侄子话别，只当结束了一个不同寻常的假期……",
+      "releaseDate": "1958-05-10",
+      "backdropPath": "/3yYNJeR6JynSE3Y1AfVIJQ6g3UX.jpg",
+      "posterPath": "/lCz7epnsQalrzmKqu6MPUDO9eUo.jpg",
+      "rating": 7.432,
       "mediaType": "movie",
-      "genreTitle": "剧情"
-    },
-    {
-      "id": 1151272,
-      "type": "tmdb",
-      "title": "接近终点",
-      "originalTitle": "Sirāt",
-      "description": "在地下狂欢派对的震耳低音中，路易斯（塞尔希·洛佩斯 饰）与儿子埃斯特班穿越沙漠，寻找几个月前在派对中失踪的女儿兼姐姐玛尔。随着他们深入这片炽热、混乱的边境地带，面对陌生的自由与逐渐崩塌的秩序，他们不仅在寻找亲人，也在寻找自我。影片以纪录片质感的长镜头与沉默的凝视，构建出一场关于极限、信仰与家庭的灵性旅程。",
-      "releaseDate": "2025-06-06",
-      "backdropPath": "/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
-      "posterPath": "/x2fvCwk1xEasxhdGwkvIV45SxWQ.jpg",
-      "rating": 6.776,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 惊悚"
+      "genreTitle": "喜剧"
     },
     {
       "id": 11475,
@@ -790,6 +764,19 @@
       "releaseDate": "2026-11-29",
       "backdropPath": null,
       "posterPath": "/5TCOPX5MGsg9HkF39gLLfpT5V2s.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
+    },
+    {
+      "id": 1811193,
+      "type": "tmdb",
+      "title": "清气满乾坤",
+      "originalTitle": "清气满乾坤",
+      "description": "影片讲述了靳宇轩作为老纪检人，业务出色政治过硬，带着岳泓光与林燕两个年轻纪检人接受任务，调查发现住建局局长项耀飞被身边的特定关系人薛冰玉和房地产商人黄小龙所“围猎”，围绕在项耀飞身上的贪腐问题严重，靳宇轩带着小组成员找到突破口，靳宇轩坚守初心，不惧困难阻力、直面各种威胁，最终将项耀飞及相关特定关系人全部绳之以法的故事。",
+      "releaseDate": "2026-11-08",
+      "backdropPath": "/lr9MwG2e8YEYW0aLeF8ImRKTPp3.jpg",
+      "posterPath": "/ui6KVXPZ45rA1fkr9DycU4khQi6.jpg",
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "剧情"
@@ -834,32 +821,6 @@
       "genreTitle": "纪录"
     },
     {
-      "id": 1650896,
-      "type": "tmdb",
-      "title": "小猪佩奇·完美假期",
-      "originalTitle": "小猪佩奇·完美假期",
-      "description": "当佩奇得知今年全家不会去度假时，她感到非常失落。然而一场突如其来的暴风雨，竟将她带到了遥远的中国！佩奇一路解锁奇妙冒险，直到与家人重逢，佩奇拥有了最完美的假期。",
-      "releaseDate": "2026-09-25",
-      "backdropPath": "/jRlvwhczCBfIBBT4BRDQ51cBRuv.jpg",
-      "posterPath": "/he7GN5W8lrhvu09qe6GauTBlFg1.jpg",
-      "rating": 10,
-      "mediaType": "movie",
-      "genreTitle": "动画, 冒险"
-    },
-    {
-      "id": 1185806,
-      "type": "tmdb",
-      "title": "汪汪队立大功大电影3：勇闯恐龙岛",
-      "originalTitle": "PAW Patrol: The Dino Movie",
-      "description": "一场突如其来的超强风暴，将莱德队长与汪汪队意外带到神秘恐龙岛，还邂逅了被困荒岛的新朋友小狗乐乐。与此同时，宿敌海丁那市长大肆采矿，不慎唤醒沉睡火山！岩浆喷涌、岛屿崩塌，恐龙岛陷入巨大危机。面对这场规模空前的惊险灾难，勇敢的汪汪队绝不退缩！狗狗们携手恐龙并肩作战，能否冲破险境、化解危机，守护恐龙岛？",
-      "releaseDate": "2026-07-23",
-      "backdropPath": "/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
-      "posterPath": "/ypDehxii2vqentHazypviu0u1dy.jpg",
-      "rating": 8.161,
-      "mediaType": "movie",
-      "genreTitle": "动画, 冒险"
-    },
-    {
       "id": 1275081,
       "type": "tmdb",
       "title": "再会长江",
@@ -871,6 +832,19 @@
       "rating": 8,
       "mediaType": "movie",
       "genreTitle": "纪录"
+    },
+    {
+      "id": 1650896,
+      "type": "tmdb",
+      "title": "小猪佩奇·完美假期",
+      "originalTitle": "小猪佩奇·完美假期",
+      "description": "当佩奇得知今年全家不会去度假时，她感到非常失落。然而一场突如其来的暴风雨，竟将她带到了遥远的中国！佩奇一路解锁奇妙冒险，直到与家人重逢，佩奇拥有了最完美的假期。",
+      "releaseDate": "2026-09-25",
+      "backdropPath": "/jRlvwhczCBfIBBT4BRDQ51cBRuv.jpg",
+      "posterPath": "/he7GN5W8lrhvu09qe6GauTBlFg1.jpg",
+      "rating": 10,
+      "mediaType": "movie",
+      "genreTitle": "动画, 冒险"
     },
     {
       "id": 1801310,
@@ -899,17 +873,17 @@
       "genreTitle": "纪录"
     },
     {
-      "id": 921937,
+      "id": 1147747,
       "type": "tmdb",
-      "title": "穆桂英挂帅(京剧)",
-      "originalTitle": "穆桂英挂帅(京剧)",
-      "description": "西夏王造反，佘太君差杨文广、杨金花进京打探。杨文广校场比武，刀劈王伦。宋王赐印命其母穆桂英挂帅出征。穆桂英先不愿挂帅，经佘太君劝勉，念及国家危亡，抛弃私愤，顿然振奋，慷慨誓师整肃军纪，率领大军出征。",
-      "releaseDate": "2017-04-21",
-      "backdropPath": null,
-      "posterPath": "/iQuk3dJMp3lmpw7yb0JySL7Z6m1.jpg",
-      "rating": 0,
+      "title": "蓝鲸：庞然大物归来",
+      "originalTitle": "Blue Whales: Return of the Giants",
+      "description": "",
+      "releaseDate": "2023-05-25",
+      "backdropPath": "/stXyO1gITPss9E3cMguPq3n4C1l.jpg",
+      "posterPath": "/oagzjjrwlTQbMWO2Ayi6SI0LeZV.jpg",
+      "rating": 6,
       "mediaType": "movie",
-      "genreTitle": ""
+      "genreTitle": "纪录"
     },
     {
       "id": 1316352,
@@ -920,6 +894,19 @@
       "releaseDate": "2015-04-23",
       "backdropPath": null,
       "posterPath": "/uh55Z5N8NflRda9skAvEMmUwImP.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": ""
+    },
+    {
+      "id": 921937,
+      "type": "tmdb",
+      "title": "穆桂英挂帅(京剧)",
+      "originalTitle": "穆桂英挂帅(京剧)",
+      "description": "西夏王造反，佘太君差杨文广、杨金花进京打探。杨文广校场比武，刀劈王伦。宋王赐印命其母穆桂英挂帅出征。穆桂英先不愿挂帅，经佘太君劝勉，念及国家危亡，抛弃私愤，顿然振奋，慷慨誓师整肃军纪，率领大军出征。",
+      "releaseDate": "2017-04-21",
+      "backdropPath": null,
+      "posterPath": "/iQuk3dJMp3lmpw7yb0JySL7Z6m1.jpg",
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": ""
@@ -936,19 +923,6 @@
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "电视电影"
-    },
-    {
-      "id": 1147747,
-      "type": "tmdb",
-      "title": "蓝鲸：庞然大物归来",
-      "originalTitle": "Blue Whales: Return of the Giants",
-      "description": "",
-      "releaseDate": "2023-05-25",
-      "backdropPath": "/stXyO1gITPss9E3cMguPq3n4C1l.jpg",
-      "posterPath": "/oagzjjrwlTQbMWO2Ayi6SI0LeZV.jpg",
-      "rating": 6,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
     }
   ]
 }
