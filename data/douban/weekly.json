@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-10T08:37:07.663Z",
+  "time": "2026-12-11T09:53:26.834Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,20 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.318,
+        "rating": 8.316,
+        "mediaType": "movie",
+        "genreTitle": "纪录"
+      },
+      {
+        "id": 1755291,
+        "type": "tmdb",
+        "title": "附带伤亡",
+        "originalTitle": "NAZA",
+        "description": "影片在夜晚的特拉维夫屋顶拍摄，揭示以色列在加沙对巴勒斯坦平民实施大规模杀戮背后的系统。",
+        "releaseDate": "2026-09-25",
+        "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+        "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
+        "rating": 8.084,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -24,9 +37,35 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.322,
+        "rating": 7.3,
         "mediaType": "movie",
         "genreTitle": "剧情"
+      },
+      {
+        "id": 1643567,
+        "type": "tmdb",
+        "title": "古宅老友记：巴顿庄园鬼上身",
+        "originalTitle": "Ghosts: The Possession of Button House",
+        "description": "几个少年在废弃的巴顿庄园举行降灵会，其中一个男孩被朱利安的鬼魂附身，事情开始变得一团糟。",
+        "releaseDate": "2026-10-23",
+        "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+        "posterPath": "/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
+        "rating": 7.15,
+        "mediaType": "movie",
+        "genreTitle": "奇幻, 喜剧"
+      },
+      {
+        "id": 1400940,
+        "type": "tmdb",
+        "title": "泥面人",
+        "originalTitle": "Clayface",
+        "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
+        "releaseDate": "2026-10-19",
+        "backdropPath": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+        "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
+        "rating": 7.711,
+        "mediaType": "movie",
+        "genreTitle": "恐怖, 惊悚"
       },
       {
         "id": 1437696,
@@ -37,35 +76,9 @@
         "releaseDate": "2026-06-19",
         "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
         "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
-        "rating": 7.028,
+        "rating": 7.1,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
-      },
-      {
-        "id": 1595124,
-        "type": "tmdb",
-        "title": "童话继姐妹",
-        "originalTitle": "Steps",
-        "description": "在这部别具一格、妙趣横生的动作喜剧中，灰姑娘的“邪恶”继姐利莉思偷走了仙女教母昀魔杖，彻底颠覆了我们熟知的童话故事。",
-        "releaseDate": "2026-11-20",
-        "backdropPath": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-        "posterPath": "/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg",
-        "rating": 7.362,
-        "mediaType": "movie",
-        "genreTitle": "动画, 家庭"
-      },
-      {
-        "id": 1578079,
-        "type": "tmdb",
-        "title": "多萝西",
-        "originalTitle": "டோரதி",
-        "description": "在一个充斥着有毒男子气概的村庄里，勇于挑战世俗规范的多萝西到来，彻底颠覆了两位多年好友的世界观。",
-        "releaseDate": "2026-09-25",
-        "backdropPath": "/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
-        "posterPath": "/gLdyzvD8umqIEngD9vd5H6d6RUj.jpg",
-        "rating": 8.2,
-        "mediaType": "movie",
-        "genreTitle": "剧情, 爱情"
       },
       {
         "id": 1195803,
@@ -76,7 +89,7 @@
         "releaseDate": "2026-01-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.616,
+        "rating": 7.539,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -89,48 +102,35 @@
         "releaseDate": "2026-10-29",
         "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
         "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-        "rating": 7.404,
+        "rating": 7.393,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
       {
-        "id": 1096228,
+        "id": 1367555,
         "type": "tmdb",
-        "title": "马斯克",
-        "originalTitle": "Musk",
-        "description": "一部深入探寻埃隆·马斯克公众形象背后的纪录片，揭示这位科技企业家如何凭借财富与影响力塑造世界，以及权力扩张背后的争议与真相。",
-        "releaseDate": "2026-10-09",
-        "backdropPath": "/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
-        "posterPath": "/1LvirdqbdZ0SFWY77taFCG2IHuE.jpg",
-        "rating": 6.769,
+        "title": "地母",
+        "originalTitle": "Mother Bhumi",
+        "description": "在马来西亚跟泰国边境，一个名叫凤音（范冰冰 饰）的农民，使用黑魔法来解决村民们在日常生活中遇到的问题，直到有一天，她遇到了一个鬼魂，发现了一个关于她丈夫神秘死亡的秘密。",
+        "releaseDate": "2025-12-19",
+        "backdropPath": "/fCuxfjmo8wQHABAvN8HKGi3DQun.jpg",
+        "posterPath": "/kUW9MF9vynCXpIW95kambsyZxmR.jpg",
+        "rating": 8.4,
         "mediaType": "movie",
-        "genreTitle": "纪录"
+        "genreTitle": "剧情, 历史"
       },
       {
-        "id": 1152312,
+        "id": 1591961,
         "type": "tmdb",
-        "title": "我的妻子哭了",
-        "originalTitle": "Meine Frau weint",
-        "description": "建筑工地寻常的一天。40 岁的起重机操作员托马斯接到妻子的电话，让他去医院接她。赶到后，他发现妻子正在哭泣。",
-        "releaseDate": "2026-06-11",
-        "backdropPath": "/qMnrNOUr7NeBKqRAwKrheKcBY8A.jpg",
-        "posterPath": "/hiWZonUpeRvaVNGeF3ZWeCAML9P.jpg",
-        "rating": 5.2,
+        "title": "疯了！我的女友是女性主义者",
+        "originalTitle": "僕の狂ったフェミ彼女",
+        "description": "改编自韩国畅销小说，讲述一名男子深爱的前女友成了毫不妥协的女性主义者，两人就爱情与权利议题爆发正面冲突。",
+        "releaseDate": "2026-12-03",
+        "backdropPath": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+        "posterPath": "/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
+        "rating": 6.2,
         "mediaType": "movie",
-        "genreTitle": "剧情"
-      },
-      {
-        "id": 1570488,
-        "type": "tmdb",
-        "title": "狗狗的完美圣诞节",
-        "originalTitle": "A Dog's Perfect Christmas",
-        "description": "影片改编自《一条狗的使命》系列作者W·布鲁斯·卡梅伦的同名小说。一次医疗紧急状况导致戈斯一家四分五裂，意志坚定的狗狗温斯特决定竭尽全力，赶在平安夜前让家人重聚。",
-        "releaseDate": "2026-11-04",
-        "backdropPath": "/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-        "posterPath": "/8cC6qQaUNucpUCX1xcGtXvkBcOY.jpg",
-        "rating": 6.981,
-        "mediaType": "movie",
-        "genreTitle": "喜剧, 剧情"
+        "genreTitle": "爱情, 喜剧"
       }
     ],
     "剧集·国内": [
@@ -249,7 +249,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
         "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
-        "rating": 8.8,
+        "rating": 8.802,
         "mediaType": "tv",
         "genreTitle": "喜剧, 剧情"
       },
@@ -262,7 +262,7 @@
         "releaseDate": "2026-11-12",
         "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
         "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
-        "rating": 7.5,
+        "rating": 7.477,
         "mediaType": "tv",
         "genreTitle": "喜剧, 纪录"
       },
@@ -275,7 +275,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.1,
+        "rating": 8.14,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -301,7 +301,7 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 8.727,
+        "rating": 8.756,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
       },
@@ -327,7 +327,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
         "posterPath": "/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
-        "rating": 8.5,
+        "rating": 8.484,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       },
@@ -366,7 +366,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8,
+        "rating": 8.02,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       }
