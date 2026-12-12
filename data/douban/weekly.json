@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-11T09:53:26.834Z",
+  "time": "2026-12-12T10:19:24.766Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.316,
+        "rating": 8.323,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.084,
+        "rating": 8.1,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -37,7 +37,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.3,
+        "rating": 7.296,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -46,11 +46,11 @@
         "type": "tmdb",
         "title": "古宅老友记：巴顿庄园鬼上身",
         "originalTitle": "Ghosts: The Possession of Button House",
-        "description": "几个少年在废弃的巴顿庄园举行降灵会，其中一个男孩被朱利安的鬼魂附身，事情开始变得一团糟。",
+        "description": "艾莉森和迈克离开巴顿庄园数月后，一群青少年闯入庄园举行降灵仪式，意外引发灵魂交换。朱利安借机附身少年杰克，杰克则被迫体验鬼魂的世界。众鬼必须争分夺秒，阻止这场意外造成永久后果。英国BBC情景喜剧《古宅老友记》衍生电影。",
         "releaseDate": "2026-10-23",
         "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
-        "posterPath": "/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
-        "rating": 7.15,
+        "posterPath": "/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
+        "rating": 7.2,
         "mediaType": "movie",
         "genreTitle": "奇幻, 喜剧"
       },
@@ -61,9 +61,9 @@
         "originalTitle": "Clayface",
         "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
         "releaseDate": "2026-10-19",
-        "backdropPath": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+        "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
         "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-        "rating": 7.711,
+        "rating": 7.707,
         "mediaType": "movie",
         "genreTitle": "恐怖, 惊悚"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-06-19",
         "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
         "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
-        "rating": 7.1,
+        "rating": 7.009,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -85,11 +85,11 @@
         "type": "tmdb",
         "title": "编个丈夫",
         "originalTitle": "Wicker",
-        "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。",
+        "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
         "releaseDate": "2026-01-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.539,
+        "rating": 7.5,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -100,9 +100,9 @@
         "originalTitle": "The Mosquito Bowl",
         "description": "根据巴兹·贝辛格的同名非虚构作品改编。珍珠港事件后，四位大学生橄榄球明星加入了海军陆战队，体会到了兄弟情谊的力量和战争的代价。",
         "releaseDate": "2026-10-29",
-        "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+        "backdropPath": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
         "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-        "rating": 7.393,
+        "rating": 7.394,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
@@ -111,10 +111,10 @@
         "type": "tmdb",
         "title": "地母",
         "originalTitle": "Mother Bhumi",
-        "description": "在马来西亚跟泰国边境，一个名叫凤音（范冰冰 饰）的农民，使用黑魔法来解决村民们在日常生活中遇到的问题，直到有一天，她遇到了一个鬼魂，发现了一个关于她丈夫神秘死亡的秘密。",
+        "description": "90年代末，政局动荡，马泰边界的稻乡村落还残留殖民遗伤，巫裔手中的田地契约悬而未决。女农凤音白日为遭征地的邻居四处奔走，夜间化身巫师助人解降头，却放不下亡夫诅咒。女儿叛逆、儿子懵懂，一头消失的耕牛，牵起百年众魂魅影重重。",
         "releaseDate": "2025-12-19",
-        "backdropPath": "/fCuxfjmo8wQHABAvN8HKGi3DQun.jpg",
-        "posterPath": "/kUW9MF9vynCXpIW95kambsyZxmR.jpg",
+        "backdropPath": "/wxe2eKqyRaGgXXqSDMAdFX8Pael.jpg",
+        "posterPath": "/l6b9WvDoHgoTYeELOdXP33IUlMU.jpg",
         "rating": 8.4,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
@@ -124,11 +124,11 @@
         "type": "tmdb",
         "title": "疯了！我的女友是女性主义者",
         "originalTitle": "僕の狂ったフェミ彼女",
-        "description": "改编自韩国畅销小说，讲述一名男子深爱的前女友成了毫不妥协的女性主义者，两人就爱情与权利议题爆发正面冲突。",
+        "description": "一名男子所爱的前任成为一个无所畏惧的女权主义者，在爱与权益方面与其产生正面交锋。改编自韩国畅销小说。",
         "releaseDate": "2026-12-03",
         "backdropPath": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
         "posterPath": "/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
-        "rating": 6.2,
+        "rating": 6.5,
         "mediaType": "movie",
         "genreTitle": "爱情, 喜剧"
       }
@@ -195,7 +195,7 @@
         "releaseDate": "2026-12-03",
         "backdropPath": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
         "posterPath": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
-        "rating": 9,
+        "rating": 8.5,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -249,7 +249,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
         "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
-        "rating": 8.802,
+        "rating": 8.82,
         "mediaType": "tv",
         "genreTitle": "喜剧, 剧情"
       },
@@ -262,7 +262,7 @@
         "releaseDate": "2026-11-12",
         "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
         "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
-        "rating": 7.477,
+        "rating": 7.489,
         "mediaType": "tv",
         "genreTitle": "喜剧, 纪录"
       },
@@ -275,7 +275,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.14,
+        "rating": 8.1,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -366,7 +366,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.02,
+        "rating": 8.038,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       }
