@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-14T06:00:52.717Z",
+  "time": "2026-12-15T12:25:19.249Z",
   "data": {
     "星期日": [
       {
@@ -325,7 +325,7 @@
         "releaseDate": "2026-10-06",
         "backdropPath": "/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg",
         "posterPath": "/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
-        "rating": 0,
+        "rating": 7.5,
         "mediaType": "tv",
         "genreTitle": "动画, 剧情"
       },
@@ -444,7 +444,7 @@
         "releaseDate": "2022-09-13",
         "backdropPath": "/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
         "posterPath": "/kL0jycZo9QAIhempGbsb88uw1E1.jpg",
-        "rating": 8.499,
+        "rating": 8.5,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -550,7 +550,7 @@
         "releaseDate": "1999-10-20",
         "backdropPath": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
         "posterPath": "/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
-        "rating": 8.754,
+        "rating": 8.8,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 喜剧"
       },
@@ -775,7 +775,7 @@
         "releaseDate": "2021-04-11",
         "backdropPath": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
         "posterPath": "/nXsAZCWvsuN2GoGKE2GM625nKx.jpg",
-        "rating": 8.4,
+        "rating": 8.403,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -788,7 +788,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg",
         "posterPath": "/sQc41tH2TJP2dIiXZtXlfXpVGbc.jpg",
-        "rating": 8.25,
+        "rating": 8.2,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -801,7 +801,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
         "posterPath": "/mSm9v7Gz6eCaK21jljNXfpC84PO.jpg",
-        "rating": 8.802,
+        "rating": 8.804,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -840,7 +840,7 @@
         "releaseDate": "2025-07-11",
         "backdropPath": "/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
         "posterPath": "/lUqwOFOSCg3wU001xYJju5WEZbl.jpg",
-        "rating": 7.6,
+        "rating": 7.667,
         "mediaType": "tv",
         "genreTitle": "动画, 悬疑"
       },
@@ -866,7 +866,7 @@
         "releaseDate": "2026-10-02",
         "backdropPath": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
         "posterPath": "/brqnKFqqKoG4i3nRYhmnvqGib1W.jpg",
-        "rating": 7.848,
+        "rating": 7.621,
         "mediaType": "tv",
         "genreTitle": "动画, Sci-Fi & Fantasy"
       },
@@ -888,11 +888,11 @@
         "type": "tmdb",
         "title": "闹鬼酒店",
         "originalTitle": "Haunted Hotel",
-        "description": "单身母亲凯瑟琳继承了亡故兄弟的酒店，带着孩子搬了进去。在鬼魂兄弟的帮助下，她努力经营这家闹鬼酒店，应付一群难缠、永远不肯退房的客人。",
+        "description": "从亡兄手中继承酒店后，这位单亲妈妈搬了进去，同住的还有哥哥那只好脾气的鬼魂，以及一群难伺候、永远不肯退房的客人。",
         "releaseDate": "2025-09-19",
         "backdropPath": "/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
         "posterPath": "/4WGZlo7aKdCEjksjFQoZlUvZWHd.jpg",
-        "rating": 8.19,
+        "rating": 8.2,
         "mediaType": "tv",
         "genreTitle": "动画, 喜剧"
       },
