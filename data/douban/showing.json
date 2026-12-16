@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-16T07:53:56.082Z",
+  "time": "2026-12-16T23:20:37.687Z",
   "data": [
     {
       "id": 1003596,
@@ -8,9 +8,9 @@
       "originalTitle": "Avengers: Doomsday",
       "description": "来自三个截然不同宇宙的传奇英雄们，将被推向一场生死对决，并最终直面一股前所未见、足以撼动万物存亡的终极威胁。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
       "releaseDate": "2026-12-16",
-      "backdropPath": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "backdropPath": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "posterPath": "/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-      "rating": 7.259,
+      "rating": 7.1,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
     },
@@ -36,7 +36,7 @@
       "releaseDate": "2026-10-19",
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-      "rating": 7.716,
+      "rating": 7.718,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
@@ -75,7 +75,7 @@
       "releaseDate": "2026-11-19",
       "backdropPath": "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
       "posterPath": "/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
-      "rating": 8.6,
+      "rating": 8.639,
       "mediaType": "movie",
       "genreTitle": "剧情, 犯罪"
     },
@@ -101,7 +101,7 @@
       "releaseDate": "2026-01-21",
       "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "rating": 7.506,
+      "rating": 7.458,
       "mediaType": "movie",
       "genreTitle": "爱情, 奇幻"
     },
@@ -127,7 +127,7 @@
       "releaseDate": "2026-11-18",
       "backdropPath": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "posterPath": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-      "rating": 7.595,
+      "rating": 7.598,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
     },
@@ -231,7 +231,7 @@
       "releaseDate": "2026-07-15",
       "backdropPath": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
       "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
-      "rating": 8.046,
+      "rating": 8.044,
       "mediaType": "movie",
       "genreTitle": "冒险, 动作"
     },
@@ -270,7 +270,7 @@
       "releaseDate": "2026-09-16",
       "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
       "posterPath": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
-      "rating": 7.52,
+      "rating": 7.517,
       "mediaType": "movie",
       "genreTitle": "恐怖, 科幻"
     },
@@ -309,7 +309,7 @@
       "releaseDate": "2024-10-10",
       "backdropPath": "/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
       "posterPath": "/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
-      "rating": 7.212,
+      "rating": 7.211,
       "mediaType": "movie",
       "genreTitle": "爱情, 剧情"
     },
@@ -322,7 +322,7 @@
       "releaseDate": "2026-05-13",
       "backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
       "posterPath": "/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
-      "rating": 8.141,
+      "rating": 8.143,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
@@ -353,19 +353,6 @@
       "genreTitle": "剧情"
     },
     {
-      "id": 245891,
-      "type": "tmdb",
-      "title": "疾速追杀",
-      "originalTitle": "John Wick",
-      "description": "不久之前刚刚经历丧妻之痛的约翰·威克（基努·里维斯 Keanu Reeves 饰），未曾料到磨难与折磨接二连三袭来。他那辆1964年的福特老爷车被一伙俄罗斯小混混盯上，旋即引来对方入室抢劫，心爱的狗狗被当场杀死，约翰也遭到无情毒打，那辆老爷车自然被对方抢走。偷车的混混（阿尔菲·艾伦 Alfie Allen 饰）是黑帮大佬维格·塔拉索夫（迈克尔·恩奎斯特 Michael Nyqvist 饰）的儿子，而维格在听说这件事后显得紧张非常，因为约翰有着令人胆战心惊的身份。他曾是名震江湖的冷血杀手，当年替塔拉索夫杀掉不少难缠的对手，后来却为了妻子金盆洗手。愤怒至极的约翰拒绝塔拉索夫的调解，他决定单枪匹马展开复仇……",
-      "releaseDate": "2014-10-16",
-      "backdropPath": "/ff2ti5DkA9UYLzyqhQfI2kZqEuh.jpg",
-      "posterPath": "/5m86tQWN5X1jJ8S3bKPE5D2Ahew.jpg",
-      "rating": 7.47,
-      "mediaType": "movie",
-      "genreTitle": "动作, 惊悚"
-    },
-    {
       "id": 1810158,
       "type": "tmdb",
       "title": "心迷宫之三重罪",
@@ -392,19 +379,6 @@
       "genreTitle": "剧情, 悬疑"
     },
     {
-      "id": 1239037,
-      "type": "tmdb",
-      "title": "深度安静",
-      "originalTitle": "深度安靜",
-      "description": "影片改编自林秀赫同名短篇小说。讲述谕明与依庭相遇于大学图书馆里的深度安静区，两人相爱并走入婚姻，正期待迎接第一个孩子。然而，依庭的意外自杀让谕明陷入混乱与痛苦。他想起依庭在怀孕后变得异常，甚至提出离婚。自责的谕明照顾起依庭的家人，透过深入了解她的家庭后，开始理解她的行径，以及她无法面对自己父亲的原因，真相却让人难以接受。",
-      "releaseDate": "2026-03-20",
-      "backdropPath": "/zmvZs90ocaYhp4MPBCKHK3peALQ.jpg",
-      "posterPath": "/rSi6JslKprYh6i0HSfwBMtXnyDd.jpg",
-      "rating": 6.2,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 悬疑"
-    },
-    {
       "id": 1083381,
       "type": "tmdb",
       "title": "后室",
@@ -413,7 +387,7 @@
       "releaseDate": "2026-05-27",
       "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
       "posterPath": "/7flxvNLk48fvJel8zHDGqMFvQ9C.jpg",
-      "rating": 6.973,
+      "rating": 6.975,
       "mediaType": "movie",
       "genreTitle": "恐怖, 悬疑"
     },
@@ -426,22 +400,9 @@
       "releaseDate": "2026-05-27",
       "backdropPath": "/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
       "posterPath": "/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
-      "rating": 5.5,
+      "rating": 5.429,
       "mediaType": "movie",
       "genreTitle": "动作, 喜剧"
-    },
-    {
-      "id": 1260951,
-      "type": "tmdb",
-      "title": "好东西",
-      "originalTitle": "好东西",
-      "description": "单亲妈妈王铁梅带着女儿王茉莉搬到新家，结识了性格截然不同的邻居小叶。王铁梅坚强能干，习惯照顾身边的人；小叶看似柔软随性，却常常用谎言掩饰自己的真实感受。面对各自过去留下的伤痛和生活中的新问题，两人在相处中逐渐成为彼此的依靠。与此同时，王铁梅的前夫不时重新介入她和女儿的生活，而王茉莉的鼓手老师也为她带来一段新的关系可能。几个性格与观念各不相同的人由此不断碰撞，也开始重新思考爱情、家庭以及自己真正想要的生活……",
-      "releaseDate": "2024-11-09",
-      "backdropPath": "/eciyOCAyvkXEONZmwgwP2542v4K.jpg",
-      "posterPath": "/kuQO3bcg17t9wDSUXHF1oBOkZVl.jpg",
-      "rating": 7.571,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 爱情"
     },
     {
       "id": 10376,
@@ -452,7 +413,7 @@
       "releaseDate": "1998-10-28",
       "backdropPath": "/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
       "posterPath": "/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
-      "rating": 8.23,
+      "rating": 8.2,
       "mediaType": "movie",
       "genreTitle": "剧情, 音乐"
     },
@@ -478,7 +439,7 @@
       "releaseDate": "2026-10-31",
       "backdropPath": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "posterPath": "/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-      "rating": 7.3,
+      "rating": 7.255,
       "mediaType": "movie",
       "genreTitle": "动画, 奇幻"
     },
@@ -504,7 +465,7 @@
       "releaseDate": "2026-09-17",
       "backdropPath": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
       "posterPath": "/xJDyxCdAmzmkPt5rKrjRFvkZ88D.jpg",
-      "rating": 7.243,
+      "rating": 7.267,
       "mediaType": "movie",
       "genreTitle": "动画, 科幻"
     },
@@ -530,7 +491,7 @@
       "releaseDate": "2011-03-27",
       "backdropPath": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
       "posterPath": "/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
-      "rating": 8.1,
+      "rating": 8.12,
       "mediaType": "movie",
       "genreTitle": "动作, 犯罪"
     },
@@ -548,6 +509,19 @@
       "genreTitle": "剧情"
     },
     {
+      "id": 451995,
+      "type": "tmdb",
+      "title": "脸庞，村庄",
+      "originalTitle": "Visages Villages",
+      "description": "作为阿涅斯·瓦尔达提名奥斯卡的晚年力作，这部充满手工温度的人文主义杰作，记录下八旬导演与三十余岁的街头摄影师JR的跨界合作。二人驾驶可即时输出巨幅肖像的摄影车，穿梭于法国乡间，将沿途相遇的农民、退役矿工、码头工人等普通人的肖像张贴于当地墙垣。这些故事拼贴出一幅传统在现代化浪潮中绵延的国度图景。这部布满岔路的公路电影、迷人的跨代际伙伴电影，以及献给各行匠人的颂歌，在瓦尔达追溯往昔与编织新忆的过程中，最终凝结成对艺术、人际关系与生命本身转瞬即逝的深刻沉思。[标准收藏]",
+      "releaseDate": "2017-06-28",
+      "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
+      "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
+      "rating": 7.628,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
+    },
+    {
       "id": 1801350,
       "type": "tmdb",
       "title": "我的身后是祖国",
@@ -557,19 +531,6 @@
       "backdropPath": "/6LFqa8GpBJMVeef46vCiZrIEdqr.jpg",
       "posterPath": "/bCwvBdlCCJNGUC2V6m1Uq8Bf2hi.jpg",
       "rating": 10,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
-      "id": 451995,
-      "type": "tmdb",
-      "title": "脸庞，村庄",
-      "originalTitle": "Visages Villages",
-      "description": "作为阿涅斯·瓦尔达提名奥斯卡的晚年力作，这部充满手工温度的人文主义杰作，记录下八旬导演与三十余岁的街头摄影师JR的跨界合作。二人驾驶可即时输出巨幅肖像的摄影车，穿梭于法国乡间，将沿途相遇的农民、退役矿工、码头工人等普通人的肖像张贴于当地墙垣。这些故事拼贴出一幅传统在现代化浪潮中绵延的国度图景。这部布满岔路的公路电影、迷人的跨代际伙伴电影，以及献给各行匠人的颂歌，在瓦尔达追溯往昔与编织新忆的过程中，最终凝结成对艺术、人际关系与生命本身转瞬即逝的深刻沉思。[标准收藏]",
-      "releaseDate": "2017-06-28",
-      "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
-      "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
-      "rating": 7.63,
       "mediaType": "movie",
       "genreTitle": "纪录"
     },
