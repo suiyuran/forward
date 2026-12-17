@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-15T14:49:46.098Z",
+  "time": "2026-12-17T01:09:21.083Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.314,
+        "rating": 8.324,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.1,
+        "rating": 8.044,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -35,9 +35,9 @@
         "originalTitle": "Fjord",
         "description": "一对虔诚的罗马尼亚裔挪威夫妇带着五个孩子搬到挪威一座小镇，与邻居逐渐熟络。然而，当女儿带着不明伤痕出现在学校，夫妇二人因涉嫌虐待孩子而受到调查。",
         "releaseDate": "2026-06-13",
-        "backdropPath": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+        "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.272,
+        "rating": 7.3,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
         "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-        "rating": 7.71,
+        "rating": 7.718,
         "mediaType": "movie",
         "genreTitle": "恐怖, 惊悚"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-06-19",
         "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
         "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
-        "rating": 7,
+        "rating": 7.021,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -89,7 +89,7 @@
         "releaseDate": "2026-01-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.506,
+        "rating": 7.458,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -102,7 +102,7 @@
         "releaseDate": "2026-10-29",
         "backdropPath": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
         "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-        "rating": 7.354,
+        "rating": 7.328,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
@@ -161,6 +161,19 @@
         "genreTitle": "剧情"
       },
       {
+        "id": 331159,
+        "type": "tmdb",
+        "title": "谷雨街后巷",
+        "originalTitle": "谷雨街后巷",
+        "description": "在时空的交错点开着一间酒馆——谷雨街后巷。无论城市的角落，还是繁星坠落的荒漠，穿过现实的迷宫，欢迎光临“谷雨街后巷”。在这有着无尽时间的酒馆里，点杯梦，邂逅形形色色的客人吧。看水豚系少年小默剥开执念的外壳，找到重重梦魇中渺茫到看不见的“我们”。",
+        "releaseDate": "2026-08-07",
+        "backdropPath": "/uaMeWhk0dyobNUSaTldpbJqrncc.jpg",
+        "posterPath": "/wZvPNfSJoWvuJ37UGsIN1iJR4Tz.jpg",
+        "rating": 7,
+        "mediaType": "tv",
+        "genreTitle": "动画, 剧情"
+      },
+      {
         "id": 307853,
         "type": "tmdb",
         "title": "今天是太阳雨",
@@ -169,7 +182,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "posterPath": "/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
-        "rating": 8.6,
+        "rating": 8.517,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -187,19 +200,6 @@
         "genreTitle": "剧情"
       },
       {
-        "id": 335339,
-        "type": "tmdb",
-        "title": "我们的蓝调时光",
-        "originalTitle": "我們的藍調時光",
-        "description": "改编自2022年同名韩剧，故事舞台从济州岛搬到澎湖。一群阔别25年的高中同学在岛上重逢，各自带着岁月留下的伤痕——返乡面对人生困境的落魄男子、经营海产店的老板娘、走不出过往创伤的杂货郎……在澎湖的海风与浪潮中，他们重新面对爱情、亲情、友情与难以放下的遗憾，在跌宕的人生浪潮里重新找到前行的力量。",
-        "releaseDate": "2026-12-03",
-        "backdropPath": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
-        "posterPath": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
-        "rating": 8.5,
-        "mediaType": "tv",
-        "genreTitle": "剧情"
-      },
-      {
         "id": 289080,
         "type": "tmdb",
         "title": "蒸蒸日上",
@@ -213,45 +213,45 @@
         "genreTitle": "剧情"
       },
       {
-        "id": 301494,
+        "id": 335339,
         "type": "tmdb",
-        "title": "余红旧事",
-        "originalTitle": "余红旧事",
-        "description": "一片广场上发生一连串荒诞命案——冻成冰雕的酒鬼，惨被断肢的壮汉，人间蒸发的地头蛇……看似毫无关联，实则命运环环相扣，情感彼此纠葛。",
-        "releaseDate": "2026-09-29",
-        "backdropPath": "/6RKO6EX15uF0locEPHzvm4Za43n.jpg",
-        "posterPath": "/gQuFRZI5AhEpyuX93SvfY5sgGfP.jpg",
-        "rating": 7.7,
-        "mediaType": "tv",
-        "genreTitle": "犯罪"
-      },
-      {
-        "id": 299276,
-        "type": "tmdb",
-        "title": "玫瑰战争",
-        "originalTitle": "玫瑰戰爭",
-        "description": "影后关子盈（陈自瑶 饰）「自杀」七年后，其挚友夏无双（杨茜尧 饰）意外获得子盈的日记，惊悉她当年疑遭「好姊妹」黎绮云（林夏薇 饰）、蓝凤仪（姚子羚 饰）、梁菲雅（傅嘉莉 饰）、林安安（邝洁楹 饰）背叛与加害。为追查背后真相及复仇，无双以合拍电影《玫瑰》作诱饵，博取娱乐公司老板陈云生（陈豪 饰）的信任，拉拢四女参演。无双连手子盈的秘密情人李德龙（马国明 饰），并藉复制子盈曾遭遇的连串「意外」，挑起四女互撕……随着子盈被资本势力胁迫致死的真相逐渐浮现，众人光鲜亮丽的伪装瞬间粉碎，暴露出最不堪的人性阴暗面。",
-        "releaseDate": "2026-11-06",
-        "backdropPath": "/idx5Alvalsje6j85BueoQc3OwHj.jpg",
-        "posterPath": "/jXn1BymqkQhc4cAQ79diSJmo0KD.jpg",
-        "rating": 5.5,
+        "title": "我们的蓝调时光",
+        "originalTitle": "我們的藍調時光",
+        "description": "改编自2022年同名韩剧，故事舞台从济州岛搬到澎湖。一群阔别25年的高中同学在岛上重逢，各自带着岁月留下的伤痕——返乡面对人生困境的落魄男子、经营海产店的老板娘、走不出过往创伤的杂货郎……在澎湖的海风与浪潮中，他们重新面对爱情、亲情、友情与难以放下的遗憾，在跌宕的人生浪潮里重新找到前行的力量。",
+        "releaseDate": "2026-12-03",
+        "backdropPath": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
+        "posterPath": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
+        "rating": 8.5,
         "mediaType": "tv",
         "genreTitle": "剧情"
+      },
+      {
+        "id": 270429,
+        "type": "tmdb",
+        "title": "无声的回响",
+        "originalTitle": "无声的回响",
+        "description": "2011年，西平市九菇湖发生一起命案。刑警马雪松与新人女警孟雯展开调查，发现案件与骆雪失踪案存在关联，并牵涉德利集团等多方人员。随着多起命案浮出水面，一个涉及毒品、洗钱及虐待的犯罪网络逐渐显现。两人在侦查过程中不断接近真相，也各自经历成长与考验。",
+        "releaseDate": "2026-11-20",
+        "backdropPath": "/eE1mgVSWHndxnqxLnld517AAU4g.jpg",
+        "posterPath": "/m47ye7iQKzI06v7DHlrS8gm4klq.jpg",
+        "rating": 8,
+        "mediaType": "tv",
+        "genreTitle": "剧情, 悬疑"
       }
     ],
     "剧集·国外": [
       {
-        "id": 303745,
+        "id": 256726,
         "type": "tmdb",
-        "title": "我的有罪之人",
-        "originalTitle": "나의 유죄인간",
-        "description": "杀人案头号嫌疑人、泰江集团三代继承人尹伊俊，引来特种部队出身的刑警姜在熙。她女扮男装，伪装成贴身秘书潜入调查。在熙一边查案，一边与刻薄敏感的伊俊不断交锋，二人渐生情愫。",
-        "releaseDate": "2026-10-19",
-        "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
-        "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
-        "rating": 8.817,
+        "title": "梦响年代",
+        "originalTitle": "천천히 강렬하게",
+        "description": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
+        "releaseDate": "2026-12-11",
+        "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+        "posterPath": "/gkWetqp6No0ADqS8hHN4fTpgZul.jpg",
+        "rating": 7.8,
         "mediaType": "tv",
-        "genreTitle": "喜剧, 剧情"
+        "genreTitle": "剧情"
       },
       {
         "id": 335981,
@@ -262,22 +262,9 @@
         "releaseDate": "2026-11-12",
         "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
         "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
-        "rating": 7.6,
+        "rating": 7.585,
         "mediaType": "tv",
         "genreTitle": "喜剧, 纪录"
-      },
-      {
-        "id": 213375,
-        "type": "tmdb",
-        "title": "幻视任务",
-        "originalTitle": "VisionQuest",
-        "description": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
-        "releaseDate": "2026-10-13",
-        "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-        "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.1,
-        "mediaType": "tv",
-        "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
       {
         "id": 208929,
@@ -293,6 +280,45 @@
         "genreTitle": "纪录"
       },
       {
+        "id": 107113,
+        "type": "tmdb",
+        "title": "大楼里只有谋杀",
+        "originalTitle": "Only Murders in the Building",
+        "description": "再一次将真凶绳之以法后，查尔斯、奥利弗和梅布尔迎来了迄今最难的案件：下一位受害者辛达·坎宁找上门来，把他们召去伦敦追查杀害她的凶手。这三位深受喜爱的真实罪案播客侦探，如今要在温馨推理小说的故乡摸索前行，面对一群形迹可疑、带着十足英式怪癖的新人物。但他们能否跟随那位用播客为他们开启这一切的女人的脚步，又不让自己的故事以和她相同的方式收场？",
+        "releaseDate": "2026-12-08",
+        "backdropPath": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+        "posterPath": "/sZo4XGjnbCVAnEE9KSFD0X5Go3d.jpg",
+        "rating": 9.5,
+        "mediaType": "tv",
+        "genreTitle": "喜剧, 悬疑"
+      },
+      {
+        "id": 303745,
+        "type": "tmdb",
+        "title": "我的有罪之人",
+        "originalTitle": "나의 유죄인간",
+        "description": "杀人案头号嫌疑人、泰江集团三代继承人尹伊俊，引来特种部队出身的刑警姜在熙。她女扮男装，伪装成贴身秘书潜入调查。在熙一边查案，一边与刻薄敏感的伊俊不断交锋，二人渐生情愫。",
+        "releaseDate": "2026-10-19",
+        "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
+        "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
+        "rating": 8.817,
+        "mediaType": "tv",
+        "genreTitle": "喜剧, 剧情"
+      },
+      {
+        "id": 213375,
+        "type": "tmdb",
+        "title": "幻视任务",
+        "originalTitle": "VisionQuest",
+        "description": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
+        "releaseDate": "2026-10-13",
+        "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+        "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
+        "rating": 8.134,
+        "mediaType": "tv",
+        "genreTitle": "Sci-Fi & Fantasy, 剧情"
+      },
+      {
         "id": 293607,
         "type": "tmdb",
         "title": "百日谎言",
@@ -301,48 +327,9 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 8.8,
+        "rating": 8.846,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
-      },
-      {
-        "id": 244447,
-        "type": "tmdb",
-        "title": "狩猎之妻",
-        "originalTitle": "The Hunting Wives",
-        "description": "苏菲与玛歌关系破裂，但随着旧日秘密浮出水面、新的敌人接连出现，两人再次被迫联手。在充满算计与危险的游戏中，她们必须面对一个问题：究竟谁才是猎人，谁又是猎物？",
-        "releaseDate": "2026-11-26",
-        "backdropPath": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-        "posterPath": "/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
-        "rating": 6.6,
-        "mediaType": "tv",
-        "genreTitle": "剧情, 悬疑"
-      },
-      {
-        "id": 293610,
-        "type": "tmdb",
-        "title": "Doctor X：白色黑手党时代",
-        "originalTitle": "닥터X: 하얀 마피아의 시대",
-        "description": "一名神秘且出色的外科医生来到一家人人自大、腐败横行的医院，面对强烈的反对，接手看似无法医治的病例。",
-        "releaseDate": "2026-10-09",
-        "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
-        "posterPath": "/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
-        "rating": 8.484,
-        "mediaType": "tv",
-        "genreTitle": "悬疑, 剧情"
-      },
-      {
-        "id": 300527,
-        "type": "tmdb",
-        "title": "有人刚好提起我吗？",
-        "originalTitle": "俺のこと、なんか言ってた？",
-        "description": "舞台剧演员高濑川玄（役所广司 饰）曾在英国伦敦莎士比亚环球剧院实现日本人首次主演的荣耀，却因某些原因无法回国，时隔约两年终于回到日本。然而，对于极度需要外界认可的高濑川玄来说，最大的悲剧降临了——他彻底被全世界遗忘。",
-        "releaseDate": "2026-10-22",
-        "backdropPath": "/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
-        "posterPath": "/l0YkFVmSt1LgsiraDXBgp3OFJ2k.jpg",
-        "rating": 8.1,
-        "mediaType": "tv",
-        "genreTitle": "喜剧, 剧情"
       },
       {
         "id": 303630,
@@ -353,7 +340,7 @@
         "releaseDate": "2026-10-08",
         "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
         "posterPath": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
-        "rating": 5.707,
+        "rating": 5.7,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -366,7 +353,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.032,
+        "rating": 8.027,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       }
