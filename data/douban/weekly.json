@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-17T01:09:21.083Z",
+  "time": "2026-12-17T23:12:27.074Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.324,
+        "rating": 8.3,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.044,
+        "rating": 8.034,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
         "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-        "rating": 7.718,
+        "rating": 7.724,
         "mediaType": "movie",
         "genreTitle": "恐怖, 惊悚"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-06-19",
         "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
         "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
-        "rating": 7.021,
+        "rating": 7,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -89,7 +89,7 @@
         "releaseDate": "2026-01-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.458,
+        "rating": 7.5,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -102,7 +102,7 @@
         "releaseDate": "2026-10-29",
         "backdropPath": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
         "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-        "rating": 7.328,
+        "rating": 7.321,
         "mediaType": "movie",
         "genreTitle": "战争, 剧情"
       },
@@ -122,13 +122,13 @@
       {
         "id": 1591961,
         "type": "tmdb",
-        "title": "疯了！我的女友是女性主义者",
+        "title": "疯了！我女友是女性主义者",
         "originalTitle": "僕の狂ったフェミ彼女",
         "description": "一名男子所爱的前任成为一个无所畏惧的女权主义者，在爱与权益方面与其产生正面交锋。改编自韩国畅销小说。",
         "releaseDate": "2026-12-03",
         "backdropPath": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
         "posterPath": "/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
-        "rating": 6.382,
+        "rating": 6.4,
         "mediaType": "movie",
         "genreTitle": "爱情, 喜剧"
       }
@@ -241,6 +241,19 @@
     ],
     "剧集·国外": [
       {
+        "id": 64840,
+        "type": "tmdb",
+        "title": "信号",
+        "originalTitle": "시그널",
+        "description": "2016年，朴海英与车秀贤终于找到李材韩，却因突发事件再次改变命运。与此同时，过去出现新的无线电联络者裴金主，三人被卷入跨越时空的案件，追寻被改写的真相。",
+        "releaseDate": "2026-12-07",
+        "backdropPath": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+        "posterPath": "/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
+        "rating": 6.9,
+        "mediaType": "tv",
+        "genreTitle": "犯罪, 悬疑"
+      },
+      {
         "id": 256726,
         "type": "tmdb",
         "title": "梦响年代",
@@ -248,7 +261,7 @@
         "description": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
         "releaseDate": "2026-12-11",
         "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-        "posterPath": "/gkWetqp6No0ADqS8hHN4fTpgZul.jpg",
+        "posterPath": "/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
         "rating": 7.8,
         "mediaType": "tv",
         "genreTitle": "剧情"
@@ -314,7 +327,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.134,
+        "rating": 8.1,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -327,7 +340,7 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 8.846,
+        "rating": 8.868,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
       },
@@ -340,7 +353,7 @@
         "releaseDate": "2026-10-08",
         "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
         "posterPath": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
-        "rating": 5.7,
+        "rating": 5.738,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -353,7 +366,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.027,
+        "rating": 8,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       }
