@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-16T23:20:37.687Z",
+  "time": "2026-12-17T20:58:55.905Z",
   "data": [
     {
       "id": 1003596,
@@ -10,7 +10,7 @@
       "releaseDate": "2026-12-16",
       "backdropPath": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "posterPath": "/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-      "rating": 7.1,
+      "rating": 6.714,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
     },
@@ -36,7 +36,7 @@
       "releaseDate": "2026-10-19",
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-      "rating": 7.718,
+      "rating": 7.719,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
@@ -49,7 +49,7 @@
       "releaseDate": "2026-06-03",
       "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "posterPath": "/oIItgRbcXmOFvxMm4MvGqdTbu6.jpg",
-      "rating": 7.8,
+      "rating": 7.821,
       "mediaType": "movie",
       "genreTitle": "历史, 剧情"
     },
@@ -75,35 +75,9 @@
       "releaseDate": "2026-11-19",
       "backdropPath": "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
       "posterPath": "/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
-      "rating": 8.639,
+      "rating": 8.6,
       "mediaType": "movie",
       "genreTitle": "剧情, 犯罪"
-    },
-    {
-      "id": 1609560,
-      "type": "tmdb",
-      "title": "偷偷藏不住",
-      "originalTitle": "偷偷藏不住",
-      "description": "暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处中因她身上的光芒而心动。曾经悄无声息的喜欢，终于变成了彼此心照不宣的悸动……",
-      "releaseDate": "2026-12-12",
-      "backdropPath": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
-      "posterPath": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
-      "rating": 6,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 爱情"
-    },
-    {
-      "id": 1195803,
-      "type": "tmdb",
-      "title": "编个丈夫",
-      "originalTitle": "Wicker",
-      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
-      "releaseDate": "2026-01-21",
-      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "rating": 7.458,
-      "mediaType": "movie",
-      "genreTitle": "爱情, 奇幻"
     },
     {
       "id": 1839745,
@@ -119,15 +93,41 @@
       "genreTitle": "动画, 奇幻"
     },
     {
+      "id": 1195803,
+      "type": "tmdb",
+      "title": "编个丈夫",
+      "originalTitle": "Wicker",
+      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
+      "releaseDate": "2026-01-21",
+      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
+      "rating": 7.5,
+      "mediaType": "movie",
+      "genreTitle": "爱情, 奇幻"
+    },
+    {
+      "id": 1609560,
+      "type": "tmdb",
+      "title": "偷偷藏不住",
+      "originalTitle": "偷偷藏不住",
+      "description": "暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处中因她身上的光芒而心动。曾经悄无声息的喜欢，终于变成了彼此心照不宣的悸动……",
+      "releaseDate": "2026-12-12",
+      "backdropPath": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
+      "posterPath": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
+      "rating": 6,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 爱情"
+    },
+    {
       "id": 1300968,
       "type": "tmdb",
       "title": "饥饿游戏：收获日出",
       "originalTitle": "The Hunger Games: Sunrise on the Reaping",
       "description": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对国会区的统治。改编自苏珊·柯林斯的同名小说。",
       "releaseDate": "2026-11-18",
-      "backdropPath": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "backdropPath": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
       "posterPath": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-      "rating": 7.598,
+      "rating": 7.586,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
     },
@@ -145,6 +145,19 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
+      "id": 1830911,
+      "type": "tmdb",
+      "title": "雨季诗章",
+      "originalTitle": "雨季诗章",
+      "description": "讲述的是发⽣在南⽅⼤地上的故事。背负童年丧⺟之痛⼜历经⽣活磨难的晨溪，通过重返故乡追寻⺟亲⾜迹，完成⼀场⾝⼼疗愈的⼈⽣旅程。",
+      "releaseDate": "2026-12-16",
+      "backdropPath": "/8Df4qiXil8zof4HHeZhZdHV8oNh.jpg",
+      "posterPath": "/5YS2Mz7FkAFIbvecSfRV1Y8gASh.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
+    },
+    {
       "id": 1546991,
       "type": "tmdb",
       "title": "请不走的门神",
@@ -156,6 +169,32 @@
       "rating": 8,
       "mediaType": "movie",
       "genreTitle": "剧情"
+    },
+    {
+      "id": 1880604,
+      "type": "tmdb",
+      "title": "师生",
+      "originalTitle": "师生",
+      "description": "1914年，一代伟人毛泽东来到湖南第一师范学校求学。在这里，他遇到了影响他一生的四位老师，杨昌济，徐特立，袁吉六，张干。在与老师的交流学习中，毛泽东同四位老师产生了感人至深的师生之情。",
+      "releaseDate": "2026-12-18",
+      "backdropPath": "/nePO44TqPOMSGkg5k5vHBIhi8if.jpg",
+      "posterPath": "/zMMicc9GdMncRXLWxBqMg0vKtXZ.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
+    },
+    {
+      "id": 1538497,
+      "type": "tmdb",
+      "title": "魔法秘境",
+      "originalTitle": "Hexed",
+      "description": "一名冲动、不拘一格的少女比莉意外发现自己拥有隐藏的魔法能力，由此进入广阔的女巫王国赫克塞。她与谨慎的母亲艾丽丝联手，揭开可能改变女巫世界的家族秘密。",
+      "releaseDate": "2026-11-25",
+      "backdropPath": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "posterPath": "/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
+      "rating": 6.463,
+      "mediaType": "movie",
+      "genreTitle": "动画, 冒险"
     },
     {
       "id": 1603262,
@@ -171,19 +210,6 @@
       "genreTitle": "纪录"
     },
     {
-      "id": 1538497,
-      "type": "tmdb",
-      "title": "魔法秘境",
-      "originalTitle": "Hexed",
-      "description": "一名冲动、不拘一格的少女比莉意外发现自己拥有隐藏的魔法能力，由此进入广阔的女巫王国赫克塞。她与谨慎的母亲艾丽丝联手，揭开可能改变女巫世界的家族秘密。",
-      "releaseDate": "2026-11-25",
-      "backdropPath": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "posterPath": "/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
-      "rating": 6.454,
-      "mediaType": "movie",
-      "genreTitle": "动画, 冒险"
-    },
-    {
       "id": 1376400,
       "type": "tmdb",
       "title": "蛛楼",
@@ -192,22 +218,22 @@
       "releaseDate": "2026-09-24",
       "backdropPath": "/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "posterPath": "/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
-      "rating": 6.1,
+      "rating": 6.094,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
     {
-      "id": 1853966,
+      "id": 1368337,
       "type": "tmdb",
-      "title": "余生有你",
-      "originalTitle": "余生有你",
-      "description": "沙丁饱受失恋和绝症的双重打击，加入了“怕死联盟”的互助小组。而循规蹈矩的灵车司机余生，则为了不断欠债的哥哥四处赚钱还账。一场意外的相遇，让两人在“好好活着”这个问题上找到了新的答案。",
-      "releaseDate": "2026-12-04",
-      "backdropPath": "/uYQHXcMUHeVkRev5x8TcRj8ObIu.jpg",
-      "posterPath": "/5MeGTg0c0zxTRDX0Z9WDRUYeApq.jpg",
-      "rating": 0,
+      "title": "奥德赛",
+      "originalTitle": "The Odyssey",
+      "description": "特洛伊战争结束后，伊萨卡国王奥德修斯率领部下踏上漫长的归乡之旅。一路上，他们历经重重磨难与恐怖威胁，奥德修斯也因自己的抉择而陷入挣扎，开始怀疑自己是否还能、又是否应该回到妻子和儿子身边。改编自古希腊诗人荷马的同名史诗。",
+      "releaseDate": "2026-07-15",
+      "backdropPath": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+      "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
+      "rating": 8.044,
       "mediaType": "movie",
-      "genreTitle": "剧情, 喜剧"
+      "genreTitle": "冒险, 动作"
     },
     {
       "id": 1563608,
@@ -223,30 +249,17 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
-      "id": 1368337,
+      "id": 1863399,
       "type": "tmdb",
-      "title": "奥德赛",
-      "originalTitle": "The Odyssey",
-      "description": "特洛伊战争结束后，伊萨卡国王奥德修斯率领部下踏上漫长的归乡之旅。一路上，他们历经重重磨难与恐怖威胁，奥德修斯也因自己的抉择而陷入挣扎，开始怀疑自己是否还能、又是否应该回到妻子和儿子身边。改编自古希腊诗人荷马的同名史诗。",
-      "releaseDate": "2026-07-15",
-      "backdropPath": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
-      "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
-      "rating": 8.044,
-      "mediaType": "movie",
-      "genreTitle": "冒险, 动作"
-    },
-    {
-      "id": 1830911,
-      "type": "tmdb",
-      "title": "雨季诗章",
-      "originalTitle": "雨季诗章",
-      "description": "讲述的是发⽣在南⽅⼤地上的故事。背负童年丧⺟之痛⼜历经⽣活磨难的晨溪，通过重返故乡追寻⺟亲⾜迹，完成⼀场⾝⼼疗愈的⼈⽣旅程。",
-      "releaseDate": "2026-12-16",
-      "backdropPath": "/8Df4qiXil8zof4HHeZhZdHV8oNh.jpg",
-      "posterPath": "/5YS2Mz7FkAFIbvecSfRV1Y8gASh.jpg",
+      "title": "倒“忌”时",
+      "originalTitle": "倒“忌”时",
+      "description": "影片讲述了方晴（詹媛源 饰）陷入了一个恐怖的轮回迷局，凌晨一过十二点就是她的男友肖军（王晨阳 饰）的忌日，必死无疑。在这恐怖的一天当中，尸变、车祸、谋杀反复不断上演，带血的乌鸦预示背后藏着一股神秘力量。层层反转直至让你后背发凉，不到最后一刻，永远猜不到真相是什么！",
+      "releaseDate": "2026-12-18",
+      "backdropPath": "/5xdAB8SJAU3lJWCW7sUcmb2druB.jpg",
+      "posterPath": "/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
       "rating": 0,
       "mediaType": "movie",
-      "genreTitle": "剧情"
+      "genreTitle": "悬疑, 惊悚"
     },
     {
       "id": 1335881,
@@ -270,7 +283,7 @@
       "releaseDate": "2026-09-16",
       "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
       "posterPath": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
-      "rating": 7.517,
+      "rating": 7.521,
       "mediaType": "movie",
       "genreTitle": "恐怖, 科幻"
     },
@@ -327,6 +340,19 @@
       "genreTitle": "恐怖, 惊悚"
     },
     {
+      "id": 1810158,
+      "type": "tmdb",
+      "title": "心迷宫之三重罪",
+      "originalTitle": "心迷宫之三重罪",
+      "description": "一具烧焦的无名尸体被发现，引发邻里间的猜疑。大家都在怀疑小肖杀人，虎子的家人企图认尸躲避恶霸追债，琴儿则借尸体摆脱已无感情的丈夫，此时，又有一场意外发生………随着警方调查，真相逐渐浮现。",
+      "releaseDate": "2026-11-07",
+      "backdropPath": "/fsimBUWxaYj8tK8d1fhp07ofXGh.jpg",
+      "posterPath": "/rJIGUOU3xBAwYN0psHfy4vjRvz1.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "犯罪"
+    },
+    {
       "id": 1439171,
       "type": "tmdb",
       "title": "神探之痕迹",
@@ -353,17 +379,17 @@
       "genreTitle": "剧情"
     },
     {
-      "id": 1810158,
+      "id": 1853966,
       "type": "tmdb",
-      "title": "心迷宫之三重罪",
-      "originalTitle": "心迷宫之三重罪",
-      "description": "一具烧焦的无名尸体被发现，引发邻里间的猜疑。大家都在怀疑小肖杀人，虎子的家人企图认尸躲避恶霸追债，琴儿则借尸体摆脱已无感情的丈夫，此时，又有一场意外发生………随着警方调查，真相逐渐浮现。",
-      "releaseDate": "2026-11-07",
-      "backdropPath": "/fsimBUWxaYj8tK8d1fhp07ofXGh.jpg",
-      "posterPath": "/rJIGUOU3xBAwYN0psHfy4vjRvz1.jpg",
+      "title": "余生有你",
+      "originalTitle": "余生有你",
+      "description": "沙丁饱受失恋和绝症的双重打击，加入了“怕死联盟”的互助小组。而循规蹈矩的灵车司机余生，则为了不断欠债的哥哥四处赚钱还账。一场意外的相遇，让两人在“好好活着”这个问题上找到了新的答案。",
+      "releaseDate": "2026-12-04",
+      "backdropPath": "/uYQHXcMUHeVkRev5x8TcRj8ObIu.jpg",
+      "posterPath": "/5MeGTg0c0zxTRDX0Z9WDRUYeApq.jpg",
       "rating": 0,
       "mediaType": "movie",
-      "genreTitle": "犯罪"
+      "genreTitle": "剧情, 喜剧"
     },
     {
       "id": 1567259,
@@ -379,17 +405,17 @@
       "genreTitle": "剧情, 悬疑"
     },
     {
-      "id": 1083381,
+      "id": 10376,
       "type": "tmdb",
-      "title": "后室",
-      "originalTitle": "Backrooms",
-      "description": "一位心理治疗师的病人，在一次诡异的事故中“切入”到了一个超越现实的奇异维度。为了带回病人，这位治疗师不得不亲自踏入那片无边无际、充满黄色壁纸和嗡嗡荧光灯响声的未知迷宫。",
-      "releaseDate": "2026-05-27",
-      "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "posterPath": "/7flxvNLk48fvJel8zHDGqMFvQ9C.jpg",
-      "rating": 6.975,
+      "title": "海上钢琴师",
+      "originalTitle": "La leggenda del pianista sull'oceano",
+      "description": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
+      "releaseDate": "1998-10-28",
+      "backdropPath": "/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
+      "posterPath": "/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
+      "rating": 8.23,
       "mediaType": "movie",
-      "genreTitle": "恐怖, 悬疑"
+      "genreTitle": "剧情, 音乐"
     },
     {
       "id": 1316427,
@@ -405,43 +431,17 @@
       "genreTitle": "动作, 喜剧"
     },
     {
-      "id": 10376,
+      "id": 1529692,
       "type": "tmdb",
-      "title": "海上钢琴师",
-      "originalTitle": "La leggenda del pianista sull'oceano",
-      "description": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
-      "releaseDate": "1998-10-28",
-      "backdropPath": "/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
-      "posterPath": "/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
-      "rating": 8.2,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 音乐"
-    },
-    {
-      "id": 1325871,
-      "type": "tmdb",
-      "title": "爷爷奶奶那些事",
-      "originalTitle": "爷爷奶奶那些事",
-      "description": "奶奶邓桂英和爷爷杨乔元在80岁时选择了离婚，结束了六十年的包办婚姻。这一举动在当地引起了不小的轰动。杨乔元，一个人住在肮脏破旧的平房里，与周围的人格格不入。而在慢慢衰退的记忆中，邓桂英依旧清楚地记得年轻时爱慕的店员。孙女杨骊珠为了了解爷爷奶奶离婚背后的故事，拿起相机，走进了他们的生活。",
-      "releaseDate": "2026-11-10",
-      "backdropPath": "/82aWdi9FB11HbAvaYfG59vbVALg.jpg",
-      "posterPath": "/dMKb608XAUAo6xxej0Rf3ljEgTa.jpg",
+      "title": "夫妻一场",
+      "originalTitle": "夫妻一场",
+      "description": "相识于原博的还俗派对时，李欣冉还是位身患抑郁症的女演员。处于人生低谷的俩人一见钟情，他们迅速走到一起，迎来第一个孩子。带着几百万积蓄，他们憧憬着理想生活，却因挥霍和缺乏理财经验，陷入了经济危机。为扭转困境，原博计划在安吉山中创办手碟乐器工厂。青山绿水似乎是他们梦想中的乌托邦。然而，随着第二个孩子的降生，事业夭折，合伙人离开，债务缠身。日常琐碎与经济压力逐渐蚕食了曾经炙热的感情。在深山中，他们爱到一无所有，只剩彼此。",
+      "releaseDate": "2026-11-13",
+      "backdropPath": "/xDNGfVnpeigQM91xERsclvGXoQ2.jpg",
+      "posterPath": "/lvyMA8zaj6jaFQHL1XzSUqQ2k2N.jpg",
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "纪录"
-    },
-    {
-      "id": 1117898,
-      "type": "tmdb",
-      "title": "戴帽子的猫",
-      "originalTitle": "The Cat in the Hat",
-      "description": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
-      "releaseDate": "2026-10-31",
-      "backdropPath": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "posterPath": "/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-      "rating": 7.255,
-      "mediaType": "movie",
-      "genreTitle": "动画, 奇幻"
     },
     {
       "id": 1811142,
@@ -457,6 +457,32 @@
       "genreTitle": "剧情"
     },
     {
+      "id": 1117898,
+      "type": "tmdb",
+      "title": "戴帽子的猫",
+      "originalTitle": "The Cat in the Hat",
+      "description": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
+      "releaseDate": "2026-10-31",
+      "backdropPath": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+      "posterPath": "/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
+      "rating": 7.3,
+      "mediaType": "movie",
+      "genreTitle": "动画, 奇幻"
+    },
+    {
+      "id": 1325871,
+      "type": "tmdb",
+      "title": "爷爷奶奶那些事",
+      "originalTitle": "爷爷奶奶那些事",
+      "description": "奶奶邓桂英和爷爷杨乔元在80岁时选择了离婚，结束了六十年的包办婚姻。这一举动在当地引起了不小的轰动。杨乔元，一个人住在肮脏破旧的平房里，与周围的人格格不入。而在慢慢衰退的记忆中，邓桂英依旧清楚地记得年轻时爱慕的店员。孙女杨骊珠为了了解爷爷奶奶离婚背后的故事，拿起相机，走进了他们的生活。",
+      "releaseDate": "2026-11-10",
+      "backdropPath": "/82aWdi9FB11HbAvaYfG59vbVALg.jpg",
+      "posterPath": "/dMKb608XAUAo6xxej0Rf3ljEgTa.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
+    },
+    {
       "id": 1477104,
       "type": "tmdb",
       "title": "小羊肖恩3：怪兽来袭",
@@ -470,6 +496,19 @@
       "genreTitle": "动画, 科幻"
     },
     {
+      "id": 1839746,
+      "type": "tmdb",
+      "title": "乌龙镇",
+      "originalTitle": "乌龙镇",
+      "description": "影片讲述民国初，在一个乌龟壳当信用货币流通的乌龙镇，一个留洋回国的理想青年，一个有情怀的青楼女子，一个中饱私囊的腐败官员，一个欠债不还的赖子娃，一个裁缝王眼镜，一个金镶楼小脑壳，一个骑鸵鸟的豆花妹……演绎了一出啼笑皆非的荒诞轻喜剧。这是一个中国第一代“海龟”的故事，一部东方写意美学和电影本体结合的电影。",
+      "releaseDate": "2026-11-28",
+      "backdropPath": "/c6yku1QB9P2wMtWnOF0PIuwFqFW.jpg",
+      "posterPath": "/2jrCIlVMRtUVfCCMziMbM56DTnf.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 喜剧"
+    },
+    {
       "id": 49964,
       "type": "tmdb",
       "title": "何处是我朋友的家",
@@ -478,7 +517,7 @@
       "releaseDate": "1987-07-01",
       "backdropPath": "/ylBiGZhgBsly0frseG2PvqoYM4o.jpg",
       "posterPath": "/qULkpJ4fq9wbtautj4Jq4PFc0W5.jpg",
-      "rating": 7.924,
+      "rating": 7.925,
       "mediaType": "movie",
       "genreTitle": "剧情, 冒险"
     },
@@ -491,9 +530,22 @@
       "releaseDate": "2011-03-27",
       "backdropPath": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
       "posterPath": "/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
-      "rating": 8.12,
+      "rating": 8.114,
       "mediaType": "movie",
       "genreTitle": "动作, 犯罪"
+    },
+    {
+      "id": 451995,
+      "type": "tmdb",
+      "title": "脸庞，村庄",
+      "originalTitle": "Visages Villages",
+      "description": "作为阿涅斯·瓦尔达提名奥斯卡的晚年力作，这部充满手工温度的人文主义杰作，记录下八旬导演与三十余岁的街头摄影师JR的跨界合作。二人驾驶可即时输出巨幅肖像的摄影车，穿梭于法国乡间，将沿途相遇的农民、退役矿工、码头工人等普通人的肖像张贴于当地墙垣。这些故事拼贴出一幅传统在现代化浪潮中绵延的国度图景。这部布满岔路的公路电影、迷人的跨代际伙伴电影，以及献给各行匠人的颂歌，在瓦尔达追溯往昔与编织新忆的过程中，最终凝结成对艺术、人际关系与生命本身转瞬即逝的深刻沉思。[标准收藏]",
+      "releaseDate": "2017-06-28",
+      "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
+      "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
+      "rating": 7.628,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
     },
     {
       "id": 24657,
@@ -509,17 +561,17 @@
       "genreTitle": "剧情"
     },
     {
-      "id": 451995,
+      "id": 925725,
       "type": "tmdb",
-      "title": "脸庞，村庄",
-      "originalTitle": "Visages Villages",
-      "description": "作为阿涅斯·瓦尔达提名奥斯卡的晚年力作，这部充满手工温度的人文主义杰作，记录下八旬导演与三十余岁的街头摄影师JR的跨界合作。二人驾驶可即时输出巨幅肖像的摄影车，穿梭于法国乡间，将沿途相遇的农民、退役矿工、码头工人等普通人的肖像张贴于当地墙垣。这些故事拼贴出一幅传统在现代化浪潮中绵延的国度图景。这部布满岔路的公路电影、迷人的跨代际伙伴电影，以及献给各行匠人的颂歌，在瓦尔达追溯往昔与编织新忆的过程中，最终凝结成对艺术、人际关系与生命本身转瞬即逝的深刻沉思。[标准收藏]",
-      "releaseDate": "2017-06-28",
-      "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
-      "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
-      "rating": 7.628,
+      "title": "霹雳英雄：素还真",
+      "originalTitle": "素還真",
+      "description": "少年素还真身怀绝艺，初入江湖原想见识广大世界，却因为新结识的好友卷入了险恶的夺权纷争，就连他的老师都因他遭难。",
+      "releaseDate": "2022-01-28",
+      "backdropPath": "/hzbuABQM6uU4yFKkZziMRw7wT0s.jpg",
+      "posterPath": "/l91IYx9ZbZr72rikfKmDTPee2Im.jpg",
+      "rating": 6.2,
       "mediaType": "movie",
-      "genreTitle": "纪录"
+      "genreTitle": "动画, 奇幻"
     },
     {
       "id": 1801350,
@@ -561,17 +613,17 @@
       "genreTitle": "剧情"
     },
     {
-      "id": 1732799,
+      "id": 1650896,
       "type": "tmdb",
-      "title": "象行记",
-      "originalTitle": "象行记",
-      "description": "影片旨在记录野生亚洲象群于2020年开启的一场举世瞩目的迁移之旅，并呈现野生象群（当地佤族语中尊称大象为Dá）的栖息地——中国云南隐匿于世的绝美风光，揭示人类与野生大象之间的动人故事和鲜为人知的秘密。",
-      "releaseDate": "2026-10-23",
-      "backdropPath": "/tEoxmN0BoYEhqms22wTQhnf3D3I.jpg",
-      "posterPath": "/frLlMYq98hKOxtAF8MOu6jU6PYq.jpg",
-      "rating": 0,
+      "title": "小猪佩奇·完美假期",
+      "originalTitle": "小猪佩奇·完美假期",
+      "description": "当佩奇得知今年全家不会去度假时，她感到非常失落。然而一场突如其来的暴风雨，竟将她带到了遥远的中国！佩奇一路解锁奇妙冒险，直到与家人重逢，佩奇拥有了最完美的假期。",
+      "releaseDate": "2026-09-25",
+      "backdropPath": "/jRlvwhczCBfIBBT4BRDQ51cBRuv.jpg",
+      "posterPath": "/he7GN5W8lrhvu09qe6GauTBlFg1.jpg",
+      "rating": 10,
       "mediaType": "movie",
-      "genreTitle": "纪录"
+      "genreTitle": "动画, 冒险"
     },
     {
       "id": 1275081,
@@ -587,17 +639,30 @@
       "genreTitle": "纪录"
     },
     {
-      "id": 1650896,
+      "id": 1732799,
       "type": "tmdb",
-      "title": "小猪佩奇·完美假期",
-      "originalTitle": "小猪佩奇·完美假期",
-      "description": "当佩奇得知今年全家不会去度假时，她感到非常失落。然而一场突如其来的暴风雨，竟将她带到了遥远的中国！佩奇一路解锁奇妙冒险，直到与家人重逢，佩奇拥有了最完美的假期。",
-      "releaseDate": "2026-09-25",
-      "backdropPath": "/jRlvwhczCBfIBBT4BRDQ51cBRuv.jpg",
-      "posterPath": "/he7GN5W8lrhvu09qe6GauTBlFg1.jpg",
-      "rating": 10,
+      "title": "象行记",
+      "originalTitle": "象行记",
+      "description": "影片旨在记录野生亚洲象群于2020年开启的一场举世瞩目的迁移之旅，并呈现野生象群（当地佤族语中尊称大象为Dá）的栖息地——中国云南隐匿于世的绝美风光，揭示人类与野生大象之间的动人故事和鲜为人知的秘密。",
+      "releaseDate": "2026-10-23",
+      "backdropPath": "/tEoxmN0BoYEhqms22wTQhnf3D3I.jpg",
+      "posterPath": "/frLlMYq98hKOxtAF8MOu6jU6PYq.jpg",
+      "rating": 0,
       "mediaType": "movie",
-      "genreTitle": "动画, 冒险"
+      "genreTitle": "纪录"
+    },
+    {
+      "id": 1857454,
+      "type": "tmdb",
+      "title": "彩色的明天",
+      "originalTitle": "彩色的明天",
+      "description": "患有抑郁症产生厌世心理的颜青和患有绝症的向明天因为一次意外相遇而展开的彼此温暖相互治愈。",
+      "releaseDate": "2026-11-29",
+      "backdropPath": null,
+      "posterPath": "/5TCOPX5MGsg9HkF39gLLfpT5V2s.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
     },
     {
       "id": 592402,
@@ -609,6 +674,19 @@
       "backdropPath": "/gQH5619meJqBjpTjP5oGoWf4yFj.jpg",
       "posterPath": "/afV7qZCZADQJe10JeUjBcpYvkCZ.jpg",
       "rating": 8.7,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
+    },
+    {
+      "id": 1028378,
+      "type": "tmdb",
+      "title": "Serengeti",
+      "originalTitle": "Serengeti",
+      "description": "",
+      "releaseDate": "2022-04-21",
+      "backdropPath": null,
+      "posterPath": "/xH3BYzjWKdbJybVmPsfUbvcfwLv.jpg",
+      "rating": 7.7,
       "mediaType": "movie",
       "genreTitle": "纪录"
     },
@@ -626,17 +704,17 @@
       "genreTitle": ""
     },
     {
-      "id": 1316352,
+      "id": 1147747,
       "type": "tmdb",
-      "title": "状元媒(京剧)",
-      "originalTitle": "状元媒(京剧)",
-      "description": "北宋年间，太宗赵光义（谭孝曾 饰）在柴郡主（王蓉蓉 饰）的陪同下前往潼台打猎，途中遭遇辽兵埋伏，郡主为救太宗，被辽兵掳走。正危急时，途经此地的六郎杨延昭（杜喆 饰）杀退辽兵救出太宗。大臣傅龙（陈俊杰 饰）之子傅丁奎（韩巨明 饰）也恰好赶到，六郎便将太宗托傅丁奎保护，自己转身杀入重围去救郡主。太宗误以为救驾之人是傅丁奎，心怀感念，当即将柴郡主许配给傅。\r 六郎救出柴郡主之后，二人一见钟情。郡主将珍珠衫赠给六郎托付终生，并要他去请八贤王赵德芳（李宏图 饰）成全二人这段美好姻缘。八贤王请新科状元吕蒙正（杜镇杰 饰）为六郎、郡主做媒。太宗赵光义坚持认为救驾的是傅丁奎。郡主要求在金殿之上当面对质，杨延昭与傅丁奎各自陈述救驾经过，真相终于大白。太宗表示，关于郡主的婚姻先王有遗训，得珍珠衫者方可为驸马。六郎立刻将珍珠衫献上，二人终成百年之好。",
-      "releaseDate": "2015-04-23",
-      "backdropPath": null,
-      "posterPath": "/uh55Z5N8NflRda9skAvEMmUwImP.jpg",
-      "rating": 0,
+      "title": "蓝鲸：庞然大物归来",
+      "originalTitle": "Blue Whales: Return of the Giants",
+      "description": "",
+      "releaseDate": "2023-05-25",
+      "backdropPath": "/stXyO1gITPss9E3cMguPq3n4C1l.jpg",
+      "posterPath": "/oagzjjrwlTQbMWO2Ayi6SI0LeZV.jpg",
+      "rating": 6,
       "mediaType": "movie",
-      "genreTitle": ""
+      "genreTitle": "纪录"
     },
     {
       "id": 916971,
@@ -650,45 +728,6 @@
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "电视电影"
-    },
-    {
-      "id": 1857454,
-      "type": "tmdb",
-      "title": "彩色的明天",
-      "originalTitle": "彩色的明天",
-      "description": "患有抑郁症产生厌世心理的颜青和患有绝症的向明天因为一次意外相遇而展开的彼此温暖相互治愈。",
-      "releaseDate": "2026-11-29",
-      "backdropPath": null,
-      "posterPath": "/5TCOPX5MGsg9HkF39gLLfpT5V2s.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "剧情"
-    },
-    {
-      "id": 1028378,
-      "type": "tmdb",
-      "title": "Serengeti",
-      "originalTitle": "Serengeti",
-      "description": "",
-      "releaseDate": "2022-04-21",
-      "backdropPath": null,
-      "posterPath": "/xH3BYzjWKdbJybVmPsfUbvcfwLv.jpg",
-      "rating": 7.7,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
-      "id": 1147747,
-      "type": "tmdb",
-      "title": "蓝鲸：庞然大物归来",
-      "originalTitle": "Blue Whales: Return of the Giants",
-      "description": "",
-      "releaseDate": "2023-05-25",
-      "backdropPath": "/stXyO1gITPss9E3cMguPq3n4C1l.jpg",
-      "posterPath": "/oagzjjrwlTQbMWO2Ayi6SI0LeZV.jpg",
-      "rating": 6,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
     }
   ]
 }
