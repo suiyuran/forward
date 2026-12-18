@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-17T20:58:55.905Z",
+  "time": "2026-12-18T20:57:53.431Z",
   "data": [
     {
       "id": 1003596,
       "type": "tmdb",
       "title": "复仇者联盟5",
       "originalTitle": "Avengers: Doomsday",
-      "description": "来自三个截然不同宇宙的传奇英雄们，将被推向一场生死对决，并最终直面一股前所未见、足以撼动万物存亡的终极威胁。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
+      "description": "来自三个截然不同宇宙、深受喜爱的英雄们，被命运推向一场生死对决，并共同面对前所未见、足以威胁万物存亡的终极危机。漫威电影宇宙的多重宇宙传奇将由此翻开全新篇章。",
       "releaseDate": "2026-12-16",
       "backdropPath": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "posterPath": "/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-      "rating": 6.714,
+      "rating": 6.729,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
     },
@@ -36,7 +36,7 @@
       "releaseDate": "2026-10-19",
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-      "rating": 7.719,
+      "rating": 7.7,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
@@ -49,7 +49,7 @@
       "releaseDate": "2026-06-03",
       "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "posterPath": "/oIItgRbcXmOFvxMm4MvGqdTbu6.jpg",
-      "rating": 7.821,
+      "rating": 7.8,
       "mediaType": "movie",
       "genreTitle": "历史, 剧情"
     },
@@ -62,7 +62,7 @@
       "releaseDate": "2026-09-17",
       "backdropPath": "/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
       "posterPath": "/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg",
-      "rating": 0,
+      "rating": 7,
       "mediaType": "movie",
       "genreTitle": "动画, 历史"
     },
@@ -101,7 +101,7 @@
       "releaseDate": "2026-01-21",
       "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "rating": 7.5,
+      "rating": 7.435,
       "mediaType": "movie",
       "genreTitle": "爱情, 奇幻"
     },
@@ -127,9 +127,22 @@
       "releaseDate": "2026-11-18",
       "backdropPath": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
       "posterPath": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-      "rating": 7.586,
+      "rating": 7.578,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
+    },
+    {
+      "id": 1830911,
+      "type": "tmdb",
+      "title": "雨季诗章",
+      "originalTitle": "雨季诗章",
+      "description": "讲述的是发⽣在南⽅⼤地上的故事。背负童年丧⺟之痛⼜历经⽣活磨难的晨溪，通过重返故乡追寻⺟亲⾜迹，完成⼀场⾝⼼疗愈的⼈⽣旅程。",
+      "releaseDate": "2026-12-16",
+      "backdropPath": "/8Df4qiXil8zof4HHeZhZdHV8oNh.jpg",
+      "posterPath": "/5YS2Mz7FkAFIbvecSfRV1Y8gASh.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
     },
     {
       "id": 1822400,
@@ -145,14 +158,14 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
-      "id": 1830911,
+      "id": 1880604,
       "type": "tmdb",
-      "title": "雨季诗章",
-      "originalTitle": "雨季诗章",
-      "description": "讲述的是发⽣在南⽅⼤地上的故事。背负童年丧⺟之痛⼜历经⽣活磨难的晨溪，通过重返故乡追寻⺟亲⾜迹，完成⼀场⾝⼼疗愈的⼈⽣旅程。",
-      "releaseDate": "2026-12-16",
-      "backdropPath": "/8Df4qiXil8zof4HHeZhZdHV8oNh.jpg",
-      "posterPath": "/5YS2Mz7FkAFIbvecSfRV1Y8gASh.jpg",
+      "title": "师生",
+      "originalTitle": "师生",
+      "description": "1914年，一代伟人毛泽东来到湖南第一师范学校求学。在这里，他遇到了影响他一生的四位老师，杨昌济，徐特立，袁吉六，张干。在与老师的交流学习中，毛泽东同四位老师产生了感人至深的师生之情。",
+      "releaseDate": "2026-12-18",
+      "backdropPath": "/nePO44TqPOMSGkg5k5vHBIhi8if.jpg",
+      "posterPath": "/zMMicc9GdMncRXLWxBqMg0vKtXZ.jpg",
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "剧情"
@@ -171,19 +184,6 @@
       "genreTitle": "剧情"
     },
     {
-      "id": 1880604,
-      "type": "tmdb",
-      "title": "师生",
-      "originalTitle": "师生",
-      "description": "1914年，一代伟人毛泽东来到湖南第一师范学校求学。在这里，他遇到了影响他一生的四位老师，杨昌济，徐特立，袁吉六，张干。在与老师的交流学习中，毛泽东同四位老师产生了感人至深的师生之情。",
-      "releaseDate": "2026-12-18",
-      "backdropPath": "/nePO44TqPOMSGkg5k5vHBIhi8if.jpg",
-      "posterPath": "/zMMicc9GdMncRXLWxBqMg0vKtXZ.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "剧情"
-    },
-    {
       "id": 1538497,
       "type": "tmdb",
       "title": "魔法秘境",
@@ -192,22 +192,9 @@
       "releaseDate": "2026-11-25",
       "backdropPath": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "posterPath": "/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
-      "rating": 6.463,
+      "rating": 6.5,
       "mediaType": "movie",
       "genreTitle": "动画, 冒险"
-    },
-    {
-      "id": 1603262,
-      "type": "tmdb",
-      "title": "珠穆朗玛：云中彼岸",
-      "originalTitle": "Everest: The Other Side",
-      "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
-      "releaseDate": "2026-10-29",
-      "backdropPath": "/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
-      "posterPath": "/cWbDLsCIChns73qh5Gd6u2e5zQ4.jpg",
-      "rating": 6.333,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
     },
     {
       "id": 1376400,
@@ -218,9 +205,35 @@
       "releaseDate": "2026-09-24",
       "backdropPath": "/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "posterPath": "/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
-      "rating": 6.094,
+      "rating": 6.068,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
+    },
+    {
+      "id": 1603262,
+      "type": "tmdb",
+      "title": "珠穆朗玛：云中彼岸",
+      "originalTitle": "Everest: The Other Side",
+      "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
+      "releaseDate": "2026-10-29",
+      "backdropPath": "/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
+      "posterPath": "/cWbDLsCIChns73qh5Gd6u2e5zQ4.jpg",
+      "rating": 6.3,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
+    },
+    {
+      "id": 1863399,
+      "type": "tmdb",
+      "title": "倒“忌”时",
+      "originalTitle": "倒“忌”时",
+      "description": "影片讲述了方晴（詹媛源 饰）陷入了一个恐怖的轮回迷局，凌晨一过十二点就是她的男友肖军（王晨阳 饰）的忌日，必死无疑。在这恐怖的一天当中，尸变、车祸、谋杀反复不断上演，带血的乌鸦预示背后藏着一股神秘力量。层层反转直至让你后背发凉，不到最后一刻，永远猜不到真相是什么！",
+      "releaseDate": "2026-12-18",
+      "backdropPath": "/5xdAB8SJAU3lJWCW7sUcmb2druB.jpg",
+      "posterPath": "/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "悬疑, 惊悚"
     },
     {
       "id": 1368337,
@@ -231,7 +244,7 @@
       "releaseDate": "2026-07-15",
       "backdropPath": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
       "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
-      "rating": 8.044,
+      "rating": 8,
       "mediaType": "movie",
       "genreTitle": "冒险, 动作"
     },
@@ -249,17 +262,30 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
-      "id": 1863399,
+      "id": 1423191,
       "type": "tmdb",
-      "title": "倒“忌”时",
-      "originalTitle": "倒“忌”时",
-      "description": "影片讲述了方晴（詹媛源 饰）陷入了一个恐怖的轮回迷局，凌晨一过十二点就是她的男友肖军（王晨阳 饰）的忌日，必死无疑。在这恐怖的一天当中，尸变、车祸、谋杀反复不断上演，带血的乌鸦预示背后藏着一股神秘力量。层层反转直至让你后背发凉，不到最后一刻，永远猜不到真相是什么！",
-      "releaseDate": "2026-12-18",
-      "backdropPath": "/5xdAB8SJAU3lJWCW7sUcmb2druB.jpg",
-      "posterPath": "/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
-      "rating": 0,
+      "title": "生化危机：爆发夜",
+      "originalTitle": "Resident Evil",
+      "description": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？",
+      "releaseDate": "2026-09-16",
+      "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+      "posterPath": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
+      "rating": 7.52,
       "mediaType": "movie",
-      "genreTitle": "悬疑, 惊悚"
+      "genreTitle": "恐怖, 科幻"
+    },
+    {
+      "id": 1100099,
+      "type": "tmdb",
+      "title": "时间里的爱人",
+      "originalTitle": "We Live in Time",
+      "description": "阿尔穆特与托比亚斯因一次意外相遇，人生从此改变。两人相恋、组建家庭，在时间的考验与生活的变故中，学会珍惜彼此相伴的每一刻。",
+      "releaseDate": "2024-10-10",
+      "backdropPath": "/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
+      "posterPath": "/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
+      "rating": 7.211,
+      "mediaType": "movie",
+      "genreTitle": "爱情, 剧情"
     },
     {
       "id": 1335881,
@@ -275,19 +301,6 @@
       "genreTitle": "爱情"
     },
     {
-      "id": 1423191,
-      "type": "tmdb",
-      "title": "生化危机：爆发夜",
-      "originalTitle": "Resident Evil",
-      "description": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？",
-      "releaseDate": "2026-09-16",
-      "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-      "posterPath": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
-      "rating": 7.521,
-      "mediaType": "movie",
-      "genreTitle": "恐怖, 科幻"
-    },
-    {
       "id": 1650345,
       "type": "tmdb",
       "title": "指尖谋杀",
@@ -299,32 +312,6 @@
       "rating": 6,
       "mediaType": "movie",
       "genreTitle": "剧情"
-    },
-    {
-      "id": 1843354,
-      "type": "tmdb",
-      "title": "灰耳朵也是勇士",
-      "originalTitle": "灰耳朵也是勇士",
-      "description": "影片致敬革命先辈、纪念中国工农红军长征胜利90周年，从战马与红军战士的双重视角切入，讲述一支红军小分队护送重要通信物资、在绝境中闯出生路的故事，展现了革命先辈坚定的信念与无畏的勇气。",
-      "releaseDate": "2026-12-12",
-      "backdropPath": null,
-      "posterPath": "/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "历史, 动画"
-    },
-    {
-      "id": 1100099,
-      "type": "tmdb",
-      "title": "时间里的爱人",
-      "originalTitle": "We Live in Time",
-      "description": "阿尔穆特与托比亚斯因一次意外相遇，人生从此改变。两人相恋、组建家庭，在时间的考验与生活的变故中，学会珍惜彼此相伴的每一刻。",
-      "releaseDate": "2024-10-10",
-      "backdropPath": "/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
-      "posterPath": "/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
-      "rating": 7.211,
-      "mediaType": "movie",
-      "genreTitle": "爱情, 剧情"
     },
     {
       "id": 1339713,
@@ -348,7 +335,7 @@
       "releaseDate": "2026-11-07",
       "backdropPath": "/fsimBUWxaYj8tK8d1fhp07ofXGh.jpg",
       "posterPath": "/rJIGUOU3xBAwYN0psHfy4vjRvz1.jpg",
-      "rating": 0,
+      "rating": 9,
       "mediaType": "movie",
       "genreTitle": "犯罪"
     },
@@ -366,17 +353,17 @@
       "genreTitle": "犯罪, 剧情"
     },
     {
-      "id": 1303034,
+      "id": 1843354,
       "type": "tmdb",
-      "title": "生日快乐",
-      "originalTitle": "عيد ميلاد سعيد",
-      "description": "八岁的小女孩托哈在开罗一个富裕家庭当童工女仆，并与雇主的女儿奈莉建立了特殊的联系。从未庆祝过自己生日的托哈下定决心要为奈莉举办一场完美的生日派对，她暗自希望借此体验到自己从未感受过的快乐。",
-      "releaseDate": "2025-09-17",
-      "backdropPath": "/A0qsoBy3S4SzmPOVv6AwpIMLxdq.jpg",
-      "posterPath": "/4BL6RXKImeTkh7dffmHkopIIFZd.jpg",
-      "rating": 7.857,
+      "title": "灰耳朵也是勇士",
+      "originalTitle": "灰耳朵也是勇士",
+      "description": "影片致敬革命先辈、纪念中国工农红军长征胜利90周年，从战马与红军战士的双重视角切入，讲述一支红军小分队护送重要通信物资、在绝境中闯出生路的故事，展现了革命先辈坚定的信念与无畏的勇气。",
+      "releaseDate": "2026-12-12",
+      "backdropPath": null,
+      "posterPath": "/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg",
+      "rating": 0,
       "mediaType": "movie",
-      "genreTitle": "剧情"
+      "genreTitle": "历史, 动画"
     },
     {
       "id": 1853966,
@@ -392,6 +379,45 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
+      "id": 1303034,
+      "type": "tmdb",
+      "title": "生日快乐",
+      "originalTitle": "عيد ميلاد سعيد",
+      "description": "八岁的小女孩托哈在开罗一个富裕家庭当童工女仆，并与雇主的女儿奈莉建立了特殊的联系。从未庆祝过自己生日的托哈下定决心要为奈莉举办一场完美的生日派对，她暗自希望借此体验到自己从未感受过的快乐。",
+      "releaseDate": "2025-09-17",
+      "backdropPath": "/A0qsoBy3S4SzmPOVv6AwpIMLxdq.jpg",
+      "posterPath": "/4BL6RXKImeTkh7dffmHkopIIFZd.jpg",
+      "rating": 7.857,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
+    },
+    {
+      "id": 1828882,
+      "type": "tmdb",
+      "title": "循环街区",
+      "originalTitle": "循环街区",
+      "description": "你觉得，这个世界是真实的吗？  　　当周杭溪（邓家佳 饰）一觉醒来，却发现自己身处陌生时空。没有记忆，没有身份，甚至她脱口而出的“杭州”也从未有人听闻，但脑海中不断闪回的“西湖”与“海鸥”，却又无比真实。  　　当身份与过往凭空更迭，在这座为爱搭建的虚拟城池中，一扇扇通往不同世界的门悄然出现，她是否有勇气推开它们，打破循环？",
+      "releaseDate": "2026-11-27",
+      "backdropPath": "/qgvnBhma4vkmxsJrA3aPdvKzbaf.jpg",
+      "posterPath": "/7qk6rcPp0bzKPnepIaV93id3NHV.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "爱情, 科幻"
+    },
+    {
+      "id": 245891,
+      "type": "tmdb",
+      "title": "疾速追杀",
+      "originalTitle": "John Wick",
+      "description": "不久之前刚刚经历丧妻之痛的约翰·威克（基努·里维斯 Keanu Reeves 饰），未曾料到磨难与折磨接二连三袭来。他那辆1964年的福特老爷车被一伙俄罗斯小混混盯上，旋即引来对方入室抢劫，心爱的狗狗被当场杀死，约翰也遭到无情毒打，那辆老爷车自然被对方抢走。偷车的混混（阿尔菲·艾伦 Alfie Allen 饰）是黑帮大佬维格·塔拉索夫（迈克尔·恩奎斯特 Michael Nyqvist 饰）的儿子，而维格在听说这件事后显得紧张非常，因为约翰有着令人胆战心惊的身份。他曾是名震江湖的冷血杀手，当年替塔拉索夫杀掉不少难缠的对手，后来却为了妻子金盆洗手。愤怒至极的约翰拒绝塔拉索夫的调解，他决定单枪匹马展开复仇……",
+      "releaseDate": "2014-10-16",
+      "backdropPath": "/ff2ti5DkA9UYLzyqhQfI2kZqEuh.jpg",
+      "posterPath": "/5m86tQWN5X1jJ8S3bKPE5D2Ahew.jpg",
+      "rating": 7.5,
+      "mediaType": "movie",
+      "genreTitle": "动作, 惊悚"
+    },
+    {
       "id": 1567259,
       "type": "tmdb",
       "title": "试探",
@@ -403,19 +429,6 @@
       "rating": 3,
       "mediaType": "movie",
       "genreTitle": "剧情, 悬疑"
-    },
-    {
-      "id": 10376,
-      "type": "tmdb",
-      "title": "海上钢琴师",
-      "originalTitle": "La leggenda del pianista sull'oceano",
-      "description": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
-      "releaseDate": "1998-10-28",
-      "backdropPath": "/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
-      "posterPath": "/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
-      "rating": 8.23,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 音乐"
     },
     {
       "id": 1316427,
@@ -431,6 +444,19 @@
       "genreTitle": "动作, 喜剧"
     },
     {
+      "id": 10376,
+      "type": "tmdb",
+      "title": "海上钢琴师",
+      "originalTitle": "La leggenda del pianista sull'oceano",
+      "description": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
+      "releaseDate": "1998-10-28",
+      "backdropPath": "/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
+      "posterPath": "/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
+      "rating": 8.23,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 音乐"
+    },
+    {
       "id": 1529692,
       "type": "tmdb",
       "title": "夫妻一场",
@@ -442,19 +468,6 @@
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "纪录"
-    },
-    {
-      "id": 1811142,
-      "type": "tmdb",
-      "title": "马兰花开的声音",
-      "originalTitle": "马兰花开的声音",
-      "description": "影片改编自真实的北京冬奥故事，讲述了马兰花儿童声合唱团在开闭幕式演出管理主管安然、冬奥团队以及山村小学刘校长等人的帮助下，如何克服重重困难走出大山、登上北京冬奥会开闭幕式的舞台，用希腊语演唱《奥林匹克颂》的感人故事。同时，影片将展现北京冬奥会冬残奥会开闭幕式背后更多不为人知的温暖励志故事，立体呈现北京冬奥精神和奥林匹克精神。",
-      "releaseDate": "2026-11-25",
-      "backdropPath": "/8Yce3XTNhPfHexZjxx0ZpiET19T.jpg",
-      "posterPath": "/pjVPqOjUzweRtPTA1Jroi2iFjLq.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "剧情"
     },
     {
       "id": 1117898,
@@ -470,19 +483,6 @@
       "genreTitle": "动画, 奇幻"
     },
     {
-      "id": 1325871,
-      "type": "tmdb",
-      "title": "爷爷奶奶那些事",
-      "originalTitle": "爷爷奶奶那些事",
-      "description": "奶奶邓桂英和爷爷杨乔元在80岁时选择了离婚，结束了六十年的包办婚姻。这一举动在当地引起了不小的轰动。杨乔元，一个人住在肮脏破旧的平房里，与周围的人格格不入。而在慢慢衰退的记忆中，邓桂英依旧清楚地记得年轻时爱慕的店员。孙女杨骊珠为了了解爷爷奶奶离婚背后的故事，拿起相机，走进了他们的生活。",
-      "releaseDate": "2026-11-10",
-      "backdropPath": "/82aWdi9FB11HbAvaYfG59vbVALg.jpg",
-      "posterPath": "/dMKb608XAUAo6xxej0Rf3ljEgTa.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
       "id": 1477104,
       "type": "tmdb",
       "title": "小羊肖恩3：怪兽来袭",
@@ -494,6 +494,19 @@
       "rating": 7.267,
       "mediaType": "movie",
       "genreTitle": "动画, 科幻"
+    },
+    {
+      "id": 1325871,
+      "type": "tmdb",
+      "title": "爷爷奶奶那些事",
+      "originalTitle": "爷爷奶奶那些事",
+      "description": "奶奶邓桂英和爷爷杨乔元在80岁时选择了离婚，结束了六十年的包办婚姻。这一举动在当地引起了不小的轰动。杨乔元，一个人住在肮脏破旧的平房里，与周围的人格格不入。而在慢慢衰退的记忆中，邓桂英依旧清楚地记得年轻时爱慕的店员。孙女杨骊珠为了了解爷爷奶奶离婚背后的故事，拿起相机，走进了他们的生活。",
+      "releaseDate": "2026-11-10",
+      "backdropPath": "/82aWdi9FB11HbAvaYfG59vbVALg.jpg",
+      "posterPath": "/dMKb608XAUAo6xxej0Rf3ljEgTa.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
     },
     {
       "id": 1839746,
@@ -509,17 +522,17 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
-      "id": 49964,
+      "id": 620249,
       "type": "tmdb",
-      "title": "何处是我朋友的家",
-      "originalTitle": "خانه‌ی دوست کجاست؟",
-      "description": "伊朗的偏僻山村小学里，一群孩子在课堂里聆听老师讲课。在检查作业的时候，老师发现穆罕德屡次没有完成家庭作业，于是严厉地批评了他，说如若再犯立马开除。老师对学生强调这是帮助他们树立良好的规矩。当天放学后，小男孩阿穆德却赫然发现自己把同桌穆罕德的作业本带回了家。听懂了老师的谆谆善诱，所以阿穆德明白这作业本就是穆罕德继续听讲的凭证。为了把作业本还给同桌，阿穆德曾希望母亲和祖父可以施以援手，但是均告失败。所以，他只能孤身前行，到对面大山里的村落去寻找同桌，归还作业本。然而，由于不认识同桌的家，所以他处处碰壁，遭遇到了无法想象的艰难险阻……",
-      "releaseDate": "1987-07-01",
-      "backdropPath": "/ylBiGZhgBsly0frseG2PvqoYM4o.jpg",
-      "posterPath": "/qULkpJ4fq9wbtautj4Jq4PFc0W5.jpg",
-      "rating": 7.925,
+      "title": "罗小黑战记",
+      "originalTitle": "罗小黑战记",
+      "description": "在熙攘的人类世界里，许多妖精隐匿其中，与人类相安无事地生活着。猫妖罗小黑因为家园遭到破坏，被迫开始流浪。在旅途中，他先后遇到妖精同类与人类伙伴，并逐渐卷入人类与妖精之间的纷争。面对截然不同的立场与选择，小黑也开始寻找真正属于自己的归宿……",
+      "releaseDate": "2019-08-27",
+      "backdropPath": "/niMCrXNVxEYXHSeQU0GPos0vdED.jpg",
+      "posterPath": "/4efytN4Bki4VlqnAMjsWdEGj4Sb.jpg",
+      "rating": 8.4,
       "mediaType": "movie",
-      "genreTitle": "剧情, 冒险"
+      "genreTitle": "动画, 奇幻"
     },
     {
       "id": 414419,
@@ -530,7 +543,7 @@
       "releaseDate": "2011-03-27",
       "backdropPath": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
       "posterPath": "/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
-      "rating": 8.114,
+      "rating": 8.1,
       "mediaType": "movie",
       "genreTitle": "动作, 犯罪"
     },
@@ -546,6 +559,19 @@
       "rating": 7.628,
       "mediaType": "movie",
       "genreTitle": "纪录"
+    },
+    {
+      "id": 49964,
+      "type": "tmdb",
+      "title": "何处是我朋友的家",
+      "originalTitle": "خانه‌ی دوست کجاست؟",
+      "description": "伊朗的偏僻山村小学里，一群孩子在课堂里聆听老师讲课。在检查作业的时候，老师发现穆罕德屡次没有完成家庭作业，于是严厉地批评了他，说如若再犯立马开除。老师对学生强调这是帮助他们树立良好的规矩。当天放学后，小男孩阿穆德却赫然发现自己把同桌穆罕德的作业本带回了家。听懂了老师的谆谆善诱，所以阿穆德明白这作业本就是穆罕德继续听讲的凭证。为了把作业本还给同桌，阿穆德曾希望母亲和祖父可以施以援手，但是均告失败。所以，他只能孤身前行，到对面大山里的村落去寻找同桌，归还作业本。然而，由于不认识同桌的家，所以他处处碰壁，遭遇到了无法想象的艰难险阻……",
+      "releaseDate": "1987-07-01",
+      "backdropPath": "/ylBiGZhgBsly0frseG2PvqoYM4o.jpg",
+      "posterPath": "/qULkpJ4fq9wbtautj4Jq4PFc0W5.jpg",
+      "rating": 7.925,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 冒险"
     },
     {
       "id": 24657,
@@ -574,6 +600,19 @@
       "genreTitle": "动画, 奇幻"
     },
     {
+      "id": 543762,
+      "type": "tmdb",
+      "title": "过春天",
+      "originalTitle": "过春天",
+      "description": "16岁的单亲家庭女孩佩佩生活在香港与深圳之间，白天在香港上学，晚上回到深圳与母亲生活，频繁穿梭于两座城市，也始终在寻找属于自己的归属。她与闺蜜Joe约定一起去日本看雪，为了筹措旅费，也为了寻找自己的存在感，加上对Joe男友阿豪懵懂的好感，佩佩逐渐接触到往返深港两地带货的“水客”群体。从最初的尝试到越来越深入其中，“水客”成为了她的另一个身份，而原本普通的青春生活，也开始与地下交易、海关和陌生的成人世界交织在一起……",
+      "releaseDate": "2018-09-07",
+      "backdropPath": "/pqitwJe2nM6IQpym6I2nz33vEz.jpg",
+      "posterPath": "/ntu1obMNqMmyDyYtstI2ow7ql5X.jpg",
+      "rating": 6.7,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 犯罪"
+    },
+    {
       "id": 1801350,
       "type": "tmdb",
       "title": "我的身后是祖国",
@@ -600,17 +639,43 @@
       "genreTitle": "喜剧, 剧情"
     },
     {
-      "id": 1811193,
+      "id": 839803,
       "type": "tmdb",
-      "title": "清气满乾坤",
-      "originalTitle": "清气满乾坤",
-      "description": "影片讲述了靳宇轩作为老纪检人，业务出色政治过硬，带着岳泓光与林燕两个年轻纪检人接受任务，调查发现住建局局长项耀飞被身边的特定关系人薛冰玉和房地产商人黄小龙所“围猎”，围绕在项耀飞身上的贪腐问题严重，靳宇轩带着小组成员找到突破口，靳宇轩坚守初心，不惧困难阻力、直面各种威胁，最终将项耀飞及相关特定关系人全部绳之以法的故事。",
-      "releaseDate": "2026-11-08",
-      "backdropPath": "/lr9MwG2e8YEYW0aLeF8ImRKTPp3.jpg",
-      "posterPath": "/ui6KVXPZ45rA1fkr9DycU4khQi6.jpg",
+      "title": "雄狮少年",
+      "originalTitle": "雄狮少年",
+      "description": "父母常年在外务工，留守岭南乡下的少年阿娟性格内向、身体瘦弱，也常常因为自己的不起眼而遭到欺负。一次偶然的相遇中，他遇见了与自己同名的舞狮少女，并被对方英姿飒爽的舞狮表演深深吸引。受到鼓励的阿娟第一次有了想要为自己争一口气的念头，于是拉上好友阿猫和阿狗组成舞狮队，准备参加舞狮大赛。为了真正学会这门本领，三个毫无基础的少年找到曾经叱咤狮坛、如今却经营鱼铺的咸鱼强拜师。从最不起眼的“病猫”开始，他们在一次次跌倒与训练中，踏上了属于自己的舞狮追梦之路……",
+      "releaseDate": "2021-12-11",
+      "backdropPath": "/9O5XXzZiXuuog4KLHhBefzJ70HO.jpg",
+      "posterPath": "/gGz3wZ5xj2WM03l06NaNa0utWyd.jpg",
+      "rating": 7.2,
+      "mediaType": "movie",
+      "genreTitle": "动画, 喜剧"
+    },
+    {
+      "id": 1108427,
+      "type": "tmdb",
+      "title": "海洋奇缘：启航",
+      "originalTitle": "Moana",
+      "description": "莫阿娜受到大海的召唤，与传奇半神毛伊一同启航，首次跨越莫图鲁尼岛的礁石，驶向远方未知的海域。为了恢复部落往日的繁荣，他们踏上了一场壮阔而难忘的征程。",
+      "releaseDate": "2026-07-08",
+      "backdropPath": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
+      "posterPath": "/8f4OJJrMtZcoB4h1BLyyZewd96X.jpg",
+      "rating": 7.395,
+      "mediaType": "movie",
+      "genreTitle": "家庭, 奇幻"
+    },
+    {
+      "id": 1841905,
+      "type": "tmdb",
+      "title": "像风一样自由",
+      "originalTitle": "像风一样自由",
+      "description": "女主角伊娜(屈菁菁饰)和未婚夫古兵(范逸臣饰)历经7年的爱情长跑后，终于决定走入婚姻的殿堂。然而在婚礼前夕，伊娜却打包行装只身奔赴古老的村落……",
+      "releaseDate": "2026-11-27",
+      "backdropPath": "/lEyluO4WrXLnlhJt4E4vDU7C96F.jpg",
+      "posterPath": "/1cuvc6ovOqBrEm6Nxtvu9doY7tK.jpg",
       "rating": 0,
       "mediaType": "movie",
-      "genreTitle": "剧情"
+      "genreTitle": "爱情"
     },
     {
       "id": 1650896,
@@ -639,19 +704,6 @@
       "genreTitle": "纪录"
     },
     {
-      "id": 1732799,
-      "type": "tmdb",
-      "title": "象行记",
-      "originalTitle": "象行记",
-      "description": "影片旨在记录野生亚洲象群于2020年开启的一场举世瞩目的迁移之旅，并呈现野生象群（当地佤族语中尊称大象为Dá）的栖息地——中国云南隐匿于世的绝美风光，揭示人类与野生大象之间的动人故事和鲜为人知的秘密。",
-      "releaseDate": "2026-10-23",
-      "backdropPath": "/tEoxmN0BoYEhqms22wTQhnf3D3I.jpg",
-      "posterPath": "/frLlMYq98hKOxtAF8MOu6jU6PYq.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
       "id": 1857454,
       "type": "tmdb",
       "title": "彩色的明天",
@@ -663,6 +715,19 @@
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "剧情"
+    },
+    {
+      "id": 1732799,
+      "type": "tmdb",
+      "title": "象行记",
+      "originalTitle": "象行记",
+      "description": "影片旨在记录野生亚洲象群于2020年开启的一场举世瞩目的迁移之旅，并呈现野生象群（当地佤族语中尊称大象为Dá）的栖息地——中国云南隐匿于世的绝美风光，揭示人类与野生大象之间的动人故事和鲜为人知的秘密。",
+      "releaseDate": "2026-10-23",
+      "backdropPath": "/tEoxmN0BoYEhqms22wTQhnf3D3I.jpg",
+      "posterPath": "/frLlMYq98hKOxtAF8MOu6jU6PYq.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
     },
     {
       "id": 592402,
@@ -678,15 +743,15 @@
       "genreTitle": "纪录"
     },
     {
-      "id": 1028378,
+      "id": 1147747,
       "type": "tmdb",
-      "title": "Serengeti",
-      "originalTitle": "Serengeti",
+      "title": "蓝鲸：庞然大物归来",
+      "originalTitle": "Blue Whales: Return of the Giants",
       "description": "",
-      "releaseDate": "2022-04-21",
-      "backdropPath": null,
-      "posterPath": "/xH3BYzjWKdbJybVmPsfUbvcfwLv.jpg",
-      "rating": 7.7,
+      "releaseDate": "2023-05-25",
+      "backdropPath": "/stXyO1gITPss9E3cMguPq3n4C1l.jpg",
+      "posterPath": "/oagzjjrwlTQbMWO2Ayi6SI0LeZV.jpg",
+      "rating": 6,
       "mediaType": "movie",
       "genreTitle": "纪录"
     },
@@ -702,19 +767,6 @@
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": ""
-    },
-    {
-      "id": 1147747,
-      "type": "tmdb",
-      "title": "蓝鲸：庞然大物归来",
-      "originalTitle": "Blue Whales: Return of the Giants",
-      "description": "",
-      "releaseDate": "2023-05-25",
-      "backdropPath": "/stXyO1gITPss9E3cMguPq3n4C1l.jpg",
-      "posterPath": "/oagzjjrwlTQbMWO2Ayi6SI0LeZV.jpg",
-      "rating": 6,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
     },
     {
       "id": 916971,
