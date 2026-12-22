@@ -1,17 +1,17 @@
 {
-  "time": "2026-12-20T22:54:49.217Z",
+  "time": "2026-12-22T01:54:35.002Z",
   "data": {
     "电影": [
       {
         "id": 1623160,
         "type": "tmdb",
-        "title": "以他人之名",
+        "title": "以他之名",
         "originalTitle": "En nombre de otro",
         "description": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
         "releaseDate": "2026-12-11",
         "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-        "posterPath": "/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
-        "rating": 7.883,
+        "posterPath": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
+        "rating": 7.906,
         "mediaType": "movie",
         "genreTitle": "悬疑, 惊悚"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.286,
+        "rating": 8.3,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.042,
+        "rating": 8.032,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -115,7 +115,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.401,
+        "rating": 7.4,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
       },
@@ -128,7 +128,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "posterPath": "/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg",
-        "rating": 8.112,
+        "rating": 8.1,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       }
@@ -221,7 +221,7 @@
         "releaseDate": "2026-12-03",
         "backdropPath": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
         "posterPath": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
-        "rating": 8.333,
+        "rating": 8.3,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -262,7 +262,7 @@
         "releaseDate": "2026-12-11",
         "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
         "posterPath": "/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
-        "rating": 7.882,
+        "rating": 7.8,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -327,7 +327,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.118,
+        "rating": 8.116,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -366,7 +366,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.002,
+        "rating": 8,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       }
