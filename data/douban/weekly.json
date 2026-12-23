@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-22T23:59:15.962Z",
+  "time": "2026-12-23T23:52:51.463Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-12-11",
         "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
         "posterPath": "/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
-        "rating": 7.88,
+        "rating": 7.869,
         "mediaType": "movie",
         "genreTitle": "悬疑, 惊悚"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.273,
+        "rating": 8.266,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -37,7 +37,7 @@
         "releaseDate": "2026-10-23",
         "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
         "posterPath": "/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
-        "rating": 7.219,
+        "rating": 7.2,
         "mediaType": "movie",
         "genreTitle": "奇幻, 喜剧"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.039,
+        "rating": 8,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
         "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-        "rating": 7.733,
+        "rating": 7.723,
         "mediaType": "movie",
         "genreTitle": "恐怖, 惊悚"
       },
@@ -94,19 +94,6 @@
         "genreTitle": "喜剧, 剧情"
       },
       {
-        "id": 1437696,
-        "type": "tmdb",
-        "title": "故土",
-        "originalTitle": "Fatherland",
-        "description": "改编灵感涉及托马斯·曼的真实经历及其传记素材。1949年，诺贝尔文学奖得主托马斯·曼结束16年的美国流亡，首次重返战后的德国。他与女儿埃丽卡·曼驱车穿越满目疮痍的德国，从美军控制的法兰克福前往苏联控制的魏玛。旅途中，父女二人也重新面对彼此复杂的情感与家庭裂痕。",
-        "releaseDate": "2026-06-19",
-        "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-        "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
-        "rating": 7,
-        "mediaType": "movie",
-        "genreTitle": "剧情, 历史"
-      },
-      {
         "id": 1195803,
         "type": "tmdb",
         "title": "编个丈夫",
@@ -115,22 +102,9 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.4,
+        "rating": 7.405,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
-      },
-      {
-        "id": 1286656,
-        "type": "tmdb",
-        "title": "我演洛奇",
-        "originalTitle": "I Play Rocky",
-        "description": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
-        "releaseDate": "2026-11-06",
-        "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-        "posterPath": "/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg",
-        "rating": 8.063,
-        "mediaType": "movie",
-        "genreTitle": "剧情, 历史"
       }
     ],
     "剧集·国内": [
@@ -146,19 +120,6 @@
         "rating": 8,
         "mediaType": "tv",
         "genreTitle": "War & Politics"
-      },
-      {
-        "id": 285625,
-        "type": "tmdb",
-        "title": "小城良方",
-        "originalTitle": "小城良方",
-        "description": "该剧讲述了当天才医生刘铮亮（肖战饰）遭遇人生滑铁卢，被迫返回家乡从零开始的故事。他就地集结一群“不靠谱”的人，热血操刀着“最靠谱”的事，在烟火气中以人情暖意编织市井日常，开出一剂剂疗愈心灵的人生处方。\n\n该剧改编自刘三叔所著小说《飞刀》。",
-        "releaseDate": "2026-10-21",
-        "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
-        "posterPath": "/fONYOXlKcphO290BSGxSCjnMPZg.jpg",
-        "rating": 6.875,
-        "mediaType": "tv",
-        "genreTitle": "剧情"
       },
       {
         "id": 331159,
@@ -182,7 +143,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "posterPath": "/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
-        "rating": 8.517,
+        "rating": 8.5,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -241,19 +202,6 @@
     ],
     "剧集·国外": [
       {
-        "id": 64840,
-        "type": "tmdb",
-        "title": "信号",
-        "originalTitle": "시그널",
-        "description": "2016年，朴海英与车秀贤终于找到李材韩，却因突发事件再次改变命运。与此同时，过去出现新的无线电联络者裴金主，三人被卷入跨越时空的案件，追寻被改写的真相。",
-        "releaseDate": "2026-12-07",
-        "backdropPath": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-        "posterPath": "/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
-        "rating": 5.7,
-        "mediaType": "tv",
-        "genreTitle": "犯罪, 悬疑"
-      },
-      {
         "id": 256726,
         "type": "tmdb",
         "title": "梦响年代",
@@ -280,58 +228,6 @@
         "genreTitle": "喜剧, 纪录"
       },
       {
-        "id": 208929,
-        "type": "tmdb",
-        "title": "蓝色星球3",
-        "originalTitle": "Blue Planet III",
-        "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
-        "releaseDate": "2026-11-01",
-        "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
-        "posterPath": "/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
-        "rating": 9.2,
-        "mediaType": "tv",
-        "genreTitle": "纪录"
-      },
-      {
-        "id": 107113,
-        "type": "tmdb",
-        "title": "大楼里只有谋杀",
-        "originalTitle": "Only Murders in the Building",
-        "description": "再一次将真凶绳之以法后，查尔斯、奥利弗和梅布尔迎来了迄今最难的案件：下一位受害者辛达·坎宁找上门来，把他们召去伦敦追查杀害她的凶手。这三位深受喜爱的真实罪案播客侦探，如今要在温馨推理小说的故乡摸索前行，面对一群形迹可疑、带着十足英式怪癖的新人物。但他们能否跟随那位用播客为他们开启这一切的女人的脚步，又不让自己的故事以和她相同的方式收场？",
-        "releaseDate": "2026-12-08",
-        "backdropPath": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-        "posterPath": "/sZo4XGjnbCVAnEE9KSFD0X5Go3d.jpg",
-        "rating": 9.6,
-        "mediaType": "tv",
-        "genreTitle": "喜剧, 悬疑"
-      },
-      {
-        "id": 303745,
-        "type": "tmdb",
-        "title": "我的有罪之人",
-        "originalTitle": "나의 유죄인간",
-        "description": "杀人案头号嫌疑人、泰江集团三代继承人尹伊俊，引来特种部队出身的刑警姜在熙。她女扮男装，伪装成贴身秘书潜入调查。在熙一边查案，一边与刻薄敏感的伊俊不断交锋，二人渐生情愫。",
-        "releaseDate": "2026-10-19",
-        "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
-        "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
-        "rating": 8.811,
-        "mediaType": "tv",
-        "genreTitle": "喜剧, 剧情"
-      },
-      {
-        "id": 213375,
-        "type": "tmdb",
-        "title": "幻视任务",
-        "originalTitle": "VisionQuest",
-        "description": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
-        "releaseDate": "2026-10-13",
-        "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-        "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.113,
-        "mediaType": "tv",
-        "genreTitle": "Sci-Fi & Fantasy, 剧情"
-      },
-      {
         "id": 293607,
         "type": "tmdb",
         "title": "百日谎言",
@@ -340,35 +236,9 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 8.889,
+        "rating": 8.911,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
-      },
-      {
-        "id": 303630,
-        "type": "tmdb",
-        "title": "库比蒂诺",
-        "originalTitle": "Cupertino",
-        "description": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
-        "releaseDate": "2026-10-08",
-        "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-        "posterPath": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
-        "rating": 5.767,
-        "mediaType": "tv",
-        "genreTitle": "剧情"
-      },
-      {
-        "id": 291507,
-        "type": "tmdb",
-        "title": "青春共体",
-        "originalTitle": "The Body",
-        "description": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
-        "releaseDate": "2026-11-11",
-        "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
-        "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8.021,
-        "mediaType": "tv",
-        "genreTitle": "悬疑, 剧情"
       }
     ]
   }
