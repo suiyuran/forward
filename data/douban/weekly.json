@@ -1,17 +1,17 @@
 {
-  "time": "2026-12-22T01:54:35.002Z",
+  "time": "2026-12-22T23:59:15.962Z",
   "data": {
     "电影": [
       {
         "id": 1623160,
         "type": "tmdb",
-        "title": "以他之名",
+        "title": "以他人之名",
         "originalTitle": "En nombre de otro",
         "description": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
         "releaseDate": "2026-12-11",
         "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-        "posterPath": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
-        "rating": 7.906,
+        "posterPath": "/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
+        "rating": 7.88,
         "mediaType": "movie",
         "genreTitle": "悬疑, 惊悚"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.3,
+        "rating": 8.273,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -37,7 +37,7 @@
         "releaseDate": "2026-10-23",
         "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
         "posterPath": "/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
-        "rating": 7.3,
+        "rating": 7.219,
         "mediaType": "movie",
         "genreTitle": "奇幻, 喜剧"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.032,
+        "rating": 8.039,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
         "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-        "rating": 7.734,
+        "rating": 7.733,
         "mediaType": "movie",
         "genreTitle": "恐怖, 惊悚"
       },
@@ -85,11 +85,11 @@
         "type": "tmdb",
         "title": "错觉而已",
         "originalTitle": "Juste une illusion",
-        "description": "1985年，13岁左右的文森特与家人住在巴黎郊区。他的哥哥对他漠不关心，父母则经常争吵不停。他既不再是个孩子，但也还未真正成为成年人，正处于人生的十字路口，面临着许多重要的问题：自我认同、友谊、家庭关系，以及初次心中的悸动……同时他也在疑惑：为什么大人似乎也始终无法真正弄明白这些事情的真相呢？",
+        "description": "1985年，近13岁的文森特生活在巴黎郊区的一个中产家庭，夹在疏远的哥哥与争吵不断的父母之间。正处于童年与成年过渡期的他，开始思考身份、友谊、家庭、宗教与欲望，也迎来人生最初的心动时刻。",
         "releaseDate": "2026-04-15",
         "backdropPath": "/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
-        "posterPath": "/3FSnVdoKOEI09RoJ4MN6CTWO87F.jpg",
-        "rating": 7.222,
+        "posterPath": "/iHQeRBSXPzMBw7J2y395TwvzERv.jpg",
+        "rating": 7.2,
         "mediaType": "movie",
         "genreTitle": "喜剧, 剧情"
       },
@@ -102,7 +102,7 @@
         "releaseDate": "2026-06-19",
         "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
         "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
-        "rating": 7.02,
+        "rating": 7,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -128,7 +128,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "posterPath": "/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg",
-        "rating": 8.1,
+        "rating": 8.063,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       }
@@ -249,7 +249,7 @@
         "releaseDate": "2026-12-07",
         "backdropPath": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
         "posterPath": "/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
-        "rating": 6.9,
+        "rating": 5.7,
         "mediaType": "tv",
         "genreTitle": "犯罪, 悬疑"
       },
@@ -314,7 +314,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
         "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
-        "rating": 8.8,
+        "rating": 8.811,
         "mediaType": "tv",
         "genreTitle": "喜剧, 剧情"
       },
@@ -327,7 +327,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.116,
+        "rating": 8.113,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -366,7 +366,7 @@
         "releaseDate": "2026-11-11",
         "backdropPath": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
         "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-        "rating": 8,
+        "rating": 8.021,
         "mediaType": "tv",
         "genreTitle": "悬疑, 剧情"
       }
