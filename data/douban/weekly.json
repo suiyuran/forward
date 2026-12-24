@@ -1,20 +1,7 @@
 {
-  "time": "2026-12-23T23:52:51.463Z",
+  "time": "2026-12-24T23:48:49.026Z",
   "data": {
     "电影": [
-      {
-        "id": 1623160,
-        "type": "tmdb",
-        "title": "以他人之名",
-        "originalTitle": "En nombre de otro",
-        "description": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
-        "releaseDate": "2026-12-11",
-        "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-        "posterPath": "/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
-        "rating": 7.869,
-        "mediaType": "movie",
-        "genreTitle": "悬疑, 惊悚"
-      },
       {
         "id": 1765072,
         "type": "tmdb",
@@ -24,7 +11,7 @@
         "releaseDate": "2026-10-16",
         "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
         "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.266,
+        "rating": 8.3,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -37,7 +24,7 @@
         "releaseDate": "2026-10-23",
         "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
         "posterPath": "/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
-        "rating": 7.2,
+        "rating": 7.206,
         "mediaType": "movie",
         "genreTitle": "奇幻, 喜剧"
       },
@@ -50,7 +37,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.3,
+        "rating": 7.294,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -63,7 +50,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8,
+        "rating": 8.025,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -76,7 +63,7 @@
         "releaseDate": "2026-10-19",
         "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
         "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-        "rating": 7.723,
+        "rating": 7.721,
         "mediaType": "movie",
         "genreTitle": "恐怖, 惊悚"
       },
@@ -102,9 +89,22 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.405,
+        "rating": 7.4,
         "mediaType": "movie",
         "genreTitle": "爱情, 奇幻"
+      },
+      {
+        "id": 1286656,
+        "type": "tmdb",
+        "title": "我演洛奇",
+        "originalTitle": "I Play Rocky",
+        "description": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
+        "releaseDate": "2026-11-06",
+        "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "posterPath": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
+        "rating": 8.05,
+        "mediaType": "movie",
+        "genreTitle": "剧情, 历史"
       }
     ],
     "剧集·国内": [
@@ -223,7 +223,7 @@
         "releaseDate": "2026-11-12",
         "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
         "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
-        "rating": 7.529,
+        "rating": 7.519,
         "mediaType": "tv",
         "genreTitle": "喜剧, 纪录"
       },
