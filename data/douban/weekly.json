@@ -1,32 +1,32 @@
 {
-  "time": "2026-12-24T23:48:49.026Z",
+  "time": "2026-12-25T23:35:59.737Z",
   "data": {
     "电影": [
       {
-        "id": 1765072,
+        "id": 1623160,
         "type": "tmdb",
-        "title": "一切如你所见",
-        "originalTitle": "You Can See Everything",
-        "description": "在被判入狱前的34天，臭名昭著的硅谷创始人伊丽莎白·霍姆斯邀请了一支持怀疑态度的摄制组记录她的一举一动。起初这是一部关于神秘罪犯的私密肖像，却演变成一场持续3年、坠入深渊的迷幻之旅。",
-        "releaseDate": "2026-10-16",
-        "backdropPath": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-        "posterPath": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-        "rating": 8.3,
+        "title": "En nombre de otro",
+        "originalTitle": "En nombre de otro",
+        "description": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
+        "releaseDate": "2026-12-11",
+        "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+        "posterPath": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
+        "rating": 7.819,
         "mediaType": "movie",
-        "genreTitle": "纪录"
+        "genreTitle": "悬疑, 惊悚"
       },
       {
-        "id": 1643567,
+        "id": 656908,
         "type": "tmdb",
-        "title": "古宅老友记：巴顿庄园鬼上身",
-        "originalTitle": "Ghosts: The Possession of Button House",
-        "description": "艾莉森和迈克离开巴顿庄园数月后，一群青少年闯入庄园举行降灵仪式，意外引发灵魂交换。朱利安借机附身少年杰克，杰克则被迫体验鬼魂的世界。众鬼必须争分夺秒，阻止这场意外造成永久后果。英国BBC情景喜剧《古宅老友记》衍生电影。",
-        "releaseDate": "2026-10-23",
-        "backdropPath": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
-        "posterPath": "/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
-        "rating": 7.206,
+        "title": "罗摩衍那：传奇崛起",
+        "originalTitle": "रामायणम्",
+        "description": "魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。十四年流放间罗摩降妖除魔，一步步激怒了罗波那。当妻子悉多被掳走，彻底点燃了罗摩心中的战意。改编自印度古代史诗《罗摩衍那》。",
+        "releaseDate": "2026-11-05",
+        "backdropPath": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+        "posterPath": "/1MLxagPVcCTdHfMP4FiqmnyLnIi.jpg",
+        "rating": 7.4,
         "mediaType": "movie",
-        "genreTitle": "奇幻, 喜剧"
+        "genreTitle": "动作, 冒险"
       },
       {
         "id": 1401459,
@@ -37,7 +37,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.294,
+        "rating": 7.3,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -55,43 +55,17 @@
         "genreTitle": "纪录"
       },
       {
-        "id": 1400940,
+        "id": 1728590,
         "type": "tmdb",
-        "title": "泥面人",
-        "originalTitle": "Clayface",
-        "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
-        "releaseDate": "2026-10-19",
-        "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-        "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-        "rating": 7.721,
-        "mediaType": "movie",
-        "genreTitle": "恐怖, 惊悚"
-      },
-      {
-        "id": 1404684,
-        "type": "tmdb",
-        "title": "错觉而已",
-        "originalTitle": "Juste une illusion",
-        "description": "1985年，近13岁的文森特生活在巴黎郊区的一个中产家庭，夹在疏远的哥哥与争吵不断的父母之间。正处于童年与成年过渡期的他，开始思考身份、友谊、家庭、宗教与欲望，也迎来人生最初的心动时刻。",
-        "releaseDate": "2026-04-15",
-        "backdropPath": "/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
-        "posterPath": "/iHQeRBSXPzMBw7J2y395TwvzERv.jpg",
-        "rating": 7.2,
-        "mediaType": "movie",
-        "genreTitle": "喜剧, 剧情"
-      },
-      {
-        "id": 1195803,
-        "type": "tmdb",
-        "title": "编个丈夫",
-        "originalTitle": "Wicker",
-        "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
+        "title": "无处安放我的双眼",
+        "originalTitle": "눈 둘 데가 없네",
+        "description": "实验电影创作者尚熙从首尔前往济州岛探望疏远多年的母亲，并在弟弟陪同下结识母亲的再婚丈夫及其女儿。面对陌生的家庭关系，几人的相处拘谨而微妙，生活态度、艺术追求与家庭责任上的分歧也逐渐显现。",
         "releaseDate": "2026-10-21",
-        "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-        "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-        "rating": 7.4,
+        "backdropPath": "/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
+        "posterPath": "/tTXZaN7yt1raRKKNW6ivAruVIfm.jpg",
+        "rating": 3.5,
         "mediaType": "movie",
-        "genreTitle": "爱情, 奇幻"
+        "genreTitle": "剧情"
       },
       {
         "id": 1286656,
@@ -102,9 +76,61 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "posterPath": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
-        "rating": 8.05,
+        "rating": 8.093,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
+      },
+      {
+        "id": 1457866,
+        "type": "tmdb",
+        "title": "克里夫·布斯的惊险再冒险",
+        "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "description": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
+        "releaseDate": "2026-11-24",
+        "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+        "posterPath": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
+        "rating": 7.423,
+        "mediaType": "movie",
+        "genreTitle": "喜剧, 剧情"
+      },
+      {
+        "id": 940009,
+        "type": "tmdb",
+        "title": "雷·古恩：黑暗星城",
+        "originalTitle": "Ray Gunn",
+        "description": "在充满复古未来风格的大都会里，私家侦探雷·古恩被卷入一桩案件，牵涉到外星人、谋杀，以及全方位明星维纳斯·诺娃。",
+        "releaseDate": "2026-12-02",
+        "backdropPath": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+        "posterPath": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
+        "rating": 7.875,
+        "mediaType": "movie",
+        "genreTitle": "动画, 科幻"
+      },
+      {
+        "id": 1241052,
+        "type": "tmdb",
+        "title": "迷鼠",
+        "originalTitle": "Mouse",
+        "description": "高中毕业前的夏天伊始，凯莉与明妮的亲密关系骤然破裂。失去了这位充满魅力的挚友指引，迷茫的明妮开始与凯莉的母亲建立起一段复杂而微妙的友谊。",
+        "releaseDate": "2026-11-06",
+        "backdropPath": "/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
+        "posterPath": "/iIZniQiGUyH0kJxywnKaG1fSe0s.jpg",
+        "rating": 7.2,
+        "mediaType": "movie",
+        "genreTitle": "剧情, 喜剧"
+      },
+      {
+        "id": 1509632,
+        "type": "tmdb",
+        "title": "我们不是什么",
+        "originalTitle": "我們不是什麼",
+        "description": "情人节当天，一辆双层巴士在闹市发生爆炸，前警队鉴证专家龙Sir受聘重返警队调查。两名无人认领的死者晖仔与Ike逐渐进入调查视野，随着两人过往经历浮出水面，一场悲剧背后的社会冷漠与不公也逐渐显现。改编自1998年武汉巴士爆炸案相关真实事件。",
+        "releaseDate": "2026-04-03",
+        "backdropPath": "/iJTg2lrdIOV93kDhxmM3prthiuX.jpg",
+        "posterPath": "/qFRPXe5SBXPwfHHEX0CKVZyXI18.jpg",
+        "rating": 7.2,
+        "mediaType": "movie",
+        "genreTitle": "犯罪, 剧情"
       }
     ],
     "剧集·国内": [
@@ -143,7 +169,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "posterPath": "/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
-        "rating": 8.5,
+        "rating": 8.517,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -228,6 +254,84 @@
         "genreTitle": "喜剧, 纪录"
       },
       {
+        "id": 208929,
+        "type": "tmdb",
+        "title": "蓝色星球3",
+        "originalTitle": "Blue Planet III",
+        "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
+        "releaseDate": "2026-11-01",
+        "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
+        "posterPath": "/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
+        "rating": 9.2,
+        "mediaType": "tv",
+        "genreTitle": "纪录"
+      },
+      {
+        "id": 81723,
+        "type": "tmdb",
+        "title": "镀金时代",
+        "originalTitle": "The Gilded Age",
+        "description": "伯莎·罗素改变了纽约上流社会，却也让家人付出代价。艾格尼丝·范莱茵伺机重获地位，玛丽安开辟人生新道路，佩吉则努力获得未来姻亲的认可。在这个新时代，人们必须谨慎对待自己的愿望。",
+        "releaseDate": "2026-11-01",
+        "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+        "posterPath": "/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
+        "rating": 6.3,
+        "mediaType": "tv",
+        "genreTitle": "剧情"
+      },
+      {
+        "id": 72748,
+        "type": "tmdb",
+        "title": "神探科莫兰",
+        "originalTitle": "Strike",
+        "description": "埃丁索家族委托斯特莱克与罗宾调查人道主义教会，试图揭露这个宗教组织的真面目。他们的儿子威尔已被教会洗脑，家族信托基金也遭到侵吞。",
+        "releaseDate": "2026-12-06",
+        "backdropPath": "/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+        "posterPath": "/4S3AXfoLPmP1qxryjX90e5AWPh.jpg",
+        "rating": 8.2,
+        "mediaType": "tv",
+        "genreTitle": "犯罪, 剧情"
+      },
+      {
+        "id": 107113,
+        "type": "tmdb",
+        "title": "大楼里只有谋杀",
+        "originalTitle": "Only Murders in the Building",
+        "description": "再一次将真凶绳之以法后，查尔斯、奥利弗和梅布尔迎来了迄今最难的案件：下一位受害者辛达·坎宁找上门来，把他们召去伦敦追查杀害她的凶手。这三位深受喜爱的真实罪案播客侦探，如今要在温馨推理小说的故乡摸索前行，面对一群形迹可疑、带着十足英式怪癖的新人物。但他们能否跟随那位用播客为他们开启这一切的女人的脚步，又不让自己的故事以和她相同的方式收场？",
+        "releaseDate": "2026-12-08",
+        "backdropPath": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+        "posterPath": "/sZo4XGjnbCVAnEE9KSFD0X5Go3d.jpg",
+        "rating": 9.6,
+        "mediaType": "tv",
+        "genreTitle": "喜剧, 悬疑"
+      },
+      {
+        "id": 303630,
+        "type": "tmdb",
+        "title": "库比蒂诺",
+        "originalTitle": "Cupertino",
+        "description": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
+        "releaseDate": "2026-10-08",
+        "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+        "posterPath": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
+        "rating": 5.8,
+        "mediaType": "tv",
+        "genreTitle": "剧情"
+      },
+      {
+        "id": 153312,
+        "type": "tmdb",
+        "title": "塔尔萨之王",
+        "originalTitle": "Tulsa King",
+        "description": "德怀特试图让自己的犯罪帝国合法化，却遭遇腐败政客、危险的新敌人及沉重的个人变故。为保护自己的团队与势力，他不得不重新动用昔日在纽约黑帮世界积累的手段。",
+        "releaseDate": "2026-10-16",
+        "backdropPath": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+        "posterPath": "/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
+        "rating": 8.6,
+        "mediaType": "tv",
+        "genreTitle": "犯罪, 剧情"
+      },
+      {
         "id": 293607,
         "type": "tmdb",
         "title": "百日谎言",
@@ -236,7 +340,7 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 8.911,
+        "rating": 8.9,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
       }
