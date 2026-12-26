@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-25T21:51:15.249Z",
+  "time": "2026-12-26T20:40:09.751Z",
   "data": [
     {
       "id": 1003596,
@@ -8,9 +8,9 @@
       "originalTitle": "Avengers: Doomsday",
       "description": "来自三个截然不同宇宙、深受喜爱的英雄们，被命运推向一场生死对决，并共同面对前所未见、足以威胁万物存亡的终极危机。漫威电影宇宙的多重宇宙传奇将由此翻开全新篇章。",
       "releaseDate": "2026-12-16",
-      "backdropPath": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdropPath": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
       "posterPath": "/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-      "rating": 6.6,
+      "rating": 6.576,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
     },
@@ -28,6 +28,19 @@
       "genreTitle": "历史, 爱情"
     },
     {
+      "id": 1165369,
+      "type": "tmdb",
+      "title": "戴高乐之战：我写下你的名字",
+      "originalTitle": "La Bataille de Gaulle : J'écris ton nom",
+      "description": "1943年，戴高乐在伦敦面临盟军的不信任，尤其是罗斯福试图以吉罗将军取代他。在这场外交较量中，他得到让·穆兰和勒克莱尔将军的支持。传记片《戴高乐之战》两部曲第二部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
+      "releaseDate": "2026-06-26",
+      "backdropPath": "/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
+      "posterPath": "/k1qRZx7kEACuhMT5hCQFdpeVsnB.jpg",
+      "rating": 7.899,
+      "mediaType": "movie",
+      "genreTitle": "历史, 剧情"
+    },
+    {
       "id": 1400940,
       "type": "tmdb",
       "title": "泥面人",
@@ -36,9 +49,22 @@
       "releaseDate": "2026-10-19",
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-      "rating": 7.715,
+      "rating": 7.723,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
+    },
+    {
+      "id": 1165366,
+      "type": "tmdb",
+      "title": "戴高乐之战：淬炼时代",
+      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
+      "description": "1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。传记片《戴高乐之战》两部曲第一部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
+      "releaseDate": "2026-06-03",
+      "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+      "posterPath": "/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
+      "rating": 7.787,
+      "mediaType": "movie",
+      "genreTitle": "历史, 剧情"
     },
     {
       "id": 1299329,
@@ -54,19 +80,6 @@
       "genreTitle": "剧情, 犯罪"
     },
     {
-      "id": 1165366,
-      "type": "tmdb",
-      "title": "戴高乐之战：淬炼时代",
-      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
-      "description": "1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。传记片《戴高乐之战》两部曲第一部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
-      "releaseDate": "2026-06-03",
-      "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-      "posterPath": "/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
-      "rating": 7.8,
-      "mediaType": "movie",
-      "genreTitle": "历史, 剧情"
-    },
-    {
       "id": 748681,
       "type": "tmdb",
       "title": "沧海琴声",
@@ -78,19 +91,6 @@
       "rating": 7,
       "mediaType": "movie",
       "genreTitle": "动画, 历史"
-    },
-    {
-      "id": 1195803,
-      "type": "tmdb",
-      "title": "编个丈夫",
-      "originalTitle": "Wicker",
-      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
-      "releaseDate": "2026-10-21",
-      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "rating": 7.385,
-      "mediaType": "movie",
-      "genreTitle": "爱情, 奇幻"
     },
     {
       "id": 1839745,
@@ -106,82 +106,17 @@
       "genreTitle": "动画, 奇幻"
     },
     {
-      "id": 1165369,
+      "id": 1195803,
       "type": "tmdb",
-      "title": "戴高乐之战：我写下你的名字",
-      "originalTitle": "La Bataille de Gaulle : J'écris ton nom",
-      "description": "1943年，戴高乐在伦敦面临盟军的不信任，尤其是罗斯福试图以吉罗将军取代他。在这场外交较量中，他得到让·穆兰和勒克莱尔将军的支持。传记片《戴高乐之战》两部曲第二部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
-      "releaseDate": "2026-06-26",
-      "backdropPath": "/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
-      "posterPath": "/k1qRZx7kEACuhMT5hCQFdpeVsnB.jpg",
-      "rating": 7.896,
+      "title": "编个丈夫",
+      "originalTitle": "Wicker",
+      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
+      "releaseDate": "2026-10-21",
+      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
+      "rating": 7.4,
       "mediaType": "movie",
-      "genreTitle": "历史, 剧情"
-    },
-    {
-      "id": 1810158,
-      "type": "tmdb",
-      "title": "心迷宫之三重罪",
-      "originalTitle": "心迷宫之三重罪",
-      "description": "一具烧焦的无名尸体被发现，引发邻里间的猜疑。大家都在怀疑小肖杀人，虎子的家人企图认尸躲避恶霸追债，琴儿则借尸体摆脱已无感情的丈夫，此时，又有一场意外发生………随着警方调查，真相逐渐浮现。",
-      "releaseDate": "2026-11-07",
-      "backdropPath": "/fsimBUWxaYj8tK8d1fhp07ofXGh.jpg",
-      "posterPath": "/5vNMp5gmeLMjppyVbr6RsaHSiBb.jpg",
-      "rating": 5,
-      "mediaType": "movie",
-      "genreTitle": "犯罪"
-    },
-    {
-      "id": 1603262,
-      "type": "tmdb",
-      "title": "珠穆朗玛：云中彼岸",
-      "originalTitle": "Everest: The Other Side",
-      "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
-      "releaseDate": "2026-10-29",
-      "backdropPath": "/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
-      "posterPath": "/vhVhroBSRezWdtL56lMNnRypC2h.jpg",
-      "rating": 6.3,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
-      "id": 1300968,
-      "type": "tmdb",
-      "title": "饥饿游戏：收获日出",
-      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-      "description": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对国会区的统治。改编自苏珊·柯林斯的同名小说。",
-      "releaseDate": "2026-11-18",
-      "backdropPath": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "posterPath": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-      "rating": 7.583,
-      "mediaType": "movie",
-      "genreTitle": "科幻, 动作"
-    },
-    {
-      "id": 1368337,
-      "type": "tmdb",
-      "title": "奥德赛",
-      "originalTitle": "The Odyssey",
-      "description": "特洛伊战争结束后，伊萨卡国王奥德修斯率领部下踏上漫长的归乡之旅。一路上，他们历经重重磨难与恐怖威胁，奥德修斯也因自己的抉择而陷入挣扎，开始怀疑自己是否还能、又是否应该回到妻子和儿子身边。改编自古希腊诗人荷马的同名史诗。",
-      "releaseDate": "2026-07-15",
-      "backdropPath": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-      "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
-      "rating": 8.044,
-      "mediaType": "movie",
-      "genreTitle": "冒险, 动作"
-    },
-    {
-      "id": 1841905,
-      "type": "tmdb",
-      "title": "像风一样自由",
-      "originalTitle": "像风一样自由",
-      "description": "女主角伊娜(屈菁菁饰)和未婚夫古兵(范逸臣饰)历经7年的爱情长跑后，终于决定走入婚姻的殿堂。然而在婚礼前夕，伊娜却打包行装只身奔赴古老的村落……",
-      "releaseDate": "2026-11-27",
-      "backdropPath": "/lEyluO4WrXLnlhJt4E4vDU7C96F.jpg",
-      "posterPath": "/1cuvc6ovOqBrEm6Nxtvu9doY7tK.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "爱情"
+      "genreTitle": "爱情, 奇幻"
     },
     {
       "id": 1666330,
@@ -197,6 +132,19 @@
       "genreTitle": "剧情, 历史"
     },
     {
+      "id": 1300968,
+      "type": "tmdb",
+      "title": "饥饿游戏：收获日出",
+      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+      "description": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对国会区的统治。改编自苏珊·柯林斯的同名小说。",
+      "releaseDate": "2026-11-18",
+      "backdropPath": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "posterPath": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
+      "rating": 7.6,
+      "mediaType": "movie",
+      "genreTitle": "科幻, 动作"
+    },
+    {
       "id": 1538497,
       "type": "tmdb",
       "title": "魔法秘境",
@@ -208,6 +156,32 @@
       "rating": 6.5,
       "mediaType": "movie",
       "genreTitle": "动画, 冒险"
+    },
+    {
+      "id": 1603262,
+      "type": "tmdb",
+      "title": "珠穆朗玛：云中彼岸",
+      "originalTitle": "Everest: The Other Side",
+      "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
+      "releaseDate": "2026-10-29",
+      "backdropPath": "/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
+      "posterPath": "/vhVhroBSRezWdtL56lMNnRypC2h.jpg",
+      "rating": 6.3,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
+    },
+    {
+      "id": 1368337,
+      "type": "tmdb",
+      "title": "奥德赛",
+      "originalTitle": "The Odyssey",
+      "description": "特洛伊战争结束后，伊萨卡国王奥德修斯率领部下踏上漫长的归乡之旅。一路上，他们历经重重磨难与恐怖威胁，奥德修斯也因自己的抉择而陷入挣扎，开始怀疑自己是否还能、又是否应该回到妻子和儿子身边。改编自古希腊诗人荷马的同名史诗。",
+      "releaseDate": "2026-07-15",
+      "backdropPath": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+      "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
+      "rating": 8.044,
+      "mediaType": "movie",
+      "genreTitle": "冒险, 动作"
     },
     {
       "id": 1609560,
@@ -236,6 +210,32 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
+      "id": 969681,
+      "type": "tmdb",
+      "title": "蜘蛛侠：崭新之日",
+      "originalTitle": "Spider-Man: Brand New Day",
+      "description": "彼得·帕克以蜘蛛侠的身份全职打击犯罪，但在一个无人记得他的世界里，看着昔日好友各自开启新生活的压力，正引发他无法掌控的变化。而这场蜕变，或许也是阻止威胁城市及他所爱之人的强大隐形反派的唯一希望。改编自漫威漫画旗下角色蜘蛛侠及相关漫画。",
+      "releaseDate": "2026-07-29",
+      "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "posterPath": "/9zFVOpQ0QSg0pOHQdFtNj7NDamp.jpg",
+      "rating": 8.4,
+      "mediaType": "movie",
+      "genreTitle": "科幻, 动作"
+    },
+    {
+      "id": 1546991,
+      "type": "tmdb",
+      "title": "请不走的门神",
+      "originalTitle": "请不走的门神",
+      "description": "年关将至，债主武争良为追回一笔赛鸽生意的借款，上门讨债，然而对方早已潜逃，只留下还在上小学的姐弟李银秀、李金龙在家。武争良整日围堵在姐弟家中，逼迫二人交代其父亲的下落，不料姐弟俩反给他造成一系列啼笑皆非的麻烦，债主变成了“保姆”。除夕夜，姐弟俩父亲偷偷归家，在矛盾彻底爆发之际，武争良却做出了一个出人意料选择。",
+      "releaseDate": "2026-12-05",
+      "backdropPath": "/t2tUThq8UdQ7uQvHbS6F8I8QR9d.jpg",
+      "posterPath": "/44oNqC16lky6IU4DJyXTML6RV2O.jpg",
+      "rating": 8,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
+    },
+    {
       "id": 1376400,
       "type": "tmdb",
       "title": "蛛楼",
@@ -244,7 +244,7 @@
       "releaseDate": "2026-09-24",
       "backdropPath": "/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "posterPath": "/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
-      "rating": 5.9,
+      "rating": 5.913,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
@@ -257,7 +257,7 @@
       "releaseDate": "2026-09-16",
       "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
       "posterPath": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
-      "rating": 7.498,
+      "rating": 7.497,
       "mediaType": "movie",
       "genreTitle": "恐怖, 科幻"
     },
@@ -271,19 +271,6 @@
       "backdropPath": "/8Df4qiXil8zof4HHeZhZdHV8oNh.jpg",
       "posterPath": "/5YS2Mz7FkAFIbvecSfRV1Y8gASh.jpg",
       "rating": 5,
-      "mediaType": "movie",
-      "genreTitle": "剧情"
-    },
-    {
-      "id": 1546991,
-      "type": "tmdb",
-      "title": "请不走的门神",
-      "originalTitle": "请不走的门神",
-      "description": "年关将至，债主武争良为追回一笔赛鸽生意的借款，上门讨债，然而对方早已潜逃，只留下还在上小学的姐弟李银秀、李金龙在家。武争良整日围堵在姐弟家中，逼迫二人交代其父亲的下落，不料姐弟俩反给他造成一系列啼笑皆非的麻烦，债主变成了“保姆”。除夕夜，姐弟俩父亲偷偷归家，在矛盾彻底爆发之际，武争良却做出了一个出人意料选择。",
-      "releaseDate": "2026-12-05",
-      "backdropPath": "/t2tUThq8UdQ7uQvHbS6F8I8QR9d.jpg",
-      "posterPath": "/44oNqC16lky6IU4DJyXTML6RV2O.jpg",
-      "rating": 8,
       "mediaType": "movie",
       "genreTitle": "剧情"
     },
@@ -314,19 +301,6 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
-      "id": 1863399,
-      "type": "tmdb",
-      "title": "倒“忌”时",
-      "originalTitle": "倒“忌”时",
-      "description": "影片讲述了方晴（詹媛源 饰）陷入了一个恐怖的轮回迷局，凌晨一过十二点就是她的男友肖军（王晨阳 饰）的忌日，必死无疑。在这恐怖的一天当中，尸变、车祸、谋杀反复不断上演，带血的乌鸦预示背后藏着一股神秘力量。层层反转直至让你后背发凉，不到最后一刻，永远猜不到真相是什么！",
-      "releaseDate": "2026-12-18",
-      "backdropPath": "/5xdAB8SJAU3lJWCW7sUcmb2druB.jpg",
-      "posterPath": "/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "悬疑, 惊悚"
-    },
-    {
       "id": 1439171,
       "type": "tmdb",
       "title": "神探之痕迹",
@@ -340,6 +314,32 @@
       "genreTitle": "犯罪, 剧情"
     },
     {
+      "id": 693134,
+      "type": "tmdb",
+      "title": "沙丘2",
+      "originalTitle": "Dune: Part Two",
+      "description": "保罗·厄崔迪与契妮及弗雷曼人结盟，踏上向摧毁其家族的阴谋者复仇之路。面对挚爱与已知宇宙命运之间的抉择，他必须努力阻止自己预见的可怕未来。改编自弗兰克·赫伯特的科幻小说《沙丘》。",
+      "releaseDate": "2024-02-27",
+      "backdropPath": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "posterPath": "/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
+      "rating": 8.145,
+      "mediaType": "movie",
+      "genreTitle": "科幻, 冒险"
+    },
+    {
+      "id": 1863399,
+      "type": "tmdb",
+      "title": "倒“忌”时",
+      "originalTitle": "倒“忌”时",
+      "description": "影片讲述了方晴（詹媛源 饰）陷入了一个恐怖的轮回迷局，凌晨一过十二点就是她的男友肖军（王晨阳 饰）的忌日，必死无疑。在这恐怖的一天当中，尸变、车祸、谋杀反复不断上演，带血的乌鸦预示背后藏着一股神秘力量。层层反转直至让你后背发凉，不到最后一刻，永远猜不到真相是什么！",
+      "releaseDate": "2026-12-18",
+      "backdropPath": "/5xdAB8SJAU3lJWCW7sUcmb2druB.jpg",
+      "posterPath": "/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "悬疑, 惊悚"
+    },
+    {
       "id": 1117898,
       "type": "tmdb",
       "title": "戴帽子的猫",
@@ -348,7 +348,7 @@
       "releaseDate": "2026-10-31",
       "backdropPath": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "posterPath": "/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-      "rating": 7.062,
+      "rating": 7,
       "mediaType": "movie",
       "genreTitle": "动画, 奇幻"
     },
@@ -361,22 +361,9 @@
       "releaseDate": "2024-10-10",
       "backdropPath": "/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
       "posterPath": "/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
-      "rating": 7.211,
+      "rating": 7.21,
       "mediaType": "movie",
       "genreTitle": "爱情, 剧情"
-    },
-    {
-      "id": 1650345,
-      "type": "tmdb",
-      "title": "指尖谋杀",
-      "originalTitle": "指尖谋杀",
-      "description": "一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
-      "releaseDate": "2026-11-28",
-      "backdropPath": "/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
-      "posterPath": "/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
-      "rating": 6,
-      "mediaType": "movie",
-      "genreTitle": "剧情"
     },
     {
       "id": 1335881,
@@ -392,6 +379,19 @@
       "genreTitle": "爱情"
     },
     {
+      "id": 1650345,
+      "type": "tmdb",
+      "title": "指尖谋杀",
+      "originalTitle": "指尖谋杀",
+      "description": "一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
+      "releaseDate": "2026-11-28",
+      "backdropPath": "/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
+      "posterPath": "/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
+      "rating": 6,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
+    },
+    {
       "id": 1843354,
       "type": "tmdb",
       "title": "灰耳朵也是勇士",
@@ -403,6 +403,19 @@
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "历史, 动画"
+    },
+    {
+      "id": 1325871,
+      "type": "tmdb",
+      "title": "爷爷奶奶那些事",
+      "originalTitle": "爷爷奶奶那些事",
+      "description": "奶奶邓桂英和爷爷杨乔元在80岁时选择了离婚，结束了六十年的包办婚姻。这一举动在当地引起了不小的轰动。杨乔元，一个人住在肮脏破旧的平房里，与周围的人格格不入。而在慢慢衰退的记忆中，邓桂英依旧清楚地记得年轻时爱慕的店员。孙女杨骊珠为了了解爷爷奶奶离婚背后的故事，拿起相机，走进了他们的生活。",
+      "releaseDate": "2026-11-10",
+      "backdropPath": "/82aWdi9FB11HbAvaYfG59vbVALg.jpg",
+      "posterPath": "/dMKb608XAUAo6xxej0Rf3ljEgTa.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
     },
     {
       "id": 10376,
@@ -418,17 +431,17 @@
       "genreTitle": "剧情, 音乐"
     },
     {
-      "id": 1801350,
+      "id": 1502116,
       "type": "tmdb",
-      "title": "我的身后是祖国",
-      "originalTitle": "我的身后是祖国",
-      "description": "以抗美援朝战争进程为时间线，围绕“我的身后是祖国”这一主题，采用“凝练字幕+口述”的视听表现形式，从不同的维度，去抓取、剖析和共情中华英雄儿女在抗美援朝战争中的动人瞬间，真实生动地呈现了在“祖国”二字的凝聚下，中华优秀儿女同心同德，赢取抗美援朝战争伟大胜利的波澜壮阔的历史。",
-      "releaseDate": "2026-10-25",
-      "backdropPath": "/6LFqa8GpBJMVeef46vCiZrIEdqr.jpg",
-      "posterPath": "/bCwvBdlCCJNGUC2V6m1Uq8Bf2hi.jpg",
-      "rating": 10,
+      "title": "二十四味",
+      "originalTitle": "二十四味",
+      "description": "出国多年后回到故土的四月（袁澧林 饰），发现早已离异的父母重拾旧好，年少时她以极端自虐的方式挽留出轨父亲（钟镇涛 饰）的记忆再度浮现。凉茶铺正面临拆迁，四月要带巧珍（张艾嘉 饰）出国生活，巧珍却希望继续经营凉茶铺。重回家庭的落魄永堂默默为巧珍筹措重开凉茶铺的资金，拼尽全力却误中骗局。一团乱麻时，四月又遇野蛮生长、同父异母的妹妹小景。她将过去逃避的生活、时间以及自省一点点拾起。",
+      "releaseDate": "2026-11-27",
+      "backdropPath": "/8MXsxnInZbTPaLqkXG9rguXxyw4.jpg",
+      "posterPath": "/3BDxKSy6UFx7DZf8HVzVlKR5Xah.jpg",
+      "rating": 0,
       "mediaType": "movie",
-      "genreTitle": "纪录"
+      "genreTitle": "剧情, 家庭"
     },
     {
       "id": 245891,
@@ -457,6 +470,19 @@
       "genreTitle": "动作, 喜剧"
     },
     {
+      "id": 414419,
+      "type": "tmdb",
+      "title": "杀死比尔：血色全传",
+      "originalTitle": "Kill Bill: The Whole Bloody Affair",
+      "description": "昆汀·塔伦蒂诺的本片将第一卷与第二卷合二为一，呈现出一部未分级的完整史诗一一完全以导演原本意图呈现，并包含一段前所未见的新动画片段。新娘（乌玛·瑟曼 Uma Thurman 饰）曾是暗杀组织中的一名成员，也是组织首脑比尔（大卫·卡拉丁 David Carradine 饰）的情人，金盆洗手后的她结识了一个单纯的小伙子并准备忘掉过去与之结婚。没想到，婚礼当天比尔突然出现，并带领手下大开杀戒，霎时间，圣洁的教堂变成人间地狱。新娘头部中弹昏迷4年，醒来后脑中首先想起的便是昏迷前的几张残酷的面孔，他们是曾经的同僚和爱人，是如今的敌人。满腔怒火的新娘要一一找到这些人，开启血色复仇……",
+      "releaseDate": "2011-03-27",
+      "backdropPath": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
+      "posterPath": "/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
+      "rating": 8.117,
+      "mediaType": "movie",
+      "genreTitle": "动作, 犯罪"
+    },
+    {
       "id": 620249,
       "type": "tmdb",
       "title": "罗小黑战记",
@@ -470,17 +496,30 @@
       "genreTitle": "动画, 奇幻"
     },
     {
-      "id": 414419,
+      "id": 1856668,
       "type": "tmdb",
-      "title": "杀死比尔：血色全传",
-      "originalTitle": "Kill Bill: The Whole Bloody Affair",
-      "description": "昆汀·塔伦蒂诺的本片将第一卷与第二卷合二为一，呈现出一部未分级的完整史诗一一完全以导演原本意图呈现，并包含一段前所未见的新动画片段。新娘（乌玛·瑟曼 Uma Thurman 饰）曾是暗杀组织中的一名成员，也是组织首脑比尔（大卫·卡拉丁 David Carradine 饰）的情人，金盆洗手后的她结识了一个单纯的小伙子并准备忘掉过去与之结婚。没想到，婚礼当天比尔突然出现，并带领手下大开杀戒，霎时间，圣洁的教堂变成人间地狱。新娘头部中弹昏迷4年，醒来后脑中首先想起的便是昏迷前的几张残酷的面孔，他们是曾经的同僚和爱人，是如今的敌人。满腔怒火的新娘要一一找到这些人，开启血色复仇……",
-      "releaseDate": "2011-03-27",
-      "backdropPath": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
-      "posterPath": "/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
-      "rating": 8.1,
+      "title": "园长妈妈",
+      "originalTitle": "园长妈妈",
+      "description": "电影将目光聚焦困境儿童，从“孤儿与事实无人抚养儿童”这一特殊、脆弱群体的养育问题，纪实呈现了湘西州慈爱园如何从生活照料、教育保障、心理辅导、素质拓展、就业帮扶等多方位铺就并托举这一特殊群体的成人成才之路",
+      "releaseDate": "2026-12-12",
+      "backdropPath": null,
+      "posterPath": "/6pNq85EPnReQq00GCGQ7BJs4Liu.jpg",
+      "rating": 0,
       "mediaType": "movie",
-      "genreTitle": "动作, 犯罪"
+      "genreTitle": "纪录"
+    },
+    {
+      "id": 1801350,
+      "type": "tmdb",
+      "title": "我的身后是祖国",
+      "originalTitle": "我的身后是祖国",
+      "description": "以抗美援朝战争进程为时间线，围绕“我的身后是祖国”这一主题，采用“凝练字幕+口述”的视听表现形式，从不同的维度，去抓取、剖析和共情中华英雄儿女在抗美援朝战争中的动人瞬间，真实生动地呈现了在“祖国”二字的凝聚下，中华优秀儿女同心同德，赢取抗美援朝战争伟大胜利的波澜壮阔的历史。",
+      "releaseDate": "2026-10-25",
+      "backdropPath": "/6LFqa8GpBJMVeef46vCiZrIEdqr.jpg",
+      "posterPath": "/bCwvBdlCCJNGUC2V6m1Uq8Bf2hi.jpg",
+      "rating": 10,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
     },
     {
       "id": 451995,
@@ -492,19 +531,6 @@
       "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
       "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
       "rating": 7.6,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
-      "id": 1325871,
-      "type": "tmdb",
-      "title": "爷爷奶奶那些事",
-      "originalTitle": "爷爷奶奶那些事",
-      "description": "奶奶邓桂英和爷爷杨乔元在80岁时选择了离婚，结束了六十年的包办婚姻。这一举动在当地引起了不小的轰动。杨乔元，一个人住在肮脏破旧的平房里，与周围的人格格不入。而在慢慢衰退的记忆中，邓桂英依旧清楚地记得年轻时爱慕的店员。孙女杨骊珠为了了解爷爷奶奶离婚背后的故事，拿起相机，走进了他们的生活。",
-      "releaseDate": "2026-11-10",
-      "backdropPath": "/82aWdi9FB11HbAvaYfG59vbVALg.jpg",
-      "posterPath": "/dMKb608XAUAo6xxej0Rf3ljEgTa.jpg",
-      "rating": 0,
       "mediaType": "movie",
       "genreTitle": "纪录"
     },
@@ -535,6 +561,32 @@
       "genreTitle": "剧情, 喜剧"
     },
     {
+      "id": 1529692,
+      "type": "tmdb",
+      "title": "夫妻一场",
+      "originalTitle": "夫妻一场",
+      "description": "相识于原博的还俗派对时，李欣冉还是位身患抑郁症的女演员。处于人生低谷的俩人一见钟情，他们迅速走到一起，迎来第一个孩子。带着几百万积蓄，他们憧憬着理想生活，却因挥霍和缺乏理财经验，陷入了经济危机。为扭转困境，原博计划在安吉山中创办手碟乐器工厂。青山绿水似乎是他们梦想中的乌托邦。然而，随着第二个孩子的降生，事业夭折，合伙人离开，债务缠身。日常琐碎与经济压力逐渐蚕食了曾经炙热的感情。在深山中，他们爱到一无所有，只剩彼此。",
+      "releaseDate": "2026-11-13",
+      "backdropPath": "/xDNGfVnpeigQM91xERsclvGXoQ2.jpg",
+      "posterPath": "/lvyMA8zaj6jaFQHL1XzSUqQ2k2N.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
+    },
+    {
+      "id": 925725,
+      "type": "tmdb",
+      "title": "霹雳英雄：素还真",
+      "originalTitle": "素還真",
+      "description": "少年素还真身怀绝艺，初入江湖原想见识广大世界，却因为新结识的好友卷入了险恶的夺权纷争，就连他的老师都因他遭难。",
+      "releaseDate": "2022-01-28",
+      "backdropPath": "/hzbuABQM6uU4yFKkZziMRw7wT0s.jpg",
+      "posterPath": "/l91IYx9ZbZr72rikfKmDTPee2Im.jpg",
+      "rating": 6.2,
+      "mediaType": "movie",
+      "genreTitle": "动画, 奇幻"
+    },
+    {
       "id": 839803,
       "type": "tmdb",
       "title": "雄狮少年",
@@ -546,32 +598,6 @@
       "rating": 7.2,
       "mediaType": "movie",
       "genreTitle": "动画, 喜剧"
-    },
-    {
-      "id": 1503023,
-      "type": "tmdb",
-      "title": "重生2",
-      "originalTitle": "重生2",
-      "description": "孩子遭人迫害的母亲希拉，与妹妹有相同遭遇的哥哥苏诚，联手查明孩子受害的真相。两人以命相搏为孩子伸张正义，也将罪恶与阴谋的冰山一点点拽出。身负痛苦的他们在这趟复仇之旅中慢慢获得重生....",
-      "releaseDate": "2026-10-03",
-      "backdropPath": null,
-      "posterPath": "/b64Qih8RALtpxQcuFnsJOOSoIBT.jpg",
-      "rating": 5.3,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 动作"
-    },
-    {
-      "id": 1856668,
-      "type": "tmdb",
-      "title": "园长妈妈",
-      "originalTitle": "园长妈妈",
-      "description": "电影将目光聚焦困境儿童，从“孤儿与事实无人抚养儿童”这一特殊、脆弱群体的养育问题，纪实呈现了湘西州慈爱园如何从生活照料、教育保障、心理辅导、素质拓展、就业帮扶等多方位铺就并托举这一特殊群体的成人成才之路",
-      "releaseDate": "2026-12-12",
-      "backdropPath": null,
-      "posterPath": "/6pNq85EPnReQq00GCGQ7BJs4Liu.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
     },
     {
       "id": 1477104,
@@ -587,17 +613,17 @@
       "genreTitle": "动画, 科幻"
     },
     {
-      "id": 1529692,
+      "id": 1503023,
       "type": "tmdb",
-      "title": "夫妻一场",
-      "originalTitle": "夫妻一场",
-      "description": "相识于原博的还俗派对时，李欣冉还是位身患抑郁症的女演员。处于人生低谷的俩人一见钟情，他们迅速走到一起，迎来第一个孩子。带着几百万积蓄，他们憧憬着理想生活，却因挥霍和缺乏理财经验，陷入了经济危机。为扭转困境，原博计划在安吉山中创办手碟乐器工厂。青山绿水似乎是他们梦想中的乌托邦。然而，随着第二个孩子的降生，事业夭折，合伙人离开，债务缠身。日常琐碎与经济压力逐渐蚕食了曾经炙热的感情。在深山中，他们爱到一无所有，只剩彼此。",
-      "releaseDate": "2026-11-13",
-      "backdropPath": "/xDNGfVnpeigQM91xERsclvGXoQ2.jpg",
-      "posterPath": "/lvyMA8zaj6jaFQHL1XzSUqQ2k2N.jpg",
-      "rating": 0,
+      "title": "重生2",
+      "originalTitle": "重生2",
+      "description": "孩子遭人迫害的母亲希拉，与妹妹有相同遭遇的哥哥苏诚，联手查明孩子受害的真相。两人以命相搏为孩子伸张正义，也将罪恶与阴谋的冰山一点点拽出。身负痛苦的他们在这趟复仇之旅中慢慢获得重生....",
+      "releaseDate": "2026-10-03",
+      "backdropPath": null,
+      "posterPath": "/b64Qih8RALtpxQcuFnsJOOSoIBT.jpg",
+      "rating": 5.3,
       "mediaType": "movie",
-      "genreTitle": "纪录"
+      "genreTitle": "剧情, 动作"
     },
     {
       "id": 1811142,
@@ -611,19 +637,6 @@
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "剧情"
-    },
-    {
-      "id": 925725,
-      "type": "tmdb",
-      "title": "霹雳英雄：素还真",
-      "originalTitle": "素還真",
-      "description": "少年素还真身怀绝艺，初入江湖原想见识广大世界，却因为新结识的好友卷入了险恶的夺权纷争，就连他的老师都因他遭难。",
-      "releaseDate": "2022-01-28",
-      "backdropPath": "/hzbuABQM6uU4yFKkZziMRw7wT0s.jpg",
-      "posterPath": "/l91IYx9ZbZr72rikfKmDTPee2Im.jpg",
-      "rating": 6.2,
-      "mediaType": "movie",
-      "genreTitle": "动画, 奇幻"
     },
     {
       "id": 176631,
@@ -700,19 +713,6 @@
       "backdropPath": "/gQH5619meJqBjpTjP5oGoWf4yFj.jpg",
       "posterPath": "/afV7qZCZADQJe10JeUjBcpYvkCZ.jpg",
       "rating": 8.7,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
-      "id": 1147747,
-      "type": "tmdb",
-      "title": "蓝鲸：庞然大物归来",
-      "originalTitle": "Blue Whales: Return of the Giants",
-      "description": "",
-      "releaseDate": "2023-05-25",
-      "backdropPath": "/stXyO1gITPss9E3cMguPq3n4C1l.jpg",
-      "posterPath": "/oagzjjrwlTQbMWO2Ayi6SI0LeZV.jpg",
-      "rating": 6.333,
       "mediaType": "movie",
       "genreTitle": "纪录"
     },
