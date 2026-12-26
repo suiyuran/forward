@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-25T23:35:59.737Z",
+  "time": "2026-12-26T23:10:29.754Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-12-11",
         "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
         "posterPath": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
-        "rating": 7.819,
+        "rating": 7.803,
         "mediaType": "movie",
         "genreTitle": "悬疑, 惊悚"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-11-05",
         "backdropPath": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
         "posterPath": "/1MLxagPVcCTdHfMP4FiqmnyLnIi.jpg",
-        "rating": 7.4,
+        "rating": 7.413,
         "mediaType": "movie",
         "genreTitle": "动作, 冒险"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "posterPath": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
-        "rating": 8.093,
+        "rating": 8.098,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -89,7 +89,7 @@
         "releaseDate": "2026-11-24",
         "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
         "posterPath": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
-        "rating": 7.423,
+        "rating": 7.4,
         "mediaType": "movie",
         "genreTitle": "喜剧, 剧情"
       },
@@ -102,7 +102,7 @@
         "releaseDate": "2026-12-02",
         "backdropPath": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
         "posterPath": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
-        "rating": 7.875,
+        "rating": 7.88,
         "mediaType": "movie",
         "genreTitle": "动画, 科幻"
       },
@@ -236,7 +236,7 @@
         "releaseDate": "2026-12-11",
         "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
         "posterPath": "/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
-        "rating": 7.8,
+        "rating": 7.923,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
