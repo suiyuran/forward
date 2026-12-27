@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-26T20:40:09.751Z",
+  "time": "2026-12-27T21:16:52.323Z",
   "data": [
     {
       "id": 1003596,
@@ -10,7 +10,7 @@
       "releaseDate": "2026-12-16",
       "backdropPath": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
       "posterPath": "/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-      "rating": 6.576,
+      "rating": 6.559,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
     },
@@ -36,7 +36,7 @@
       "releaseDate": "2026-06-26",
       "backdropPath": "/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
       "posterPath": "/k1qRZx7kEACuhMT5hCQFdpeVsnB.jpg",
-      "rating": 7.899,
+      "rating": 7.89,
       "mediaType": "movie",
       "genreTitle": "历史, 剧情"
     },
@@ -49,7 +49,7 @@
       "releaseDate": "2026-10-19",
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-      "rating": 7.723,
+      "rating": 7.727,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
@@ -62,7 +62,7 @@
       "releaseDate": "2026-06-03",
       "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "posterPath": "/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
-      "rating": 7.787,
+      "rating": 7.773,
       "mediaType": "movie",
       "genreTitle": "历史, 剧情"
     },
@@ -75,7 +75,7 @@
       "releaseDate": "2026-11-19",
       "backdropPath": "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
       "posterPath": "/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
-      "rating": 8.6,
+      "rating": 8.525,
       "mediaType": "movie",
       "genreTitle": "剧情, 犯罪"
     },
@@ -114,7 +114,7 @@
       "releaseDate": "2026-10-21",
       "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "rating": 7.4,
+      "rating": 7.396,
       "mediaType": "movie",
       "genreTitle": "爱情, 奇幻"
     },
@@ -132,17 +132,17 @@
       "genreTitle": "剧情, 历史"
     },
     {
-      "id": 1300968,
+      "id": 1609560,
       "type": "tmdb",
-      "title": "饥饿游戏：收获日出",
-      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-      "description": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对国会区的统治。改编自苏珊·柯林斯的同名小说。",
-      "releaseDate": "2026-11-18",
-      "backdropPath": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "posterPath": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-      "rating": 7.6,
+      "title": "偷偷藏不住",
+      "originalTitle": "偷偷藏不住",
+      "description": "暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处中因她身上的光芒而心动。曾经悄无声息的喜欢，终于变成了彼此心照不宣的悸动……",
+      "releaseDate": "2026-12-12",
+      "backdropPath": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
+      "posterPath": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
+      "rating": 6,
       "mediaType": "movie",
-      "genreTitle": "科幻, 动作"
+      "genreTitle": "剧情, 爱情"
     },
     {
       "id": 1538497,
@@ -153,9 +153,48 @@
       "releaseDate": "2026-11-25",
       "backdropPath": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "posterPath": "/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
-      "rating": 6.5,
+      "rating": 6.496,
       "mediaType": "movie",
       "genreTitle": "动画, 冒险"
+    },
+    {
+      "id": 1300968,
+      "type": "tmdb",
+      "title": "饥饿游戏：收获日出",
+      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+      "description": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对国会区的统治。改编自苏珊·柯林斯的同名小说。",
+      "releaseDate": "2026-11-18",
+      "backdropPath": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "posterPath": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
+      "rating": 7.594,
+      "mediaType": "movie",
+      "genreTitle": "科幻, 动作"
+    },
+    {
+      "id": 1368337,
+      "type": "tmdb",
+      "title": "奥德赛",
+      "originalTitle": "The Odyssey",
+      "description": "特洛伊战争结束后，伊萨卡国王奥德修斯率领部下踏上漫长的归乡之旅。一路上，他们历经重重磨难与恐怖威胁，奥德修斯也因自己的抉择而陷入挣扎，开始怀疑自己是否还能、又是否应该回到妻子和儿子身边。改编自古希腊诗人荷马的同名史诗。",
+      "releaseDate": "2026-07-15",
+      "backdropPath": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+      "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
+      "rating": 8,
+      "mediaType": "movie",
+      "genreTitle": "冒险, 动作"
+    },
+    {
+      "id": 1810158,
+      "type": "tmdb",
+      "title": "心迷宫之三重罪",
+      "originalTitle": "心迷宫之三重罪",
+      "description": "一具烧焦的无名尸体被发现，引发邻里间的猜疑。大家都在怀疑小肖杀人，虎子的家人企图认尸躲避恶霸追债，琴儿则借尸体摆脱已无感情的丈夫，此时，又有一场意外发生………随着警方调查，真相逐渐浮现。",
+      "releaseDate": "2026-11-07",
+      "backdropPath": "/fsimBUWxaYj8tK8d1fhp07ofXGh.jpg",
+      "posterPath": "/5vNMp5gmeLMjppyVbr6RsaHSiBb.jpg",
+      "rating": 5,
+      "mediaType": "movie",
+      "genreTitle": "犯罪"
     },
     {
       "id": 1603262,
@@ -169,32 +208,6 @@
       "rating": 6.3,
       "mediaType": "movie",
       "genreTitle": "纪录"
-    },
-    {
-      "id": 1368337,
-      "type": "tmdb",
-      "title": "奥德赛",
-      "originalTitle": "The Odyssey",
-      "description": "特洛伊战争结束后，伊萨卡国王奥德修斯率领部下踏上漫长的归乡之旅。一路上，他们历经重重磨难与恐怖威胁，奥德修斯也因自己的抉择而陷入挣扎，开始怀疑自己是否还能、又是否应该回到妻子和儿子身边。改编自古希腊诗人荷马的同名史诗。",
-      "releaseDate": "2026-07-15",
-      "backdropPath": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-      "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
-      "rating": 8.044,
-      "mediaType": "movie",
-      "genreTitle": "冒险, 动作"
-    },
-    {
-      "id": 1609560,
-      "type": "tmdb",
-      "title": "偷偷藏不住",
-      "originalTitle": "偷偷藏不住",
-      "description": "暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处中因她身上的光芒而心动。曾经悄无声息的喜欢，终于变成了彼此心照不宣的悸动……",
-      "releaseDate": "2026-12-12",
-      "backdropPath": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
-      "posterPath": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
-      "rating": 6,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 爱情"
     },
     {
       "id": 1822400,
@@ -218,7 +231,7 @@
       "releaseDate": "2026-07-29",
       "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "posterPath": "/9zFVOpQ0QSg0pOHQdFtNj7NDamp.jpg",
-      "rating": 8.4,
+      "rating": 8.398,
       "mediaType": "movie",
       "genreTitle": "科幻, 动作"
     },
@@ -244,7 +257,7 @@
       "releaseDate": "2026-09-24",
       "backdropPath": "/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "posterPath": "/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
-      "rating": 5.913,
+      "rating": 5.914,
       "mediaType": "movie",
       "genreTitle": "恐怖, 惊悚"
     },
@@ -257,9 +270,48 @@
       "releaseDate": "2026-09-16",
       "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
       "posterPath": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
-      "rating": 7.497,
+      "rating": 7.494,
       "mediaType": "movie",
       "genreTitle": "恐怖, 科幻"
+    },
+    {
+      "id": 1439171,
+      "type": "tmdb",
+      "title": "神探之痕迹",
+      "originalTitle": "神探之痕迹",
+      "description": "凡是经过，皆有痕迹。刑事技术警察崔寻走过半个多世纪，与同事屡破大案，这位秉承着“为人民服务”初心的神探，不仅见证了公安事业的发展，更见证了新中国的崛起。",
+      "releaseDate": "2026-10-01",
+      "backdropPath": "/p5pbhsjpMMm2DwhRxRMYBJygScb.jpg",
+      "posterPath": "/jfDFyAb9DW6QczgNeieSzPOz1cT.jpg",
+      "rating": 6.8,
+      "mediaType": "movie",
+      "genreTitle": "犯罪, 剧情"
+    },
+    {
+      "id": 1563608,
+      "type": "tmdb",
+      "title": "什么意思夫妇",
+      "originalTitle": "什么意思夫妇",
+      "description": "沈默和天意是一对中年夫妻，正在经历婚姻的第三个七年之痒，锅碗瓢盆的碰撞，终于让积压许久的烦躁、嫌弃和失望彻底爆发，三十天的离婚冷静期，即将奏响他们婚姻的终曲。",
+      "releaseDate": "2026-10-01",
+      "backdropPath": "/yHmgFcHMxU7xSNKJ8QRf30BTIKL.jpg",
+      "posterPath": "/3wxguKOUe4s5YiPjEmcko67dX92.jpg",
+      "rating": 5.8,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 喜剧"
+    },
+    {
+      "id": 693134,
+      "type": "tmdb",
+      "title": "沙丘2",
+      "originalTitle": "Dune: Part Two",
+      "description": "保罗·厄崔迪与契妮及弗雷曼人结盟，踏上向摧毁其家族的阴谋者复仇之路。面对挚爱与已知宇宙命运之间的抉择，他必须努力阻止自己预见的可怕未来。改编自弗兰克·赫伯特的科幻小说《沙丘》。",
+      "releaseDate": "2024-02-27",
+      "backdropPath": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "posterPath": "/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
+      "rating": 8.1,
+      "mediaType": "movie",
+      "genreTitle": "科幻, 冒险"
     },
     {
       "id": 1830911,
@@ -288,45 +340,6 @@
       "genreTitle": "剧情"
     },
     {
-      "id": 1563608,
-      "type": "tmdb",
-      "title": "什么意思夫妇",
-      "originalTitle": "什么意思夫妇",
-      "description": "沈默和天意是一对中年夫妻，正在经历婚姻的第三个七年之痒，锅碗瓢盆的碰撞，终于让积压许久的烦躁、嫌弃和失望彻底爆发，三十天的离婚冷静期，即将奏响他们婚姻的终曲。",
-      "releaseDate": "2026-10-01",
-      "backdropPath": "/yHmgFcHMxU7xSNKJ8QRf30BTIKL.jpg",
-      "posterPath": "/3wxguKOUe4s5YiPjEmcko67dX92.jpg",
-      "rating": 5.8,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 喜剧"
-    },
-    {
-      "id": 1439171,
-      "type": "tmdb",
-      "title": "神探之痕迹",
-      "originalTitle": "神探之痕迹",
-      "description": "凡是经过，皆有痕迹。刑事技术警察崔寻走过半个多世纪，与同事屡破大案，这位秉承着“为人民服务”初心的神探，不仅见证了公安事业的发展，更见证了新中国的崛起。",
-      "releaseDate": "2026-10-01",
-      "backdropPath": "/p5pbhsjpMMm2DwhRxRMYBJygScb.jpg",
-      "posterPath": "/jfDFyAb9DW6QczgNeieSzPOz1cT.jpg",
-      "rating": 6.8,
-      "mediaType": "movie",
-      "genreTitle": "犯罪, 剧情"
-    },
-    {
-      "id": 693134,
-      "type": "tmdb",
-      "title": "沙丘2",
-      "originalTitle": "Dune: Part Two",
-      "description": "保罗·厄崔迪与契妮及弗雷曼人结盟，踏上向摧毁其家族的阴谋者复仇之路。面对挚爱与已知宇宙命运之间的抉择，他必须努力阻止自己预见的可怕未来。改编自弗兰克·赫伯特的科幻小说《沙丘》。",
-      "releaseDate": "2024-02-27",
-      "backdropPath": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-      "posterPath": "/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
-      "rating": 8.145,
-      "mediaType": "movie",
-      "genreTitle": "科幻, 冒险"
-    },
-    {
       "id": 1863399,
       "type": "tmdb",
       "title": "倒“忌”时",
@@ -340,19 +353,6 @@
       "genreTitle": "悬疑, 惊悚"
     },
     {
-      "id": 1117898,
-      "type": "tmdb",
-      "title": "戴帽子的猫",
-      "originalTitle": "The Cat in the Hat",
-      "description": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
-      "releaseDate": "2026-10-31",
-      "backdropPath": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "posterPath": "/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-      "rating": 7,
-      "mediaType": "movie",
-      "genreTitle": "动画, 奇幻"
-    },
-    {
       "id": 1100099,
       "type": "tmdb",
       "title": "时间里的爱人",
@@ -361,7 +361,7 @@
       "releaseDate": "2024-10-10",
       "backdropPath": "/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
       "posterPath": "/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
-      "rating": 7.21,
+      "rating": 7.207,
       "mediaType": "movie",
       "genreTitle": "爱情, 剧情"
     },
@@ -377,6 +377,19 @@
       "rating": 6.6,
       "mediaType": "movie",
       "genreTitle": "爱情"
+    },
+    {
+      "id": 1117898,
+      "type": "tmdb",
+      "title": "戴帽子的猫",
+      "originalTitle": "The Cat in the Hat",
+      "description": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
+      "releaseDate": "2026-10-31",
+      "backdropPath": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+      "posterPath": "/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
+      "rating": 7.1,
+      "mediaType": "movie",
+      "genreTitle": "动画, 奇幻"
     },
     {
       "id": 1650345,
@@ -444,30 +457,17 @@
       "genreTitle": "剧情, 家庭"
     },
     {
-      "id": 245891,
+      "id": 620249,
       "type": "tmdb",
-      "title": "疾速追杀",
-      "originalTitle": "John Wick",
-      "description": "不久之前刚刚经历丧妻之痛的约翰·威克（基努·里维斯 Keanu Reeves 饰），未曾料到磨难与折磨接二连三袭来。他那辆1964年的福特老爷车被一伙俄罗斯小混混盯上，旋即引来对方入室抢劫，心爱的狗狗被当场杀死，约翰也遭到无情毒打，那辆老爷车自然被对方抢走。偷车的混混（阿尔菲·艾伦 Alfie Allen 饰）是黑帮大佬维格·塔拉索夫（迈克尔·恩奎斯特 Michael Nyqvist 饰）的儿子，而维格在听说这件事后显得紧张非常，因为约翰有着令人胆战心惊的身份。他曾是名震江湖的冷血杀手，当年替塔拉索夫杀掉不少难缠的对手，后来却为了妻子金盆洗手。愤怒至极的约翰拒绝塔拉索夫的调解，他决定单枪匹马展开复仇……",
-      "releaseDate": "2014-10-16",
-      "backdropPath": "/ff2ti5DkA9UYLzyqhQfI2kZqEuh.jpg",
-      "posterPath": "/5m86tQWN5X1jJ8S3bKPE5D2Ahew.jpg",
-      "rating": 7.47,
+      "title": "罗小黑战记",
+      "originalTitle": "罗小黑战记",
+      "description": "在熙攘的人类世界里，许多妖精隐匿其中，与人类相安无事地生活着。猫妖罗小黑因为家园遭到破坏，被迫开始流浪。在旅途中，他先后遇到妖精同类与人类伙伴，并逐渐卷入人类与妖精之间的纷争。面对截然不同的立场与选择，小黑也开始寻找真正属于自己的归宿……",
+      "releaseDate": "2019-08-27",
+      "backdropPath": "/niMCrXNVxEYXHSeQU0GPos0vdED.jpg",
+      "posterPath": "/4efytN4Bki4VlqnAMjsWdEGj4Sb.jpg",
+      "rating": 8.411,
       "mediaType": "movie",
-      "genreTitle": "动作, 惊悚"
-    },
-    {
-      "id": 1316427,
-      "type": "tmdb",
-      "title": "七犬特攻：沙漠惊天",
-      "originalTitle": "7 كلاب",
-      "description": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
-      "releaseDate": "2026-05-27",
-      "backdropPath": "/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
-      "posterPath": "/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
-      "rating": 5.4,
-      "mediaType": "movie",
-      "genreTitle": "动作, 喜剧"
+      "genreTitle": "动画, 奇幻"
     },
     {
       "id": 414419,
@@ -483,17 +483,17 @@
       "genreTitle": "动作, 犯罪"
     },
     {
-      "id": 620249,
+      "id": 245891,
       "type": "tmdb",
-      "title": "罗小黑战记",
-      "originalTitle": "罗小黑战记",
-      "description": "在熙攘的人类世界里，许多妖精隐匿其中，与人类相安无事地生活着。猫妖罗小黑因为家园遭到破坏，被迫开始流浪。在旅途中，他先后遇到妖精同类与人类伙伴，并逐渐卷入人类与妖精之间的纷争。面对截然不同的立场与选择，小黑也开始寻找真正属于自己的归宿……",
-      "releaseDate": "2019-08-27",
-      "backdropPath": "/niMCrXNVxEYXHSeQU0GPos0vdED.jpg",
-      "posterPath": "/4efytN4Bki4VlqnAMjsWdEGj4Sb.jpg",
-      "rating": 8.411,
+      "title": "疾速追杀",
+      "originalTitle": "John Wick",
+      "description": "不久之前刚刚经历丧妻之痛的约翰·威克（基努·里维斯 Keanu Reeves 饰），未曾料到磨难与折磨接二连三袭来。他那辆1964年的福特老爷车被一伙俄罗斯小混混盯上，旋即引来对方入室抢劫，心爱的狗狗被当场杀死，约翰也遭到无情毒打，那辆老爷车自然被对方抢走。偷车的混混（阿尔菲·艾伦 Alfie Allen 饰）是黑帮大佬维格·塔拉索夫（迈克尔·恩奎斯特 Michael Nyqvist 饰）的儿子，而维格在听说这件事后显得紧张非常，因为约翰有着令人胆战心惊的身份。他曾是名震江湖的冷血杀手，当年替塔拉索夫杀掉不少难缠的对手，后来却为了妻子金盆洗手。愤怒至极的约翰拒绝塔拉索夫的调解，他决定单枪匹马展开复仇……",
+      "releaseDate": "2014-10-16",
+      "backdropPath": "/ff2ti5DkA9UYLzyqhQfI2kZqEuh.jpg",
+      "posterPath": "/5m86tQWN5X1jJ8S3bKPE5D2Ahew.jpg",
+      "rating": 7.47,
       "mediaType": "movie",
-      "genreTitle": "动画, 奇幻"
+      "genreTitle": "动作, 惊悚"
     },
     {
       "id": 1856668,
@@ -505,32 +505,6 @@
       "backdropPath": null,
       "posterPath": "/6pNq85EPnReQq00GCGQ7BJs4Liu.jpg",
       "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
-      "id": 1801350,
-      "type": "tmdb",
-      "title": "我的身后是祖国",
-      "originalTitle": "我的身后是祖国",
-      "description": "以抗美援朝战争进程为时间线，围绕“我的身后是祖国”这一主题，采用“凝练字幕+口述”的视听表现形式，从不同的维度，去抓取、剖析和共情中华英雄儿女在抗美援朝战争中的动人瞬间，真实生动地呈现了在“祖国”二字的凝聚下，中华优秀儿女同心同德，赢取抗美援朝战争伟大胜利的波澜壮阔的历史。",
-      "releaseDate": "2026-10-25",
-      "backdropPath": "/6LFqa8GpBJMVeef46vCiZrIEdqr.jpg",
-      "posterPath": "/bCwvBdlCCJNGUC2V6m1Uq8Bf2hi.jpg",
-      "rating": 10,
-      "mediaType": "movie",
-      "genreTitle": "纪录"
-    },
-    {
-      "id": 451995,
-      "type": "tmdb",
-      "title": "脸庞，村庄",
-      "originalTitle": "Visages Villages",
-      "description": "作为阿涅斯·瓦尔达提名奥斯卡的晚年力作，这部充满手工温度的人文主义杰作，记录下八旬导演与三十余岁的街头摄影师JR的跨界合作。二人驾驶可即时输出巨幅肖像的摄影车，穿梭于法国乡间，将沿途相遇的农民、退役矿工、码头工人等普通人的肖像张贴于当地墙垣。这些故事拼贴出一幅传统在现代化浪潮中绵延的国度图景。这部布满岔路的公路电影、迷人的跨代际伙伴电影，以及献给各行匠人的颂歌，在瓦尔达追溯往昔与编织新忆的过程中，最终凝结成对艺术、人际关系与生命本身转瞬即逝的深刻沉思。[标准收藏]",
-      "releaseDate": "2017-06-28",
-      "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
-      "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
-      "rating": 7.6,
       "mediaType": "movie",
       "genreTitle": "纪录"
     },
@@ -548,43 +522,17 @@
       "genreTitle": "剧情"
     },
     {
-      "id": 1853966,
+      "id": 451995,
       "type": "tmdb",
-      "title": "余生有你",
-      "originalTitle": "余生有你",
-      "description": "沙丁饱受失恋和绝症的双重打击，加入了“怕死联盟”的互助小组。而循规蹈矩的灵车司机余生，则为了不断欠债的哥哥四处赚钱还账。一场意外的相遇，让两人在“好好活着”这个问题上找到了新的答案。",
-      "releaseDate": "2026-12-04",
-      "backdropPath": "/uYQHXcMUHeVkRev5x8TcRj8ObIu.jpg",
-      "posterPath": "/5MeGTg0c0zxTRDX0Z9WDRUYeApq.jpg",
-      "rating": 0,
-      "mediaType": "movie",
-      "genreTitle": "剧情, 喜剧"
-    },
-    {
-      "id": 1529692,
-      "type": "tmdb",
-      "title": "夫妻一场",
-      "originalTitle": "夫妻一场",
-      "description": "相识于原博的还俗派对时，李欣冉还是位身患抑郁症的女演员。处于人生低谷的俩人一见钟情，他们迅速走到一起，迎来第一个孩子。带着几百万积蓄，他们憧憬着理想生活，却因挥霍和缺乏理财经验，陷入了经济危机。为扭转困境，原博计划在安吉山中创办手碟乐器工厂。青山绿水似乎是他们梦想中的乌托邦。然而，随着第二个孩子的降生，事业夭折，合伙人离开，债务缠身。日常琐碎与经济压力逐渐蚕食了曾经炙热的感情。在深山中，他们爱到一无所有，只剩彼此。",
-      "releaseDate": "2026-11-13",
-      "backdropPath": "/xDNGfVnpeigQM91xERsclvGXoQ2.jpg",
-      "posterPath": "/lvyMA8zaj6jaFQHL1XzSUqQ2k2N.jpg",
-      "rating": 0,
+      "title": "脸庞，村庄",
+      "originalTitle": "Visages Villages",
+      "description": "作为阿涅斯·瓦尔达提名奥斯卡的晚年力作，这部充满手工温度的人文主义杰作，记录下八旬导演与三十余岁的街头摄影师JR的跨界合作。二人驾驶可即时输出巨幅肖像的摄影车，穿梭于法国乡间，将沿途相遇的农民、退役矿工、码头工人等普通人的肖像张贴于当地墙垣。这些故事拼贴出一幅传统在现代化浪潮中绵延的国度图景。这部布满岔路的公路电影、迷人的跨代际伙伴电影，以及献给各行匠人的颂歌，在瓦尔达追溯往昔与编织新忆的过程中，最终凝结成对艺术、人际关系与生命本身转瞬即逝的深刻沉思。[标准收藏]",
+      "releaseDate": "2017-06-28",
+      "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
+      "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
+      "rating": 7.6,
       "mediaType": "movie",
       "genreTitle": "纪录"
-    },
-    {
-      "id": 925725,
-      "type": "tmdb",
-      "title": "霹雳英雄：素还真",
-      "originalTitle": "素還真",
-      "description": "少年素还真身怀绝艺，初入江湖原想见识广大世界，却因为新结识的好友卷入了险恶的夺权纷争，就连他的老师都因他遭难。",
-      "releaseDate": "2022-01-28",
-      "backdropPath": "/hzbuABQM6uU4yFKkZziMRw7wT0s.jpg",
-      "posterPath": "/l91IYx9ZbZr72rikfKmDTPee2Im.jpg",
-      "rating": 6.2,
-      "mediaType": "movie",
-      "genreTitle": "动画, 奇幻"
     },
     {
       "id": 839803,
@@ -608,9 +556,48 @@
       "releaseDate": "2026-09-17",
       "backdropPath": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
       "posterPath": "/xJDyxCdAmzmkPt5rKrjRFvkZ88D.jpg",
-      "rating": 7.283,
+      "rating": 7.3,
       "mediaType": "movie",
       "genreTitle": "动画, 科幻"
+    },
+    {
+      "id": 1853966,
+      "type": "tmdb",
+      "title": "余生有你",
+      "originalTitle": "余生有你",
+      "description": "沙丁饱受失恋和绝症的双重打击，加入了“怕死联盟”的互助小组。而循规蹈矩的灵车司机余生，则为了不断欠债的哥哥四处赚钱还账。一场意外的相遇，让两人在“好好活着”这个问题上找到了新的答案。",
+      "releaseDate": "2026-12-04",
+      "backdropPath": "/uYQHXcMUHeVkRev5x8TcRj8ObIu.jpg",
+      "posterPath": "/5MeGTg0c0zxTRDX0Z9WDRUYeApq.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 喜剧"
+    },
+    {
+      "id": 543762,
+      "type": "tmdb",
+      "title": "过春天",
+      "originalTitle": "过春天",
+      "description": "16岁的单亲家庭女孩佩佩生活在香港与深圳之间，白天在香港上学，晚上回到深圳与母亲生活，频繁穿梭于两座城市，也始终在寻找属于自己的归属。她与闺蜜Joe约定一起去日本看雪，为了筹措旅费，也为了寻找自己的存在感，加上对Joe男友阿豪懵懂的好感，佩佩逐渐接触到往返深港两地带货的“水客”群体。从最初的尝试到越来越深入其中，“水客”成为了她的另一个身份，而原本普通的青春生活，也开始与地下交易、海关和陌生的成人世界交织在一起……",
+      "releaseDate": "2018-09-07",
+      "backdropPath": "/pqitwJe2nM6IQpym6I2nz33vEz.jpg",
+      "posterPath": "/ntu1obMNqMmyDyYtstI2ow7ql5X.jpg",
+      "rating": 6.7,
+      "mediaType": "movie",
+      "genreTitle": "剧情, 犯罪"
+    },
+    {
+      "id": 1529692,
+      "type": "tmdb",
+      "title": "夫妻一场",
+      "originalTitle": "夫妻一场",
+      "description": "相识于原博的还俗派对时，李欣冉还是位身患抑郁症的女演员。处于人生低谷的俩人一见钟情，他们迅速走到一起，迎来第一个孩子。带着几百万积蓄，他们憧憬着理想生活，却因挥霍和缺乏理财经验，陷入了经济危机。为扭转困境，原博计划在安吉山中创办手碟乐器工厂。青山绿水似乎是他们梦想中的乌托邦。然而，随着第二个孩子的降生，事业夭折，合伙人离开，债务缠身。日常琐碎与经济压力逐渐蚕食了曾经炙热的感情。在深山中，他们爱到一无所有，只剩彼此。",
+      "releaseDate": "2026-11-13",
+      "backdropPath": "/xDNGfVnpeigQM91xERsclvGXoQ2.jpg",
+      "posterPath": "/lvyMA8zaj6jaFQHL1XzSUqQ2k2N.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
     },
     {
       "id": 1503023,
@@ -626,17 +613,17 @@
       "genreTitle": "剧情, 动作"
     },
     {
-      "id": 1811142,
+      "id": 925725,
       "type": "tmdb",
-      "title": "马兰花开的声音",
-      "originalTitle": "马兰花开的声音",
-      "description": "影片改编自真实的北京冬奥故事，讲述了马兰花儿童声合唱团在开闭幕式演出管理主管安然、冬奥团队以及山村小学刘校长等人的帮助下，如何克服重重困难走出大山、登上北京冬奥会开闭幕式的舞台，用希腊语演唱《奥林匹克颂》的感人故事。同时，影片将展现北京冬奥会冬残奥会开闭幕式背后更多不为人知的温暖励志故事，立体呈现北京冬奥精神和奥林匹克精神。",
-      "releaseDate": "2026-11-25",
-      "backdropPath": "/8Yce3XTNhPfHexZjxx0ZpiET19T.jpg",
-      "posterPath": "/pjVPqOjUzweRtPTA1Jroi2iFjLq.jpg",
-      "rating": 0,
+      "title": "霹雳英雄：素还真",
+      "originalTitle": "素還真",
+      "description": "少年素还真身怀绝艺，初入江湖原想见识广大世界，却因为新结识的好友卷入了险恶的夺权纷争，就连他的老师都因他遭难。",
+      "releaseDate": "2022-01-28",
+      "backdropPath": "/hzbuABQM6uU4yFKkZziMRw7wT0s.jpg",
+      "posterPath": "/l91IYx9ZbZr72rikfKmDTPee2Im.jpg",
+      "rating": 6.2,
       "mediaType": "movie",
-      "genreTitle": "剧情"
+      "genreTitle": "动画, 奇幻"
     },
     {
       "id": 176631,
@@ -652,14 +639,14 @@
       "genreTitle": "喜剧, 剧情"
     },
     {
-      "id": 1811193,
+      "id": 1811142,
       "type": "tmdb",
-      "title": "清气满乾坤",
-      "originalTitle": "清气满乾坤",
-      "description": "影片讲述了靳宇轩作为老纪检人，业务出色政治过硬，带着岳泓光与林燕两个年轻纪检人接受任务，调查发现住建局局长项耀飞被身边的特定关系人薛冰玉和房地产商人黄小龙所“围猎”，围绕在项耀飞身上的贪腐问题严重，靳宇轩带着小组成员找到突破口，靳宇轩坚守初心，不惧困难阻力、直面各种威胁，最终将项耀飞及相关特定关系人全部绳之以法的故事。",
-      "releaseDate": "2026-11-08",
-      "backdropPath": "/lr9MwG2e8YEYW0aLeF8ImRKTPp3.jpg",
-      "posterPath": "/ui6KVXPZ45rA1fkr9DycU4khQi6.jpg",
+      "title": "马兰花开的声音",
+      "originalTitle": "马兰花开的声音",
+      "description": "影片改编自真实的北京冬奥故事，讲述了马兰花儿童声合唱团在开闭幕式演出管理主管安然、冬奥团队以及山村小学刘校长等人的帮助下，如何克服重重困难走出大山、登上北京冬奥会开闭幕式的舞台，用希腊语演唱《奥林匹克颂》的感人故事。同时，影片将展现北京冬奥会冬残奥会开闭幕式背后更多不为人知的温暖励志故事，立体呈现北京冬奥精神和奥林匹克精神。",
+      "releaseDate": "2026-11-25",
+      "backdropPath": "/8Yce3XTNhPfHexZjxx0ZpiET19T.jpg",
+      "posterPath": "/pjVPqOjUzweRtPTA1Jroi2iFjLq.jpg",
       "rating": 0,
       "mediaType": "movie",
       "genreTitle": "剧情"
@@ -678,17 +665,30 @@
       "genreTitle": "动画, 冒险"
     },
     {
-      "id": 1275081,
+      "id": 1801350,
       "type": "tmdb",
-      "title": "再会长江",
-      "originalTitle": "再会长江",
-      "description": "竹内亮重新拜访多年前拍摄纪录片时候的主人公，完成自己与长江的十年之约。",
-      "releaseDate": "2024-04-12",
-      "backdropPath": "/gv3z2nDcpqxT4G1Kc1k5r33OEdM.jpg",
-      "posterPath": "/aqGgiLvY4KxowfuZ7piV9BCrD8j.jpg",
-      "rating": 8,
+      "title": "我的身后是祖国",
+      "originalTitle": "我的身后是祖国",
+      "description": "以抗美援朝战争进程为时间线，围绕“我的身后是祖国”这一主题，采用“凝练字幕+口述”的视听表现形式，从不同的维度，去抓取、剖析和共情中华英雄儿女在抗美援朝战争中的动人瞬间，真实生动地呈现了在“祖国”二字的凝聚下，中华优秀儿女同心同德，赢取抗美援朝战争伟大胜利的波澜壮阔的历史。",
+      "releaseDate": "2026-10-25",
+      "backdropPath": "/6LFqa8GpBJMVeef46vCiZrIEdqr.jpg",
+      "posterPath": "/bCwvBdlCCJNGUC2V6m1Uq8Bf2hi.jpg",
+      "rating": 10,
       "mediaType": "movie",
       "genreTitle": "纪录"
+    },
+    {
+      "id": 1811193,
+      "type": "tmdb",
+      "title": "清气满乾坤",
+      "originalTitle": "清气满乾坤",
+      "description": "影片讲述了靳宇轩作为老纪检人，业务出色政治过硬，带着岳泓光与林燕两个年轻纪检人接受任务，调查发现住建局局长项耀飞被身边的特定关系人薛冰玉和房地产商人黄小龙所“围猎”，围绕在项耀飞身上的贪腐问题严重，靳宇轩带着小组成员找到突破口，靳宇轩坚守初心，不惧困难阻力、直面各种威胁，最终将项耀飞及相关特定关系人全部绳之以法的故事。",
+      "releaseDate": "2026-11-08",
+      "backdropPath": "/lr9MwG2e8YEYW0aLeF8ImRKTPp3.jpg",
+      "posterPath": "/ui6KVXPZ45rA1fkr9DycU4khQi6.jpg",
+      "rating": 0,
+      "mediaType": "movie",
+      "genreTitle": "剧情"
     },
     {
       "id": 1732799,
@@ -728,6 +728,19 @@
       "rating": 10,
       "mediaType": "movie",
       "genreTitle": "剧情, 悬疑"
+    },
+    {
+      "id": 1147747,
+      "type": "tmdb",
+      "title": "蓝鲸：庞然大物归来",
+      "originalTitle": "Blue Whales: Return of the Giants",
+      "description": "",
+      "releaseDate": "2023-05-25",
+      "backdropPath": "/stXyO1gITPss9E3cMguPq3n4C1l.jpg",
+      "posterPath": "/oagzjjrwlTQbMWO2Ayi6SI0LeZV.jpg",
+      "rating": 6.333,
+      "mediaType": "movie",
+      "genreTitle": "纪录"
     }
   ]
 }
