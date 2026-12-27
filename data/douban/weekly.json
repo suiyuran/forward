@@ -1,20 +1,7 @@
 {
-  "time": "2026-12-26T23:10:29.754Z",
+  "time": "2026-12-27T23:20:53.742Z",
   "data": {
     "电影": [
-      {
-        "id": 1623160,
-        "type": "tmdb",
-        "title": "En nombre de otro",
-        "originalTitle": "En nombre de otro",
-        "description": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
-        "releaseDate": "2026-12-11",
-        "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-        "posterPath": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
-        "rating": 7.803,
-        "mediaType": "movie",
-        "genreTitle": "悬疑, 惊悚"
-      },
       {
         "id": 656908,
         "type": "tmdb",
@@ -22,9 +9,9 @@
         "originalTitle": "रामायणम्",
         "description": "魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。十四年流放间罗摩降妖除魔，一步步激怒了罗波那。当妻子悉多被掳走，彻底点燃了罗摩心中的战意。改编自印度古代史诗《罗摩衍那》。",
         "releaseDate": "2026-11-05",
-        "backdropPath": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-        "posterPath": "/1MLxagPVcCTdHfMP4FiqmnyLnIi.jpg",
-        "rating": 7.413,
+        "backdropPath": "/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
+        "posterPath": "/e26ButjPABmEnMREeOBCaPGj2HA.jpg",
+        "rating": 7.434,
         "mediaType": "movie",
         "genreTitle": "动作, 冒险"
       },
@@ -37,7 +24,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.3,
+        "rating": 7.274,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -50,7 +37,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.025,
+        "rating": 8.037,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -63,7 +50,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
         "posterPath": "/tTXZaN7yt1raRKKNW6ivAruVIfm.jpg",
-        "rating": 3.5,
+        "rating": 5.667,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -76,7 +63,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "posterPath": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
-        "rating": 8.098,
+        "rating": 8.118,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -89,9 +76,9 @@
         "releaseDate": "2026-11-24",
         "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
         "posterPath": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
-        "rating": 7.4,
+        "rating": 7.327,
         "mediaType": "movie",
-        "genreTitle": "喜剧, 剧情"
+        "genreTitle": "喜剧, 犯罪"
       },
       {
         "id": 940009,
@@ -100,24 +87,11 @@
         "originalTitle": "Ray Gunn",
         "description": "在充满复古未来风格的大都会里，私家侦探雷·古恩被卷入一桩案件，牵涉到外星人、谋杀，以及全方位明星维纳斯·诺娃。",
         "releaseDate": "2026-12-02",
-        "backdropPath": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+        "backdropPath": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
         "posterPath": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
-        "rating": 7.88,
+        "rating": 7.893,
         "mediaType": "movie",
         "genreTitle": "动画, 科幻"
-      },
-      {
-        "id": 1241052,
-        "type": "tmdb",
-        "title": "迷鼠",
-        "originalTitle": "Mouse",
-        "description": "高中毕业前的夏天伊始，凯莉与明妮的亲密关系骤然破裂。失去了这位充满魅力的挚友指引，迷茫的明妮开始与凯莉的母亲建立起一段复杂而微妙的友谊。",
-        "releaseDate": "2026-11-06",
-        "backdropPath": "/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
-        "posterPath": "/iIZniQiGUyH0kJxywnKaG1fSe0s.jpg",
-        "rating": 7.2,
-        "mediaType": "movie",
-        "genreTitle": "剧情, 喜剧"
       },
       {
         "id": 1509632,
@@ -234,9 +208,9 @@
         "originalTitle": "천천히 강렬하게",
         "description": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
         "releaseDate": "2026-12-11",
-        "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+        "backdropPath": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
         "posterPath": "/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
-        "rating": 7.923,
+        "rating": 8,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -249,87 +223,9 @@
         "releaseDate": "2026-11-12",
         "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
         "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
-        "rating": 7.519,
+        "rating": 7.6,
         "mediaType": "tv",
         "genreTitle": "喜剧, 纪录"
-      },
-      {
-        "id": 208929,
-        "type": "tmdb",
-        "title": "蓝色星球3",
-        "originalTitle": "Blue Planet III",
-        "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
-        "releaseDate": "2026-11-01",
-        "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
-        "posterPath": "/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
-        "rating": 9.2,
-        "mediaType": "tv",
-        "genreTitle": "纪录"
-      },
-      {
-        "id": 81723,
-        "type": "tmdb",
-        "title": "镀金时代",
-        "originalTitle": "The Gilded Age",
-        "description": "伯莎·罗素改变了纽约上流社会，却也让家人付出代价。艾格尼丝·范莱茵伺机重获地位，玛丽安开辟人生新道路，佩吉则努力获得未来姻亲的认可。在这个新时代，人们必须谨慎对待自己的愿望。",
-        "releaseDate": "2026-11-01",
-        "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-        "posterPath": "/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
-        "rating": 6.3,
-        "mediaType": "tv",
-        "genreTitle": "剧情"
-      },
-      {
-        "id": 72748,
-        "type": "tmdb",
-        "title": "神探科莫兰",
-        "originalTitle": "Strike",
-        "description": "埃丁索家族委托斯特莱克与罗宾调查人道主义教会，试图揭露这个宗教组织的真面目。他们的儿子威尔已被教会洗脑，家族信托基金也遭到侵吞。",
-        "releaseDate": "2026-12-06",
-        "backdropPath": "/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
-        "posterPath": "/4S3AXfoLPmP1qxryjX90e5AWPh.jpg",
-        "rating": 8.2,
-        "mediaType": "tv",
-        "genreTitle": "犯罪, 剧情"
-      },
-      {
-        "id": 107113,
-        "type": "tmdb",
-        "title": "大楼里只有谋杀",
-        "originalTitle": "Only Murders in the Building",
-        "description": "再一次将真凶绳之以法后，查尔斯、奥利弗和梅布尔迎来了迄今最难的案件：下一位受害者辛达·坎宁找上门来，把他们召去伦敦追查杀害她的凶手。这三位深受喜爱的真实罪案播客侦探，如今要在温馨推理小说的故乡摸索前行，面对一群形迹可疑、带着十足英式怪癖的新人物。但他们能否跟随那位用播客为他们开启这一切的女人的脚步，又不让自己的故事以和她相同的方式收场？",
-        "releaseDate": "2026-12-08",
-        "backdropPath": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-        "posterPath": "/sZo4XGjnbCVAnEE9KSFD0X5Go3d.jpg",
-        "rating": 9.6,
-        "mediaType": "tv",
-        "genreTitle": "喜剧, 悬疑"
-      },
-      {
-        "id": 303630,
-        "type": "tmdb",
-        "title": "库比蒂诺",
-        "originalTitle": "Cupertino",
-        "description": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
-        "releaseDate": "2026-10-08",
-        "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-        "posterPath": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
-        "rating": 5.8,
-        "mediaType": "tv",
-        "genreTitle": "剧情"
-      },
-      {
-        "id": 153312,
-        "type": "tmdb",
-        "title": "塔尔萨之王",
-        "originalTitle": "Tulsa King",
-        "description": "德怀特试图让自己的犯罪帝国合法化，却遭遇腐败政客、危险的新敌人及沉重的个人变故。为保护自己的团队与势力，他不得不重新动用昔日在纽约黑帮世界积累的手段。",
-        "releaseDate": "2026-10-16",
-        "backdropPath": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-        "posterPath": "/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
-        "rating": 8.6,
-        "mediaType": "tv",
-        "genreTitle": "犯罪, 剧情"
       },
       {
         "id": 293607,
