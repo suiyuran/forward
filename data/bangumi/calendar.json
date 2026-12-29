@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-29T00:24:27.816Z",
+  "time": "2026-12-29T21:59:35.355Z",
   "data": {
     "星期日": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-10-04",
         "backdropPath": "/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
         "posterPath": "/ccLkKM9nZ4eR2ZjDg2vpOCInZro.jpg",
-        "rating": 6.7,
+        "rating": 6.6,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -180,7 +180,7 @@
         "releaseDate": "2026-10-04",
         "backdropPath": "/cFxouAuLIa54PEwYlCFdJwCm0lc.jpg",
         "posterPath": "/xNdvjN3BwdaNdddrPjNlA1CEhHK.jpg",
-        "rating": 7,
+        "rating": 7.071,
         "mediaType": "tv",
         "genreTitle": "动画"
       },
@@ -193,7 +193,7 @@
         "releaseDate": "2026-10-05",
         "backdropPath": "/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
         "posterPath": "/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
-        "rating": 7.4,
+        "rating": 7.75,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -284,7 +284,7 @@
         "releaseDate": "2026-10-05",
         "backdropPath": "/uvSNKam9amQ20clsZZf55ziGC5J.jpg",
         "posterPath": "/hhHXe6pL9SlMvUA4CtfoA8bHj07.jpg",
-        "rating": 5.8,
+        "rating": 6.2,
         "mediaType": "tv",
         "genreTitle": "动画"
       },
@@ -325,7 +325,7 @@
         "releaseDate": "2026-10-06",
         "backdropPath": "/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg",
         "posterPath": "/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
-        "rating": 7.5,
+        "rating": 5.75,
         "mediaType": "tv",
         "genreTitle": "动画, 剧情"
       },
@@ -377,7 +377,7 @@
         "releaseDate": "2026-10-05",
         "backdropPath": "/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
         "posterPath": "/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
-        "rating": 7.6,
+        "rating": 7.321,
         "mediaType": "tv",
         "genreTitle": "动画, Sci-Fi & Fantasy"
       },
@@ -416,7 +416,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
         "posterPath": "/1Ai8YqNqe2PYEJGvWRdGTAnpBEr.jpg",
-        "rating": 8.72,
+        "rating": 8.686,
         "mediaType": "tv",
         "genreTitle": "动画, 剧情"
       }
@@ -444,7 +444,7 @@
         "releaseDate": "2022-09-13",
         "backdropPath": "/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
         "posterPath": "/kL0jycZo9QAIhempGbsb88uw1E1.jpg",
-        "rating": 8.494,
+        "rating": 8.495,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -535,7 +535,7 @@
         "releaseDate": "2026-10-06",
         "backdropPath": "/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg",
         "posterPath": "/9BmkXWYIOkNTgvI6RS83QbLkElh.jpg",
-        "rating": 5.8,
+        "rating": 5.667,
         "mediaType": "tv",
         "genreTitle": "动画, 喜剧"
       }
@@ -628,7 +628,7 @@
         "releaseDate": "2020-10-31",
         "backdropPath": "/20OP4f0xDbPttORm9OyIbNu3cNN.jpg",
         "posterPath": "/2amGMjIx3kXNUIFPVZZBVBTu6PS.jpg",
-        "rating": 7.5,
+        "rating": 7.55,
         "mediaType": "tv",
         "genreTitle": "动画, 喜剧"
       },
@@ -734,7 +734,7 @@
         "releaseDate": "2023-01-06",
         "backdropPath": "/rKU3WllOS9IkiMmSWBdibIHb49H.jpg",
         "posterPath": "/5hyg5KisTKVfI4YKjZkMnqzx9zY.jpg",
-        "rating": 7,
+        "rating": 6.965,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -747,7 +747,7 @@
         "releaseDate": "2026-04-02",
         "backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
         "posterPath": "/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
-        "rating": 8.672,
+        "rating": 8.678,
         "mediaType": "tv",
         "genreTitle": "动画, 剧情"
       },
@@ -769,13 +769,13 @@
       {
         "id": 105009,
         "type": "tmdb",
-        "title": "东京复仇者",
+        "title": "重生之道",
         "originalTitle": "東京リベンジャーズ",
         "description": "东京卍复仇者动画全集改编自同名漫画，2021年4月播出。 主角‧武道做什么事情都不顺，又住在破旧老公寓里，从电视上得知国中时期的前女友‧日向无端卷入帮派火拼而身亡。某天他在月台等车，居然跌落铁轨，正他以为自己死定了，回神之后却发现自己回到12年前的国中时期。后来又遇上了日向的弟弟‧直人，告诉他12年后发生的事实，要求他要保护姐姐，双方握手之后他又再次回到现代。",
         "releaseDate": "2021-04-11",
         "backdropPath": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
         "posterPath": "/nXsAZCWvsuN2GoGKE2GM625nKx.jpg",
-        "rating": 8.404,
+        "rating": 8.4,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -801,7 +801,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
         "posterPath": "/mSm9v7Gz6eCaK21jljNXfpC84PO.jpg",
-        "rating": 8.784,
+        "rating": 8.751,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
@@ -853,7 +853,7 @@
         "releaseDate": "2026-10-09",
         "backdropPath": "/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
         "posterPath": "/1Ai8YqNqe2PYEJGvWRdGTAnpBEr.jpg",
-        "rating": 8.72,
+        "rating": 8.686,
         "mediaType": "tv",
         "genreTitle": "动画, 剧情"
       },
@@ -892,7 +892,7 @@
         "releaseDate": "2025-09-19",
         "backdropPath": "/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
         "posterPath": "/4WGZlo7aKdCEjksjFQoZlUvZWHd.jpg",
-        "rating": 8.22,
+        "rating": 8.225,
         "mediaType": "tv",
         "genreTitle": "动画, 喜剧"
       },
@@ -985,7 +985,7 @@
         "releaseDate": "2026-10-04",
         "backdropPath": "/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
         "posterPath": "/4EgNPER5TRh2wrfM59gQF2BJGze.jpg",
-        "rating": 8.341,
+        "rating": 8.104,
         "mediaType": "tv",
         "genreTitle": "动画, 喜剧"
       },
@@ -1115,7 +1115,7 @@
         "releaseDate": "2024-10-06",
         "backdropPath": "/qWQVi9ScSAlU14ktjULqzFxSZPP.jpg",
         "posterPath": "/hOmadnDmq8aNdygqsxFkEVclxgF.jpg",
-        "rating": 8.1,
+        "rating": 8.062,
         "mediaType": "tv",
         "genreTitle": "动画, 动作冒险"
       },
