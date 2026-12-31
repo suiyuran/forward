@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-30T00:58:37.813Z",
+  "time": "2026-12-31T00:41:43.719Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-12-11",
         "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
         "posterPath": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
-        "rating": 7.783,
+        "rating": 7.782,
         "mediaType": "movie",
         "genreTitle": "悬疑, 惊悚"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-11-05",
         "backdropPath": "/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
         "posterPath": "/e26ButjPABmEnMREeOBCaPGj2HA.jpg",
-        "rating": 7.5,
+        "rating": 7.408,
         "mediaType": "movie",
         "genreTitle": "动作, 冒险"
       },
@@ -37,7 +37,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.265,
+        "rating": 7.276,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -50,7 +50,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.05,
+        "rating": 8.058,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "posterPath": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
-        "rating": 8.168,
+        "rating": 8.2,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -89,7 +89,7 @@
         "releaseDate": "2026-11-24",
         "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
         "posterPath": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
-        "rating": 7.315,
+        "rating": 7.263,
         "mediaType": "movie",
         "genreTitle": "喜剧, 犯罪"
       },
@@ -148,28 +148,15 @@
         "genreTitle": "War & Politics"
       },
       {
-        "id": 331159,
+        "id": 289080,
         "type": "tmdb",
-        "title": "谷雨街后巷",
-        "originalTitle": "谷雨街后巷",
-        "description": "在时空的交错点开着一间酒馆——谷雨街后巷。无论城市的角落，还是繁星坠落的荒漠，穿过现实的迷宫，欢迎光临“谷雨街后巷”。在这有着无尽时间的酒馆里，点杯梦，邂逅形形色色的客人吧。看水豚系少年小默剥开执念的外壳，找到重重梦魇中渺茫到看不见的“我们”。",
-        "releaseDate": "2026-08-07",
-        "backdropPath": "/uaMeWhk0dyobNUSaTldpbJqrncc.jpg",
-        "posterPath": "/wZvPNfSJoWvuJ37UGsIN1iJR4Tz.jpg",
-        "rating": 7,
-        "mediaType": "tv",
-        "genreTitle": "动画, 剧情"
-      },
-      {
-        "id": 307853,
-        "type": "tmdb",
-        "title": "今天是太阳雨",
-        "originalTitle": "今天是太阳雨",
-        "description": "倔强少女郑雨与孤独少年陈砚周的故事。郑雨因家庭贫困被迫扛起重担，陈砚周因兄长离世陷入自我封闭，两人从校园竞争对手逐渐成为彼此生命中的光，共同面对人生暴雨。",
-        "releaseDate": "2026-11-06",
-        "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
-        "posterPath": "/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
-        "rating": 8.4,
+        "title": "蒸蒸日上",
+        "originalTitle": "蒸蒸日上",
+        "description": "烟火气十足的东北某城律师街上，为人侠气、幽默的女律师萧龙女在大众浴池楼上开了一家律师事务所。她曾在当地最高端的泓湖律所里工作，却因一起案件中的正义之举而离职，更与同事兼竹马的李信律师决裂。有着不同法律观的两人，一个扶摇直上成为泓湖最年轻的高伙，另一个则失去所有案源、沦落为律师街上的“笑话”。\n\n萧龙女身处低谷却坚韧乐观，与自愿跟随她的行政古苗苗、不打不相识的董北虎和法考钉子户罗智组成了一伙蒸蒸日上的“草台班子”，在大大小小的案件中与精英律师代表李信狭路相逢、展开较量，在法律和生活中都不断碰撞出激烈火花，各自的人生也因此迎来了新的成长和变化……",
+        "releaseDate": "2026-10-10",
+        "backdropPath": "/mj31Fi0rza3NfKhVRfBJDwRJy1w.jpg",
+        "posterPath": "/jzGDCMFErqM8Ceus8BNbyK8bzic.jpg",
+        "rating": 7.8,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -187,46 +174,59 @@
         "genreTitle": "剧情"
       },
       {
-        "id": 289080,
+        "id": 331159,
         "type": "tmdb",
-        "title": "蒸蒸日上",
-        "originalTitle": "蒸蒸日上",
-        "description": "烟火气十足的东北某城律师街上，为人侠气、幽默的女律师萧龙女在大众浴池楼上开了一家律师事务所。她曾在当地最高端的泓湖律所里工作，却因一起案件中的正义之举而离职，更与同事兼竹马的李信律师决裂。有着不同法律观的两人，一个扶摇直上成为泓湖最年轻的高伙，另一个则失去所有案源、沦落为律师街上的“笑话”。\n\n萧龙女身处低谷却坚韧乐观，与自愿跟随她的行政古苗苗、不打不相识的董北虎和法考钉子户罗智组成了一伙蒸蒸日上的“草台班子”，在大大小小的案件中与精英律师代表李信狭路相逢、展开较量，在法律和生活中都不断碰撞出激烈火花，各自的人生也因此迎来了新的成长和变化……",
-        "releaseDate": "2026-10-10",
-        "backdropPath": "/mj31Fi0rza3NfKhVRfBJDwRJy1w.jpg",
-        "posterPath": "/jzGDCMFErqM8Ceus8BNbyK8bzic.jpg",
-        "rating": 7.8,
+        "title": "谷雨街后巷",
+        "originalTitle": "谷雨街后巷",
+        "description": "在时空的交错点开着一间酒馆——谷雨街后巷。无论城市的角落，还是繁星坠落的荒漠，穿过现实的迷宫，欢迎光临“谷雨街后巷”。在这有着无尽时间的酒馆里，点杯梦，邂逅形形色色的客人吧。看水豚系少年小默剥开执念的外壳，找到重重梦魇中渺茫到看不见的“我们”。",
+        "releaseDate": "2026-08-07",
+        "backdropPath": "/uaMeWhk0dyobNUSaTldpbJqrncc.jpg",
+        "posterPath": "/wZvPNfSJoWvuJ37UGsIN1iJR4Tz.jpg",
+        "rating": 7,
+        "mediaType": "tv",
+        "genreTitle": "动画, 剧情"
+      },
+      {
+        "id": 341265,
+        "type": "tmdb",
+        "title": "警是个大佬",
+        "originalTitle": "警是個大佬",
+        "description": "黑帮龙头高天遭遇伏击，在生死逃亡中与执勤交警许家佑发生剧烈碰撞。高天的灵魂意外脱离肉体，进入了许家佑的躯壳之内。高天想查明真相，但家佑无权无势寸步难行，于是秘密联系反黑组黄Sir，以“自导自演”的受贿丑闻为代价，换取家佑的卧底资格。家佑成功潜入高天曾经掌控的黑帮，开启了双重身份的潜伏生涯。在黑白两道的夹缝中，他们如何面对亲情、友情与道义的终极考验？揭破一宗惊心动魄的诡秘奇案…….",
+        "releaseDate": "2026-12-14",
+        "backdropPath": "/hOPpy9nT6civPqq2wLvaLyVaHrE.jpg",
+        "posterPath": "/e86mfRew8DoKjbXgZswNQivm4BH.jpg",
+        "rating": 0,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
       {
-        "id": 335339,
+        "id": 337644,
         "type": "tmdb",
-        "title": "我们的蓝调时光",
-        "originalTitle": "我們的藍調時光",
-        "description": "改编自2022年同名韩剧，故事舞台从济州岛搬到澎湖。一群阔别25年的高中同学在岛上重逢，各自带着岁月留下的伤痕——返乡面对人生困境的落魄男子、经营海产店的老板娘、走不出过往创伤的杂货郎……在澎湖的海风与浪潮中，他们重新面对爱情、亲情、友情与难以放下的遗憾，在跌宕的人生浪潮里重新找到前行的力量。",
-        "releaseDate": "2026-12-03",
-        "backdropPath": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
-        "posterPath": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
-        "rating": 8.3,
+        "title": "我合成了全世界",
+        "originalTitle": "我合成了全世界啊",
+        "description": "第二纪元文明覆灭之后，地球被遗弃，变成银河系规模最大的星际科技垃圾场，堆积着五万亿吨来自各个外星文明、上古纪元的废弃机械、装备与科技残骸。主角程乞婴儿时期被弃在地球垃圾山上，一名拾荒者捡到时随身携带着一个手腕，该手腕简称STC，有万物合成能力，只要找到同类相似科技造物，就可以将两件物品融合，迭代升级成更高级的装备、机械、能源装置。",
+        "releaseDate": "2026-09-27",
+        "backdropPath": "/gLZ6a0Ies5BA4p6MEVxItp2Tn16.jpg",
+        "posterPath": "/hY30fj0U0sDWBei95cwgeQcEyr4.jpg",
+        "rating": 0,
         "mediaType": "tv",
-        "genreTitle": "剧情"
-      },
-      {
-        "id": 270429,
-        "type": "tmdb",
-        "title": "无声的回响",
-        "originalTitle": "无声的回响",
-        "description": "2011年，西平市九菇湖发生一起命案。刑警马雪松与新人女警孟雯展开调查，发现案件与骆雪失踪案存在关联，并牵涉德利集团等多方人员。随着多起命案浮出水面，一个涉及毒品、洗钱及虐待的犯罪网络逐渐显现。两人在侦查过程中不断接近真相，也各自经历成长与考验。",
-        "releaseDate": "2026-11-20",
-        "backdropPath": "/eE1mgVSWHndxnqxLnld517AAU4g.jpg",
-        "posterPath": "/wgm7LIcS7BpYj0zk0TWhsKnH5sw.jpg",
-        "rating": 8,
-        "mediaType": "tv",
-        "genreTitle": "剧情, 悬疑"
+        "genreTitle": "动画, 动作冒险"
       }
     ],
     "剧集·国外": [
+      {
+        "id": 224377,
+        "type": "tmdb",
+        "title": "哈利·波特",
+        "originalTitle": "Harry Potter",
+        "description": "少年哈利·波特进入霍格沃茨魔法学校，在魔法世界结识伙伴、学习魔法，并逐渐发现自己的身世与黑魔王伏地魔之间的联系。成长过程中，他与朋友们共同面对接连而来的危险与挑战。",
+        "releaseDate": "2026-12-25",
+        "backdropPath": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+        "posterPath": "/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
+        "rating": 7.92,
+        "mediaType": "tv",
+        "genreTitle": "Sci-Fi & Fantasy, 动作冒险"
+      },
       {
         "id": 256726,
         "type": "tmdb",
@@ -235,36 +235,23 @@
         "description": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
         "releaseDate": "2026-12-11",
         "backdropPath": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
-        "posterPath": "/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
+        "posterPath": "/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
         "rating": 8.1,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
       {
-        "id": 335981,
+        "id": 259909,
         "type": "tmdb",
-        "title": "扯淡电影史",
-        "originalTitle": "Cunk on Cinema",
-        "description": "戴安·摩根将再次饰演菲洛梅娜·孔克，出演查理·布鲁克打造的全新系列。这将是孔克迄今为止最“光鲜亮丽”的一次亮相。她将追溯电影的发展史，从摄影机的发明、20 世纪 60 年代的新潮电影人，到 CGI 技术的出现，以及 AI 的未来发展。孔克将坐在凹凸不平的座椅上，吃着不新鲜的爆米花，试图揭开这一切的神秘面纱，并自问：电影究竟从何而来？为什么会出现？它想要什么？又为什么不能告诉我们？",
-        "releaseDate": "2026-11-12",
-        "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
-        "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
-        "rating": 7.6,
-        "mediaType": "tv",
-        "genreTitle": "喜剧, 纪录"
-      },
-      {
-        "id": 208929,
-        "type": "tmdb",
-        "title": "蓝色星球3",
-        "originalTitle": "Blue Planet III",
-        "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
+        "title": "嗜血法医：杀魔复生",
+        "originalTitle": "Dexter: Resurrection",
+        "description": "德克斯特被两名杀手夹在中间：一位是臭名昭著、行凶数十年的老牌杀手，另一位则是在纽约制造新一轮恐慌的年轻杀手。与此同时，德克斯特还要面对意想不到的敌人——中年危机。哈里森则继续追寻自己的正义之路。",
         "releaseDate": "2026-11-01",
-        "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
-        "posterPath": "/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
-        "rating": 9.2,
+        "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+        "posterPath": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
+        "rating": 8.6,
         "mediaType": "tv",
-        "genreTitle": "纪录"
+        "genreTitle": "犯罪, 剧情"
       },
       {
         "id": 81723,
@@ -280,32 +267,6 @@
         "genreTitle": "剧情"
       },
       {
-        "id": 72748,
-        "type": "tmdb",
-        "title": "神探科莫兰",
-        "originalTitle": "Strike",
-        "description": "埃丁索家族委托斯特莱克与罗宾调查人道主义教会，试图揭露这个宗教组织的真面目。他们的儿子威尔已被教会洗脑，家族信托基金也遭到侵吞。",
-        "releaseDate": "2026-12-06",
-        "backdropPath": "/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
-        "posterPath": "/4S3AXfoLPmP1qxryjX90e5AWPh.jpg",
-        "rating": 8.4,
-        "mediaType": "tv",
-        "genreTitle": "犯罪, 剧情"
-      },
-      {
-        "id": 107113,
-        "type": "tmdb",
-        "title": "大楼里只有谋杀",
-        "originalTitle": "Only Murders in the Building",
-        "description": "再一次将真凶绳之以法后，查尔斯、奥利弗和梅布尔迎来了迄今最难的案件：下一位受害者辛达·坎宁找上门来，把他们召去伦敦追查杀害她的凶手。这三位深受喜爱的真实罪案播客侦探，如今要在温馨推理小说的故乡摸索前行，面对一群形迹可疑、带着十足英式怪癖的新人物。但他们能否跟随那位用播客为他们开启这一切的女人的脚步，又不让自己的故事以和她相同的方式收场？",
-        "releaseDate": "2026-12-08",
-        "backdropPath": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-        "posterPath": "/sZo4XGjnbCVAnEE9KSFD0X5Go3d.jpg",
-        "rating": 9.5,
-        "mediaType": "tv",
-        "genreTitle": "喜剧, 悬疑"
-      },
-      {
         "id": 303630,
         "type": "tmdb",
         "title": "库比蒂诺",
@@ -319,17 +280,30 @@
         "genreTitle": "剧情"
       },
       {
-        "id": 153312,
+        "id": 213375,
         "type": "tmdb",
-        "title": "塔尔萨之王",
-        "originalTitle": "Tulsa King",
-        "description": "德怀特试图让自己的犯罪帝国合法化，却遭遇腐败政客、危险的新敌人及沉重的个人变故。为保护自己的团队与势力，他不得不重新动用昔日在纽约黑帮世界积累的手段。",
-        "releaseDate": "2026-10-16",
-        "backdropPath": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-        "posterPath": "/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
-        "rating": 8.6,
+        "title": "幻视任务",
+        "originalTitle": "VisionQuest",
+        "description": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
+        "releaseDate": "2026-10-13",
+        "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+        "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
+        "rating": 8.093,
         "mediaType": "tv",
-        "genreTitle": "犯罪, 剧情"
+        "genreTitle": "Sci-Fi & Fantasy, 剧情"
+      },
+      {
+        "id": 208929,
+        "type": "tmdb",
+        "title": "蓝色星球3",
+        "originalTitle": "Blue Planet III",
+        "description": "这部自然纪录片的第三系列使用最新的水下拍摄技术，揭示了来自神奇的水下世界的全新和不为人知的故事，重点关注五个主要的水下栖息地：热带海洋、温带海洋、极地海洋、公海和深海。",
+        "releaseDate": "2026-11-01",
+        "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
+        "posterPath": "/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
+        "rating": 9.2,
+        "mediaType": "tv",
+        "genreTitle": "纪录"
       },
       {
         "id": 293607,
@@ -340,7 +314,7 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 8.9,
+        "rating": 8.897,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
       }
