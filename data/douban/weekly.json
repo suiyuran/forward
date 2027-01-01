@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-31T00:41:43.719Z",
+  "time": "2027-01-01T00:59:20.537Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-12-11",
         "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
         "posterPath": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
-        "rating": 7.782,
+        "rating": 7.761,
         "mediaType": "movie",
         "genreTitle": "悬疑, 惊悚"
       },
@@ -24,7 +24,7 @@
         "releaseDate": "2026-11-05",
         "backdropPath": "/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
         "posterPath": "/e26ButjPABmEnMREeOBCaPGj2HA.jpg",
-        "rating": 7.408,
+        "rating": 7.398,
         "mediaType": "movie",
         "genreTitle": "动作, 冒险"
       },
@@ -37,7 +37,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.276,
+        "rating": 7.279,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -50,7 +50,7 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.058,
+        "rating": 8.062,
         "mediaType": "movie",
         "genreTitle": "纪录"
       },
@@ -63,7 +63,7 @@
         "releaseDate": "2026-10-21",
         "backdropPath": "/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
         "posterPath": "/tTXZaN7yt1raRKKNW6ivAruVIfm.jpg",
-        "rating": 5.7,
+        "rating": 6,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -76,7 +76,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "posterPath": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
-        "rating": 8.2,
+        "rating": 8.213,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
@@ -89,7 +89,7 @@
         "releaseDate": "2026-11-24",
         "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
         "posterPath": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
-        "rating": 7.263,
+        "rating": 7.253,
         "mediaType": "movie",
         "genreTitle": "喜剧, 犯罪"
       },
@@ -102,7 +102,7 @@
         "releaseDate": "2026-12-02",
         "backdropPath": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
         "posterPath": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
-        "rating": 7.858,
+        "rating": 7.815,
         "mediaType": "movie",
         "genreTitle": "动画, 科幻"
       },
@@ -115,7 +115,7 @@
         "releaseDate": "2026-11-06",
         "backdropPath": "/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
         "posterPath": "/iIZniQiGUyH0kJxywnKaG1fSe0s.jpg",
-        "rating": 7.2,
+        "rating": 7.143,
         "mediaType": "movie",
         "genreTitle": "剧情, 喜剧"
       },
@@ -200,6 +200,32 @@
         "genreTitle": "剧情"
       },
       {
+        "id": 346712,
+        "type": "tmdb",
+        "title": "备用联系人",
+        "originalTitle": "备用联系人",
+        "description": "28 岁的广告策划池茉，结束和关奕舟十年恋情，搬入出租屋，申请赴美工作。她以为告别已是最难一关。分手后第七十天，她吻了关奕舟的好友宋淮聿，次日听见旧人的声音，仍本能躲闪。宋淮聿暗恋池茉多年，终于等到靠近的机会，温柔又带着莽撞。她决意离开，却还没学会独自自由生活。",
+        "releaseDate": "2026-09-01",
+        "backdropPath": "/foLPHy5Zljk9EmdWFr557AYUqGE.jpg",
+        "posterPath": "/5ZlAA8VX4KN13V6UW65a5uVitPO.jpg",
+        "rating": 0,
+        "mediaType": "tv",
+        "genreTitle": "剧情"
+      },
+      {
+        "id": 346426,
+        "type": "tmdb",
+        "title": "卿本红尘却相宜",
+        "originalTitle": "卿本红尘却相宜",
+        "description": "宣和七年，清北历史系高材生傅卿尘坠井魂附成了受尽白眼的魏国公府废物纨绔赘婿。辽国覆灭，金军压境，汴京却依旧醉生梦死。唯有他知道，一年后，靖康之耻将至，北宋将亡。从受尽白眼的赘婿起步，他凭千年历史记忆，算人心、破迷局、聚势力，在朝堂权谋的刀锋上游走，于暗处铸就抗金根基。身后是将士，身旁是从“不相宜”到生死相托的妻子相宜。",
+        "releaseDate": "2026-09-20",
+        "backdropPath": "/z8lZQ9xOYEHjK9j7v71vnaSip3Z.jpg",
+        "posterPath": "/97BLrNBqjaOh9IDrJGPbAdHew0I.jpg",
+        "rating": 0,
+        "mediaType": "tv",
+        "genreTitle": "动画, 剧情"
+      },
+      {
         "id": 337644,
         "type": "tmdb",
         "title": "我合成了全世界",
@@ -223,7 +249,7 @@
         "releaseDate": "2026-12-25",
         "backdropPath": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
         "posterPath": "/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
-        "rating": 7.92,
+        "rating": 7.9,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 动作冒险"
       },
@@ -236,7 +262,7 @@
         "releaseDate": "2026-12-11",
         "backdropPath": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
         "posterPath": "/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
-        "rating": 8.1,
+        "rating": 8.032,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -275,7 +301,7 @@
         "releaseDate": "2026-10-08",
         "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
         "posterPath": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
-        "rating": 5.8,
+        "rating": 5.818,
         "mediaType": "tv",
         "genreTitle": "剧情"
       },
@@ -288,7 +314,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.093,
+        "rating": 8.089,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -301,7 +327,7 @@
         "releaseDate": "2026-11-01",
         "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
         "posterPath": "/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
-        "rating": 9.2,
+        "rating": 9.4,
         "mediaType": "tv",
         "genreTitle": "纪录"
       },
