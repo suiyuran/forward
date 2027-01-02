@@ -1,5 +1,5 @@
 {
-  "time": "2027-01-01T00:59:20.537Z",
+  "time": "2027-01-02T00:57:09.392Z",
   "data": {
     "电影": [
       {
@@ -11,7 +11,7 @@
         "releaseDate": "2026-12-11",
         "backdropPath": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
         "posterPath": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
-        "rating": 7.761,
+        "rating": 7.763,
         "mediaType": "movie",
         "genreTitle": "悬疑, 惊悚"
       },
@@ -24,9 +24,22 @@
         "releaseDate": "2026-11-05",
         "backdropPath": "/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
         "posterPath": "/e26ButjPABmEnMREeOBCaPGj2HA.jpg",
-        "rating": 7.398,
+        "rating": 7.3,
         "mediaType": "movie",
         "genreTitle": "动作, 冒险"
+      },
+      {
+        "id": 1457866,
+        "type": "tmdb",
+        "title": "克里夫·布斯的惊险再冒险",
+        "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "description": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
+        "releaseDate": "2026-11-24",
+        "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+        "posterPath": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
+        "rating": 7.249,
+        "mediaType": "movie",
+        "genreTitle": "喜剧, 犯罪"
       },
       {
         "id": 1401459,
@@ -37,7 +50,7 @@
         "releaseDate": "2026-06-13",
         "backdropPath": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
         "posterPath": "/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
-        "rating": 7.279,
+        "rating": 7.284,
         "mediaType": "movie",
         "genreTitle": "剧情"
       },
@@ -50,9 +63,35 @@
         "releaseDate": "2026-09-25",
         "backdropPath": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
         "posterPath": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
-        "rating": 8.062,
+        "rating": 8.058,
         "mediaType": "movie",
         "genreTitle": "纪录"
+      },
+      {
+        "id": 1662432,
+        "type": "tmdb",
+        "title": "寻找哈利：魔法背后的匠心",
+        "originalTitle": "Finding Harry: The Craft Behind the Magic",
+        "description": "独家揭秘HBO哈利波特系列幕后故事，由艺术家与工匠亲述，如何为这个深受喜爱的故事注入全新生命。",
+        "releaseDate": "2026-04-05",
+        "backdropPath": "/3S2YwyacgPspDSHbUhnApjEx2Wp.jpg",
+        "posterPath": "/gTjrkJFXRzndamVlDN7mnqVpmH8.jpg",
+        "rating": 7.4,
+        "mediaType": "movie",
+        "genreTitle": "纪录"
+      },
+      {
+        "id": 1286656,
+        "type": "tmdb",
+        "title": "我演洛奇",
+        "originalTitle": "I Play Rocky",
+        "description": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
+        "releaseDate": "2026-11-06",
+        "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "posterPath": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
+        "rating": 8.209,
+        "mediaType": "movie",
+        "genreTitle": "剧情, 历史"
       },
       {
         "id": 1728590,
@@ -68,69 +107,30 @@
         "genreTitle": "剧情"
       },
       {
-        "id": 1286656,
+        "id": 1437696,
         "type": "tmdb",
-        "title": "我演洛奇",
-        "originalTitle": "I Play Rocky",
-        "description": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
-        "releaseDate": "2026-11-06",
-        "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-        "posterPath": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
-        "rating": 8.213,
+        "title": "故土",
+        "originalTitle": "Fatherland",
+        "description": "改编灵感涉及托马斯·曼的真实经历及其传记素材。1949年，诺贝尔文学奖得主托马斯·曼结束16年的美国流亡，首次重返战后的德国。他与女儿埃丽卡·曼驱车穿越满目疮痍的德国，从美军控制的法兰克福前往苏联控制的魏玛。旅途中，父女二人也重新面对彼此复杂的情感与家庭裂痕。",
+        "releaseDate": "2026-06-19",
+        "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+        "posterPath": "/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
+        "rating": 7.2,
         "mediaType": "movie",
         "genreTitle": "剧情, 历史"
       },
       {
-        "id": 1457866,
+        "id": 1559982,
         "type": "tmdb",
-        "title": "克里夫·布斯的惊险再冒险",
-        "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "description": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
-        "releaseDate": "2026-11-24",
-        "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-        "posterPath": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
-        "rating": 7.253,
+        "title": "人生来点甜",
+        "originalTitle": "Give Me Some Sugah",
+        "description": "一名来自芝加哥的女子放手一搏，开设了自己梦想中的烘焙店，而一次命中注定的邂逅让她的勇敢尝试获得了回报。改编自莱诺雷·林赛的真实故事。",
+        "releaseDate": "2026-12-16",
+        "backdropPath": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+        "posterPath": "/rQQHkHAXaAfvNDvi79C6Q1qUyvC.jpg",
+        "rating": 7.63,
         "mediaType": "movie",
-        "genreTitle": "喜剧, 犯罪"
-      },
-      {
-        "id": 940009,
-        "type": "tmdb",
-        "title": "雷·古恩：黑暗星城",
-        "originalTitle": "Ray Gunn",
-        "description": "在充满复古未来风格的大都会里，私家侦探雷·古恩被卷入一桩案件，牵涉到外星人、谋杀，以及全方位明星维纳斯·诺娃。",
-        "releaseDate": "2026-12-02",
-        "backdropPath": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-        "posterPath": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
-        "rating": 7.815,
-        "mediaType": "movie",
-        "genreTitle": "动画, 科幻"
-      },
-      {
-        "id": 1241052,
-        "type": "tmdb",
-        "title": "迷鼠",
-        "originalTitle": "Mouse",
-        "description": "高中毕业前的夏天伊始，凯莉与明妮的亲密关系骤然破裂。失去了这位充满魅力的挚友指引，迷茫的明妮开始与凯莉的母亲建立起一段复杂而微妙的友谊。",
-        "releaseDate": "2026-11-06",
-        "backdropPath": "/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
-        "posterPath": "/iIZniQiGUyH0kJxywnKaG1fSe0s.jpg",
-        "rating": 7.143,
-        "mediaType": "movie",
-        "genreTitle": "剧情, 喜剧"
-      },
-      {
-        "id": 1509632,
-        "type": "tmdb",
-        "title": "我们不是什么",
-        "originalTitle": "我們不是什麼",
-        "description": "情人节当天，一辆双层巴士在闹市发生爆炸，前警队鉴证专家龙Sir受聘重返警队调查。两名无人认领的死者晖仔与Ike逐渐进入调查视野，随着两人过往经历浮出水面，一场悲剧背后的社会冷漠与不公也逐渐显现。改编自1998年武汉巴士爆炸案相关真实事件。",
-        "releaseDate": "2026-04-03",
-        "backdropPath": "/iJTg2lrdIOV93kDhxmM3prthiuX.jpg",
-        "posterPath": "/qFRPXe5SBXPwfHHEX0CKVZyXI18.jpg",
-        "rating": 7.2,
-        "mediaType": "movie",
-        "genreTitle": "犯罪, 剧情"
+        "genreTitle": "剧情"
       }
     ],
     "剧集·国内": [
@@ -249,7 +249,7 @@
         "releaseDate": "2026-12-25",
         "backdropPath": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
         "posterPath": "/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
-        "rating": 7.9,
+        "rating": 7.854,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 动作冒险"
       },
@@ -262,9 +262,22 @@
         "releaseDate": "2026-12-11",
         "backdropPath": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
         "posterPath": "/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
-        "rating": 8.032,
+        "rating": 7.971,
         "mediaType": "tv",
         "genreTitle": "剧情"
+      },
+      {
+        "id": 347135,
+        "type": "tmdb",
+        "title": "第二个信号",
+        "originalTitle": "두번째 시그널",
+        "description": "延续无线电跨时空联手破案设定，讲述神秘信号再次响起后，侧写师与刑警跨越时空侦破悬案的故事。时隔10年，李材韩（赵震雄 饰）、车秀贤（金惠秀 饰）和朴海英（李帝勋 饰）再次相遇，但随着过去发生变化，三人的人生轨迹也随之改变。原本正义感十足的刑警车秀贤卷入检察官贪腐疑云，成为受到怀疑的对象；曾担任犯罪侧写师的朴海英则成为北大门派出所的警察。与此同时，曾出现在过去的裴金柱（安宰弘 饰）则成为新的无线电联络对象。当朴海英在调查一起多人死亡案件时，与车秀贤产生意见分歧，李材韩则开始调查过去发生变化的原因。随着调查深入，三人逐渐卷入新的案件。另一方面，朴海英在追查失踪人员的过程中，发现案件与1995年发生的事件有关，而裴金珠也被卷入一连串意想不到的事件之中 [21]。  1995年，邪教教主以假发工厂为据点，私设监禁室虐杀女信徒后人间蒸发。小混混在邪教别墅衣柜撞见尸体，车秀贤追寻时尸体不翼而飞，后在禁闭室发现六具尸体。当年此案告一段落，但2016年坠楼案特征极其相似。李材韩心知邪教死灰复燃。失踪女孩李善花带出秘密账本，反复出现代号“艾丽（L）”的神秘人物。检察厅高层封锁消息、派人杀害知情证人，并“弃车保帅”推部长检察官顶罪，洗白幕后大人物。第三集，1995年裴金柱拿起对讲机与2016年朴海英连上线，跨越21年信息交换。朴海英把线索传回1995年，李材韩和车秀贤才惊觉“白恩珠杀人案”是栽赃嫁祸，幕后操盘手另有其人，邪教教主白骨也藏有隐情。",
+        "releaseDate": "2026-12-07",
+        "backdropPath": null,
+        "posterPath": "/77AziZDrzmRdWKDO9JV6SwHxB4i.jpg",
+        "rating": 6,
+        "mediaType": "tv",
+        "genreTitle": "剧情, 犯罪"
       },
       {
         "id": 259909,
@@ -275,7 +288,7 @@
         "releaseDate": "2026-11-01",
         "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
         "posterPath": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
-        "rating": 8.6,
+        "rating": 8.5,
         "mediaType": "tv",
         "genreTitle": "犯罪, 剧情"
       },
@@ -314,7 +327,7 @@
         "releaseDate": "2026-10-13",
         "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
         "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-        "rating": 8.089,
+        "rating": 8.09,
         "mediaType": "tv",
         "genreTitle": "Sci-Fi & Fantasy, 剧情"
       },
@@ -340,7 +353,7 @@
         "releaseDate": "2026-10-10",
         "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-        "rating": 8.897,
+        "rating": 8.933,
         "mediaType": "tv",
         "genreTitle": "动作冒险, 剧情"
       }
